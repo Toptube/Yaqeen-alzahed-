@@ -1,0 +1,2308 @@
+[
+  {
+    "id": "existential-01",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "El problema del mal y el sufrimiento: ¿Cómo es Dios misericordioso y justo ante desastres, enfermedades y guerras?",
+    "youth_phrasings": [
+      "Si Dios existe, ¿por qué mueren niños inocentes?",
+      "¿Por qué permite Dios la injusticia y las catástrofes?"
+    ],
+    "tldr_summary": "Este mundo es un espacio de prueba moral, no la retribución definitiva; el dolor temporal armoniza con la sabiduría divina, el libre albedrío y la justicia eterna en el Más Allá.",
+    "logical_response": "La objeción asume que evitar todo dolor inmediato es la única medida de bondad. Sin embargo, la responsabilidad moral exige libertad real: si Dios impidiera por la fuerza cada mala elección, el bien perdería mérito. Las leyes naturales sostienen la vida y despiertan compasión y ciencia, mientras la eternidad compensa infinitamente toda injusticia.",
+    "scriptural_response": "Corán 67:2: «Quien creó la muerte y la vida para poneros a prueba y ver quién obra mejor.» El Profeta ﷺ enseñó que toda aflicción sobrellevada con paciencia expía faltas (Bujari y Muslim).",
+    "tags": [
+      "Ateísmo",
+      "Problema del mal",
+      "Justicia divina"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-02",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Predestinación y libre albedrío: Si Dios todo lo sabe de antemano, ¿es el ser humano realmente libre?",
+    "youth_phrasings": [
+      "Si Dios ya sabe lo que haré, ¿soy libre de verdad?",
+      "¿Por qué juzgarme por algo ya escrito?"
+    ],
+    "tldr_summary": "La presciencia divina es conocimiento abarcador, no coacción; Dios sabe de antemano lo que usted decidirá libremente por su propia voluntad.",
+    "logical_response": "El error radica en confundir «saber» con «obligar». El conocimiento eterno de Dios trasciende el tiempo y contempla nuestras decisiones libres sin imponerlas, igual que ver una grabación o prever con certeza no fuerza al protagonista. El ser humano responde de sus actos voluntarios.",
+    "scriptural_response": "Corán 18:29: «Quien quiera, que crea; y quien quiera, que no crea.» Corán 81:28–29 afirma la voluntad real humana bajo la soberanía divina.",
+    "tags": [
+      "Predestinación",
+      "Libre albedrío",
+      "Responsabilidad"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-03",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Justicia divina y destino de los no musulmanes: ¿Qué ocurre con científicos bondadosos o quienes no oyeron el Islam con claridad?",
+    "youth_phrasings": [
+      "¿Va al Infierno un médico bueno solo por no ser musulmán?",
+      "¿Qué pasa con quienes recibieron una imagen distorsionada?"
+    ],
+    "tldr_summary": "Dios jamás castiga sin prueba clara; quienes no recibieron el mensaje íntegro (Ahl al-Fatrah) serán evaluados con justicia perfecta, mientras la salvación eterna requiere reconocer al Creador junto con las buenas obras.",
+    "logical_response": "La justicia divina distingue el premio terrenal al servicio humano de la comunión eterna con Dios. Ayudar al prójimo negando al Creador equivale a ser buen compañero desconociendo al dueño de la casa. Para quienes nunca recibieron el mensaje sin distorsiones, la teología islámica afirma que serán examinados justamente por Dios en el Juicio Final.",
+    "scriptural_response": "Corán 17:15: «Nunca castigamos sin haber enviado antes un mensajero.» Relatos en Musnad Ahmad confirman una prueba justa en el Más Allá.",
+    "tags": [
+      "Justicia divina",
+      "Ahl al-Fatrah",
+      "Salvación"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-04",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Existencia de Dios y origen cósmico: ¿Quién creó a Dios? ¿El Big Bang hace innecesario a un Creador?",
+    "youth_phrasings": [
+      "Si todo tiene creador, ¿quién creó a Dios?",
+      "¿No explica la física el Big Bang sin Dios?"
+    ],
+    "tldr_summary": "Preguntar «quién creó a Dios» es un error de categoría porque solo lo contingente que comienza necesita causa; el Big Bang describe el inicio de espacio, tiempo y materia, apuntando a una Primera Causa eterna.",
+    "logical_response": "La causalidad rige todo ser que empieza a existir, no al Ser necesario y eterno. Una cadena infinita de creadores creados es lógicamente imposible. Al iniciarse espacio, tiempo y materia hace 13.800 millones de años, la naturaleza no pudo crearse a sí misma de la nada absoluta.",
+    "scriptural_response": "Corán 52:35: «¿Acaso fueron creados de la nada o son ellos mismos sus creadores?» Y Corán 57:3: «Él es el Primero y el Último.»",
+    "tags": [
+      "Existencia de Dios",
+      "Causalidad",
+      "Big Bang"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-05",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Sabiduría de la creación y adoración: ¿Por qué nos creó Dios si se basta completamente a Sí mismo?",
+    "youth_phrasings": [
+      "¿Por qué necesita Dios nuestra adoración?",
+      "¿De qué sirve orar si Dios no gana ni pierde nada?"
+    ],
+    "tldr_summary": "Dios es absolutamente independiente de nuestro culto; la adoración se instituyó exclusivamente para nuestra dignidad, purificación interior y plenitud espiritual.",
+    "logical_response": "Igual que un médico orienta al paciente por su bien y no por carencia propia, Dios no obtiene beneficio de nuestra obediencia. La adoración libera al ser humano de la esclavitud a deseos efímeros y ancla la vida en un sentido trascendente.",
+    "scriptural_response": "Corán 51:56–57: «No creé a los genios y a los humanos sino para que Me adoren. No quiero de ellos sustento.» Hadiz Qudsi (Muslim) reafirma Su absoluta plenitud.",
+    "tags": [
+      "Sentido de la creación",
+      "Adoración",
+      "Autosuficiencia"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-06",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Eternidad del castigo: ¿Cómo una falta finita en una vida breve se corresponde con un castigo eterno?",
+    "youth_phrasings": [
+      "¿Por qué sufrir eternamente por 70 años de vida?",
+      "¿No es desproporcionado?"
+    ],
+    "tldr_summary": "La justicia mide la pena según la gravedad del crimen y el derecho vulnerado, no la duración del acto; además, el rechazo obstinado refleja una disposición permanente de rebeldía.",
+    "logical_response": "Ningún tribunal castiga un asesinato de dos segundos con dos segundos de cárcel, sino según su gravedad moral. Negar al Creador tras pruebas claras vulnera el principio supremo de la realidad. Los sabios señalan además que el obstinado persistiría eternamente si viviera siempre, mientras los creyentes pecadores no permanecen eternamente.",
+    "scriptural_response": "Corán 6:28: «Incluso si fuesen devueltos, volverían a lo que se les prohibió.» Corán 41:46: «Tu Señor no es injusto con Sus siervos.»",
+    "tags": [
+      "Más Allá",
+      "Justicia",
+      "Teología"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-07",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Pluralismo religioso: ¿Por qué existen miles de religiones y cómo saber que el Islam es la verdadera?",
+    "youth_phrasings": [
+      "Todas las religiones dicen tener la verdad, ¿por qué el Islam?",
+      "¿Tantas religiones no invalidan a todas?"
+    ],
+    "tldr_summary": "La abundancia de errores no anula una verdad objetiva; el Islam destaca por su monoteísmo puro, una escritura preservada al pie de la letra y pruebas históricas y racionales.",
+    "logical_response": "La existencia de billetes falsos demuestra la existencia de moneda auténtica verificable. El Islam reúne cuatro pruebas convergentes: monoteísmo puro sin contradicciones; texto preservado íntegro en su lengua original durante 14 siglos; biografía profética documentada cuyo mayor milagro es intelectual; y una ley equilibrada.",
+    "scriptural_response": "Corán 3:19: «Ciertamente, la religión ante Dios es el Islam.» Corán 4:82 invita a examinar el texto en busca de contradicciones.",
+    "tags": [
+      "Pluralismo religioso",
+      "Verdad del Islam",
+      "Religiones comparadas"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-08",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Ausencia de milagros físicos hoy: ¿Por qué no muestra Dios milagros visibles en nuestra época?",
+    "youth_phrasings": [
+      "¿Por qué no envía Dios un milagro visible hoy?",
+      "¿Dónde están milagros como el cayado de Moisés?"
+    ],
+    "tldr_summary": "Prodigios físicos abrumadores forzarían la fe como la luz del día, anulando la prueba libre; por ello, el mensaje final descansa en un milagro intelectual permanente: el Corán.",
+    "logical_response": "Un espectáculo celestial irrefutable suprimiría la libertad moral. La historia demuestra además que pueblos antiguos recayeron tras milagros locales. Para toda era hasta el final de los tiempos, Dios estableció el Corán como prueba lingüística y racional abierta a cada generación.",
+    "scriptural_response": "Corán 17:59 explica la ausencia de signos físicos por el rechazo previo, y Corán 29:51 señala la suficiencia del Libro recitado.",
+    "tags": [
+      "Milagros",
+      "Fe en lo Invisible",
+      "Corán"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Consejo de Grandes Sabios de Al-Azhar)",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Religión (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "science-01",
+    "category_id": "science",
+    "category": "Ciencia moderna y Corán",
+    "question_title": "Teoría de la evolución: ¿Contradice la creación de Adán del barro? ¿Cómo entender la evidencia genética?",
+    "youth_phrasings": [
+      "La genética muestra ancestros comunes con simios, ¿no contradice a Adán?",
+      "¿Cómo conciliar evolución y Adán?"
+    ],
+    "tldr_summary": "La adaptación dentro de las especies (microevolución) armoniza con la fe, mientras la creación especial de Adán permanece verdad revelada; la similitud genética refleja un Diseñador común y entorno compartido.",
+    "logical_response": "Conviene separar la adaptación biológica observable del darwinismo materialista que atribuye al ser humano al azar ciego. El ADN compartido refleja diseño común y química terrestre compartida. Además, la conciencia reflexiva, el lenguaje y la moral humanas constituyen un salto cualitativo inexplicable por mera selección ciega.",
+    "scriptural_response": "Corán 38:71–72 relata la creación del hombre de barro y el soplo espiritual, y Corán 17:70 honra especialmente a los hijos de Adán.",
+    "tags": [
+      "Evolución",
+      "Creación de Adán",
+      "Genética"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Ciencia y Cosmos) - Sabios de Al-Azhar",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "El Islam en el espejo del pensamiento occidental - Prof. M. H. Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-02",
+    "category_id": "science",
+    "category": "Ciencia moderna y Corán",
+    "question_title": "Astronomía y cosmología: Respuestas sobre geocentrismo, movimiento solar y «sostener el cielo para que no caiga».",
+    "youth_phrasings": [
+      "¿Dice el Corán que el sol gira alrededor de la Tierra?",
+      "¿Qué significa «sostener el cielo»?"
+    ],
+    "tldr_summary": "El Corán jamás afirma el geocentrismo; enseña que cada astro navega en su órbita —el sol orbita el centro galáctico— y «sostener el cielo» expresa el equilibrio gravitacional y atmosférico.",
+    "logical_response": "Ningún versículo sostiene una Tierra inmóvil en el centro. Al contrario, afirma que cada cuerpo celeste discurre en su órbita: la astrofísica confirma que el sol viaja a ~220 km/s en torno a la Vía Láctea. «Sama'» abarca todo lo superior: leyes gravitacionales, astros y atmósfera protectora.",
+    "scriptural_response": "Corán 36:38 (órbita solar), Corán 51:47 (expansión cósmica) y Corán 22:65 (equilibrio que evita el colapso).",
+    "tags": [
+      "Astronomía",
+      "Cosmología",
+      "Expansión cósmica"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Ciencia y Cosmos) - Sabios de Al-Azhar",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "El Islam en el espejo del pensamiento occidental - Prof. M. H. Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-03",
+    "category_id": "science",
+    "category": "Ciencia moderna y Corán",
+    "question_title": "Embriología y anatomía: Fases embrionarias y «que sale de entre el espinazo y las costillas».",
+    "youth_phrasings": [
+      "¿Copió el Corán a Galeno sobre huesos antes que carne?",
+      "¿Por qué dice que sale de entre la columna y las costillas?"
+    ],
+    "tldr_summary": "La embriología coránica evita errores de Aristóteles y Galeno describiendo gametos mezclados y maduración esquelético-muscular; «columna y costillas» refleja el origen embrionario y vascularización de las gónadas.",
+    "logical_response": "A diferencia de Aristóteles, el Corán menciona «nutfah amshaj» (gametos mezclados). Los moldes cartilaginosos y centros de osificación se forman antes de que el músculo esquelético funcional los revista. Embrionariamente, testículos y ovarios nacen junto a la columna lumbar y costillas inferiores y conservan su irrigación e inervación desde esa zona.",
+    "scriptural_response": "Corán 76:2 (gota mezclada), Corán 23:14 (huesos revestidos de carne) y Corán 86:7 (entre el espinazo y las costillas).",
+    "tags": [
+      "Embriología",
+      "Anatomía",
+      "Ciencia"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Ciencia y Cosmos) - Sabios de Al-Azhar",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "El Islam en el espejo del pensamiento occidental - Prof. M. H. Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-04",
+    "category_id": "science",
+    "category": "Ciencia moderna y Corán",
+    "question_title": "Diluvio de Noé y Gog y Magog: ¿Dónde está la muralla de Dhul-Qarnayn hoy y fue el diluvio global o local?",
+    "youth_phrasings": [
+      "Los satélites han mapeado todo: ¿dónde están Gog y Magog?",
+      "¿Cómo cupieron todas las especies en el arca?"
+    ],
+    "tldr_summary": "El Corán especifica el ahogamiento del «pueblo de Noé» sin exigir todos los continentes; la muralla de Dhul-Qarnayn fue una fortificación en un paso montañoso (Cáucaso o Asia Central) cuya apertura es signo final.",
+    "logical_response": "Un diluvio sobre el Everest procede del literalismo bíblico, mientras el Corán refiere al «pueblo de Noé» y fauna regional. Dhul-Qarnayn selló un desfiladero entre montañas (asociado al Cáucaso) contra tribus saqueadoras; con los milenios los relieves cambian o cubren ruinas hasta la señal escatológica prometida.",
+    "scriptural_response": "Corán 25:37 nombra al «pueblo de Noé» y Corán 18:93–98 relata el dique entre dos montañas.",
+    "tags": [
+      "Diluvio de Noé",
+      "Gog y Magog",
+      "Dhul-Qarnayn"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Ciencia y Cosmos) - Sabios de Al-Azhar",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "El Islam en el espejo del pensamiento occidental - Prof. M. H. Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-05",
+    "category_id": "science",
+    "category": "Ciencia moderna y Corán",
+    "question_title": "Edad de la Tierra y humanidad: ¿Chocan los textos sagrados con miles de millones de años geológicos?",
+    "youth_phrasings": [
+      "La ciencia da 4.500 millones de años a la Tierra, ¿qué dice el Islam?",
+      "¿Limita el Islam el mundo a 6.000 años?"
+    ],
+    "tldr_summary": "Ni el Corán ni la Sunna auténtica asignan edad numérica a la Tierra o la humanidad; los «días» (ayyam) indican eras cósmicas relativas.",
+    "logical_response": "A diferencia de cronologías literales de seis mil años, el Islam no fija tope numérico alguno. El vocablo árabe «yawm» significa etapa o era: el propio Corán equipara un día divino a mil años o cincuenta mil años humanos. Las eras geológicas concuerdan plenamente.",
+    "scriptural_response": "Corán 41:9 menciona dos etapas creativas de la tierra y Corán 70:4 un Día de cincuenta mil años.",
+    "tags": [
+      "Edad de la Tierra",
+      "Geología",
+      "Eras cósmicas"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Ciencia y Cosmos) - Sabios de Al-Azhar",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "El Islam en el espejo del pensamiento occidental - Prof. M. H. Zaqzouq"
+    ]
+  },
+  {
+    "id": "quran-01",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Compilación del Corán: ¿Por qué quemó Utmán otros códices y se perdió algún versículo como el de la lapidación?",
+    "youth_phrasings": [
+      "¿Por qué quemó el califa Utmán otras copias?",
+      "¿Faltan versículos hoy en el Corán?"
+    ],
+    "tldr_summary": "Utmán unificó a la comunidad sobre el ejemplar oficial verificado en la revisión final, retirando cuadernos privados con notas al margen; los relatos de lapidación aluden a recitación abrogada en vida del Profeta ﷺ.",
+    "logical_response": "Códices personales de algunos Compañeros contenían glosas explicativas o variantes sustituidas en la revisión final con Gabriel. Con consenso unánime —incluido Ali—, Utmán distribuyó copias oficiales del manuscrito de Abu Bakr y retiró borradores privados para evitar alteraciones.",
+    "scriptural_response": "Corán 15:9: «Ciertamente Nosotros hemos hecho descender el Recuerdo y Nosotros somos su custodio.» Sahih al-Bujari documenta el consenso total.",
+    "tags": [
+      "Compilación",
+      "Códice utmaní",
+      "Preservación"
+    ],
+    "references": [
+      "La Gran Noticia (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan - Sheij Muhammad al-Zarqani (Al-Azhar)",
+      "Enciclopedia Bayan al-Islam (Sección Corán) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-02",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Siete Ahruf y diez Qira'at: ¿Por qué hay distintas lecturas y suponen alteración?",
+    "youth_phrasings": [
+      "¿Por qué existen Hafs y Warsh si el Corán es uno?",
+      "¿Cambian el significado las lecturas?"
+    ],
+    "tldr_summary": "Las diez Qira'at canónicas no son erratas de copistas sino modos de recitación enseñados por el Profeta ﷺ para facilitar dialectos árabes y enriquecer el sentido jurídico sin contradicción.",
+    "logical_response": "La alteración nace de fallos humanos discordantes; en cambio, cada Qira'ah canónica remonta por cadenas masivas e ininterrumpidas al propio Profeta ﷺ. Reflejan fonética tribal o matices complementarios («Soberano» y «Rey» del Día del Juicio) sin contradecirse jamás.",
+    "scriptural_response": "En Bujari y Muslim, el Profeta ﷺ aprobó dos lecturas distintas de Umar e Hisham: «Así fue revelado; este Corán descendió en siete modos.»",
+    "tags": [
+      "Diez Qira'at",
+      "Siete Ahruf",
+      "Transmisión masiva"
+    ],
+    "references": [
+      "La Gran Noticia (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan - Sheij Muhammad al-Zarqani (Al-Azhar)",
+      "Enciclopedia Bayan al-Islam (Sección Corán) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-03",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Abrogación (Naskh): ¿Por qué revela Dios una norma y luego la sustituye?",
+    "youth_phrasings": [
+      "¿Cambia de opinión un Dios omnisciente?",
+      "¿Qué es la abrogación?"
+    ],
+    "tldr_summary": "La abrogación es pedagogía legislativa gradual que reemplaza una regla transitoria concluida por la norma definitiva, como el médico ajusta la receta al progreso del paciente.",
+    "logical_response": "Cambiar de parecer por ignorancia previa (bada') es imposible en Dios. Naskh opera como un plan educativo en fases: hábitos arraigados como el alcohol requerían transición gradual. Dios sabía desde la eternidad la duración exacta de la norma preparatoria.",
+    "scriptural_response": "Corán 2:106: «Ningún versículo abrogamos o hacemos olvidar sin traer otro mejor o semejante.»",
+    "tags": [
+      "Abrogación",
+      "Gradualidad",
+      "Jurisprudencia"
+    ],
+    "references": [
+      "La Gran Noticia (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan - Sheij Muhammad al-Zarqani (Al-Azhar)",
+      "Enciclopedia Bayan al-Islam (Sección Corán) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-04",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Supuestos errores gramaticales: Sobre «Inna hadhani lasahiran» (20:63) y «al-Sabi'un» (5:69).",
+    "youth_phrasings": [
+      "¿Por qué 20:63 dice «hadhani» en vez de «hadhayni»?",
+      "¿Hay faltas gramaticales en el Corán?"
+    ],
+    "tldr_summary": "La gramática árabe se codificó siglos después a partir del Corán mismo; esas formas responden a dialectos árabes auténticos (Banu al-Harith, Kinanah) o refinados recursos retóricos.",
+    "logical_response": "Juzgar la cumbre literaria árabe con manuales escolares escritos dos siglos después es anacrónico. Gramáticos clásicos registraron que grandes tribus mantenían el dual en alif o leían «in» como partícula afirmativa («ciertamente»). El nominativo «al-Sabi'un» resalta estilísticamente la amplitud de la misericordia.",
+    "scriptural_response": "Corán 26:195: «En una lengua árabe clara», abarcando la reconocida elocuencia de 20:63 y 5:69.",
+    "tags": [
+      "Retórica",
+      "Gramática árabe",
+      "Milagro lingüístico"
+    ],
+    "references": [
+      "La Gran Noticia (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan - Sheij Muhammad al-Zarqani (Al-Azhar)",
+      "Enciclopedia Bayan al-Islam (Sección Corán) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-05",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Origen del Corán: Refutando préstamos del monje Bahira, Waraqa ibn Nawfal o mitos antiguos.",
+    "youth_phrasings": [
+      "¿Aprendió Mahoma el Corán de Waraqa o Bahira?",
+      "¿Está copiado de la Biblia?"
+    ],
+    "tldr_summary": "El encuentro con Bahira fue una breve parada infantil y Waraqa murió al comienzo mismo de la revelación; además, el Corán corrige errores históricos de textos previos.",
+    "logical_response": "Una instrucción humana exigiría años continuos: Bahira apenas vio a un niño de 9 a 12 años en caravana pública, y Waraqa, anciano y ciego, falleció antes de revelarse más del 90 % del Corán. Los relatos comunes derivan de la misma fuente divina, mientras el Corán distingue con precisión «Rey» en tiempos de José frente a «Faraón» en tiempos de Moisés.",
+    "scriptural_response": "Corán 16:103 refuta directamente el rumor mequí y Corán 29:48 recuerda que no leía ni escribía libros previos.",
+    "tags": [
+      "Origen del Corán",
+      "Bahira",
+      "Waraqa"
+    ],
+    "references": [
+      "La Gran Noticia (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan - Sheij Muhammad al-Zarqani (Al-Azhar)",
+      "Enciclopedia Bayan al-Islam (Sección Corán) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-06",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Letras aisladas (Muqatta'at) y versículos ambiguos: ¿Para qué abrir suras con letras misteriosas?",
+    "youth_phrasings": [
+      "¿Qué significan Alif-Lam-Mim?",
+      "¿Por qué revelar versículos no inmediatos?"
+    ],
+    "tldr_summary": "Casi toda sura iniciada con letras aisladas recuerda enseguida el desafío del Corán: está compuesto de vuestro propio alfabeto; los versículos matizados cultivan humildad intelectual.",
+    "logical_response": "En 29 suras con letras sueltas, casi todas continúan de inmediato destacando la grandeza del Corán. El mensaje retórico es claro: este texto inimitable usa las mismas letras que pronunciáis a diario; si fuera humano, producid uno igual. Los versículos claros (muhkamat) cimientan la fe; los matizados (mutashabihat) prueban la sinceridad.",
+    "scriptural_response": "Corán 2:1–2 («Alif, Lam, Mim. Este es el Libro sin duda alguna») y Corán 3:7 sobre versículos claros y matizados.",
+    "tags": [
+      "Muqatta'at",
+      "Muhkam y Mutashabih",
+      "Tafsir"
+    ],
+    "references": [
+      "La Gran Noticia (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan - Sheij Muhammad al-Zarqani (Al-Azhar)",
+      "Enciclopedia Bayan al-Islam (Sección Corán) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-01",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "Autoridad de la Sunna y coranistas: ¿Por qué necesitamos hadices si el Corán «lo explica todo»?",
+    "youth_phrasings": [
+      "¿Por qué no seguir solo el Corán?",
+      "¿No dijo Dios que nada falta en el Libro?"
+    ],
+    "tldr_summary": "Parte esencial de la plenitud del Corán es ordenar explícitamente seguir la explicación práctica del Profeta ﷺ; sin la Sunna nadie sabría el número de rak'as, tasas de zakat ni ritos del Hajj.",
+    "logical_response": "«Explicación de todo» significa establecer los principios rectores —ante todo delegar la exposición detallada en el Mensajero ﷺ—. Rechazar la Sunna contradice decenas de versículos explícitos y vuelve impracticable el rezo diario.",
+    "scriptural_response": "Corán 16:44 («para que aclares a la gente lo que les ha sido descendido») y Corán 59:7 («Tomad lo que el Mensajero os dé»).",
+    "tags": [
+      "Autoridad de la Sunna",
+      "Coranistas",
+      "Derecho islámico"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-02",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "Compilación 200 años después: ¿Cómo confiar en hadices recopilados en Bujari y Muslim?",
+    "youth_phrasings": [
+      "Bujari vivió 200 años después: ¿cómo sabemos que no cambiaron?",
+      "¿No es frágil la transmisión oral?"
+    ],
+    "tldr_summary": "La escritura de hadices comenzó en vida del Profeta ﷺ y sus Compañeros; Bujari y Muslim en el siglo III H fueron compiladores críticos que filtraron registros escritos y orales mediante rigurosa ciencia del Isnad.",
+    "logical_response": "Decir que todo fue solo oral durante 200 años es falso: Compañeros como Abdullah ibn Amr escribían con permiso profético, seguidos por el rollo conservado de Hammam ibn Munabbih y la recopilación oficial bajo Umar ibn Abd al-Aziz. Bujari y Muslim auditaron cada eslabón verificando integridad moral y precisión de memoria.",
+    "scriptural_response": "Sahih al-Bujari recoge que Abdullah ibn Amr escribía hadices y la orden del Profeta ﷺ: «Escribid para Abu Shah.»",
+    "tags": [
+      "Compilación de Hadiz",
+      "Crítica de Isnad",
+      "Sahih al-Bujari"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-03",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "El hadiz de la mosca: ¿Cómo se comprende médica y jurídicamente sumergir la mosca?",
+    "youth_phrasings": [
+      "¿Por qué sumergir una mosca portadora de gérmenes?",
+      "¿No contradice la higiene moderna?"
+    ],
+    "tldr_summary": "La microbiología moderna muestra que las moscas portan potentes péptidos antimicrobianos y bacteriófagos en su superficie capaces de neutralizar patógenos; jurídicamente es guía práctica ante escasez sin obligar si causa rechazo.",
+    "logical_response": "Estudios entomológicos y microbiológicos (ej. Macquarie University) prueban que las moscas desarrollan agentes antibacterianos y fagos protectores en su exterior. Legalmente fue un consejo práctico en entornos desérticos para evitar desperdiciar alimento escaso, sin forzar jamás a nadie si siente repugnancia.",
+    "scriptural_response": "Bujari transmite de Abu Hurayra que en un ala hay enfermedad y en la otra remedio.",
+    "tags": [
+      "Hadiz de la mosca",
+      "Microbiología",
+      "Crítica textual"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-04",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "Remedio de leche y orina de camella: ¿Cómo se entiende médica y legalmente?",
+    "youth_phrasings": [
+      "¿Mandó el Profeta beber orina de camello?",
+      "¿No es impuro y dañino?"
+    ],
+    "tldr_summary": "Fue una recomendación médica puntual y temporal para enfermos de Uraynah con edema abdominal en Medina, no un precepto religioso permanente; estudios actuales analizan además compuestos bioactivos en camellos del desierto.",
+    "logical_response": "Juristas como al-Qarafi e Ibn al-Qayyim distinguen legislación universal de consejo médico contextual. Los hombres de Uraynah sanaron pronto con aquel remedio beduino tradicional. Estudios de laboratorio exploran propiedades bioactivas en secreciones de camello desértico, aunque hoy nadie está obligado religiosamente existiendo fármacos modernos.",
+    "scriptural_response": "Bujari y Muslim relatan la pronta curación de los enfermos de Ukl y Uraynah tras ese tratamiento temporal.",
+    "tags": [
+      "Medicina profética",
+      "Contexto legal",
+      "Uraynah"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-05",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "«Deficientes en intelecto y religión» y «Mujer, perro y asno cortan la oración»: ¿Cuál es su sentido real?",
+    "youth_phrasings": [
+      "¿Considera el Islam menos inteligentes a las mujeres o iguales a animales?",
+      "¿Por qué están esos textos en Sahih?"
+    ],
+    "tldr_summary": "La frase del Eid fue broma afectuosa definida al instante en el mismo hadiz como la norma de dos testigos en deuda mercantil y la exención menstrual —no menor cociente intelectual—; «cortar la oración» alude a distraer la concentración, aclarado por Aisha.",
+    "logical_response": "Leer el texto completo disipa el equívoco: el Profeta ﷺ elogió cómo las mujeres cautivan a hombres sensatos y definió la frase mediante dos disposiciones legales concretas (testimonio comercial y dispensa menstrual). Aisha objetó en Sahih Muslim cualquier equiparación animal recordando que dormía frente al Profeta mientras rezaba.",
+    "scriptural_response": "Sahih Muslim conserva la protesta de Aisha («¡Nos habéis igualado a asnos y perros!»), y Bujari/Muslim incluyen la explicación jurídica explícita.",
+    "tags": [
+      "Mujer en el Hadiz",
+      "Contexto",
+      "Análisis"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-06",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "El hadiz de la magia sobre el Profeta ﷺ: ¿Afecta su infalibilidad o la revelación?",
+    "youth_phrasings": [
+      "Si el Profeta fue hechizado, ¿cómo confiar en la revelación?",
+      "¿Puede un profeta sufrir brujería?"
+    ],
+    "tldr_summary": "Fue una dolencia pasajera psicosomática de días en percepciones privadas domésticas, dejando absolutamente intactos su razón, recitación coránica y transmisión de la revelación.",
+    "logical_response": "Los profetas padecen dolencias físicas como fiebre o dolor sin mermar su misión. La infalibilidad ('ismah) protege íntegramente la transmisión del mensaje divino. Los comentaristas destacan que el efecto se limitó a impresiones privadas domésticas hasta que Dios lo sanó tras su súplica.",
+    "scriptural_response": "Corán 5:67: «Y Dios te protegerá de la gente.» Bujari y Muslim relatan su curación total tras invocar a Dios.",
+    "tags": [
+      "Infalibilidad profética",
+      "Revelación",
+      "Crítica del Hadiz"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-07",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "Matar salamanquesas y perros negros: ¿Cuál es su sabiduría y choca con la compasión animal?",
+    "youth_phrasings": [
+      "¿Por qué hay recompensa por matar una salamanquesa?",
+      "¿Por qué matar perros negros?"
+    ],
+    "tldr_summary": "La indicación sobre salamanquesas apuntaba a plagas domésticas que contaminaban comida abierta en casas antiguas; la orden inicial contra perros callejeros rabiosos en Medina fue abrogada luego y limitada a animales agresivos.",
+    "logical_response": "El Islam promueve profunda compasión animal —perdonando pecados por dar agua a un perro sediento—, pero distingue animales inocuos de vectores sanitarios. Las salamanquesas domésticas contaminaban alimentos abiertos. Asimismo, la medida de emergencia ante rabia en Medina se restringió pronto solo a perros bravos y peligrosos.",
+    "scriptural_response": "Sahih Muslim: «Dios ha prescrito la bondad (ihsan) hacia todas las cosas», junto al relato del perdón por abrevar a un perro (Bujari y Muslim).",
+    "tags": [
+      "Bienestar animal",
+      "Plagas",
+      "Contexto"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-08",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "Integridad de los Compañeros y Primera Fitna: ¿Eran infalibles y cómo entender Yamal y Siffín?",
+    "youth_phrasings": [
+      "¿Cómo son modelos si lucharon entre sí en Yamal y Siffín?",
+      "¿Eran impecables los Compañeros?"
+    ],
+    "tldr_summary": "Integridad ('adalah) significa veracidad al transmitir la religión, no infalibilidad política; las guerras civiles surgieron de desacuerdos sinceros tras el asesinato de Utmán, avivados por conspiradores.",
+    "logical_response": "Solo los profetas son infalibles; los Compañeros podían discrepar en política manteniendo fidelidad absoluta al transmitir el texto sagrado. Tras el asesinato de Utmán, discreparon sobre castigar de inmediato o estabilizar el Estado; en Yamal ya habían pactado la paz antes de que infiltrados encendieran el combate nocturno.",
+    "scriptural_response": "Corán 49:9 sigue llamando «creyentes» a dos bandos en conflicto y exhorta a reconciliarlos.",
+    "tags": [
+      "Compañeros",
+      "Primera Fitna",
+      "Historia islámica"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "La Sunna profética y su autoridad - Prof. Ahmad Umar Hashim",
+      "Enciclopedia Bayan al-Islam (Sección Sunna) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "seerah-01",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Matrimonio con Aisha: ¿Por qué proyectar normas actuales al siglo VII es un error histórico?",
+    "youth_phrasings": [
+      "¿Por qué se casó el Profeta con Aisha a los 9 años?",
+      "¿No sería hoy matrimonio infantil?"
+    ],
+    "tldr_summary": "Aplicar leyes escolares y de mayoría de edad del siglo XXI al siglo VII es el error del «presentismo»; Aisha había alcanzado madurez física, había estado comprometida antes y ningún enemigo de su tiempo objetó nada.",
+    "logical_response": "Los historiadores rechazan medir la antigüedad con leyes de escolarización modernas. En climas cálidos antiguos la pubertad marcaba plena adultez; de hecho Aisha ya había estado prometida a Jubayr ibn Mut'im. Ningún enemigo feroz en La Meca o Medina criticó jamás este enlace porque era la norma mundial hasta la Europa medieval.",
+    "scriptural_response": "Corán 4:6 vincula el matrimonio a la madurez física y de juicio efectiva bajo el principio de no causar daño.",
+    "tags": [
+      "Aisha",
+      "Contexto histórico",
+      "Presentismo"
+    ],
+    "references": [
+      "Biografía Profética a la luz del Corán y la Sunna - Prof. Abu Shahbah",
+      "El Sello de los Profetas - Sheij Muhammad Abu Zahra",
+      "Fiqh al-Sira - Sheij Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-02",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Poliginia del Profeta ﷺ: ¿Qué sabiduría legislativa, social y política hubo detrás de sus matrimonios?",
+    "youth_phrasings": [
+      "¿Por qué tuvo más de 4 esposas limitando a los demás a 4?",
+      "¿No indica eso deseo sensual?"
+    ],
+    "tldr_summary": "Quien vivió toda su juventud (25 a 50 años) fiel a una sola viuda 15 años mayor no actúa por lujuria cuando, pasados los 53, desposa mayormente viudas y divorciadas mayores para amparar familias de mártires y sellar alianzas.",
+    "logical_response": "Por impulso carnal habría buscado jóvenes en su veintena; en cambio vivió 25 años monógamo con Jadiya. Tras los 53 años —salvo Aisha— desposó viudas o divorciadas con fines humanitarios y estatales: acoger a Sawda y Umm Salama, liberar tribus enteras vía Juwayriya y Safiyyah, y formar hogares que transmitieron la jurisprudencia familiar.",
+    "scriptural_response": "Corán 33:32–34 resalta el deber educativo de sus esposas, y Corán 33:52 le prohíbe posteriormente nuevos matrimonios.",
+    "tags": [
+      "Madres de los Creyentes",
+      "Matrimonios proféticos",
+      "Sira"
+    ],
+    "references": [
+      "Biografía Profética a la luz del Corán y la Sunna - Prof. Abu Shahbah",
+      "El Sello de los Profetas - Sheij Muhammad Abu Zahra",
+      "Fiqh al-Sira - Sheij Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-03",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Zayd ibn Haritha y Zaynab bint Jahsh: Refutando fábulas y aclarando la abolición de la adopción legal.",
+    "youth_phrasings": [
+      "¿Se enamoró el Profeta de la esposa de su hijo adoptivo?",
+      "¿Qué pasó realmente entre Zayd y Zaynab?"
+    ],
+    "tldr_summary": "El cuento romántico es falso y contradictorio: Zaynab era su propia prima y fue el Profeta quien insistió en casarla con Zayd; la unión posterior abolió el tabú preislámico de la adopción.",
+    "logical_response": "Siendo su prima cercana, el Profeta ﷺ pudo casarse con ella desde el principio en lugar de persuadirla de casarse con Zayd. Al surgir tensiones, aconsejó reiteradamente a Zayd: «Conserva a tu esposa.» Lo que ocultaba era temor a las habladurías de los hipócritas al derribar el tabú que equiparaba hijos adoptivos a biológicos.",
+    "scriptural_response": "Corán 33:37 narra abiertamente su consejo a Zayd y el fin legal: eliminar trabas respecto a exesposas de hijos adoptivos.",
+    "tags": [
+      "Abolición de adopción",
+      "Zayd y Zaynab",
+      "Sira"
+    ],
+    "references": [
+      "Biografía Profética a la luz del Corán y la Sunna - Prof. Abu Shahbah",
+      "El Sello de los Profetas - Sheij Muhammad Abu Zahra",
+      "Fiqh al-Sira - Sheij Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-04",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Campañas y expansión: ¿Se difundió el Islam por la espada? ¿En qué difiere del colonialismo?",
+    "youth_phrasings": [
+      "¿No se expandió el Islam por conquista militar?",
+      "¿Qué diferencia las conquistas islámicas del colonialismo europeo?"
+    ],
+    "tldr_summary": "Las conquistas derribaron imperios hostiles (persa y bizantino) sin forzar conversiones; la supervivencia milenaria de cristianos y judíos orientales y la islamización pacífica de Indonesia refutan la coacción.",
+    "logical_response": "El gobierno islámico separó apertura política de libertad religiosa: iglesias y sinagogas perduraron más de mil años desde Egipto hasta España. El mayor país musulmán (Indonesia) abrazó el Islam pacíficamente mediante comerciantes. Frente al colonialismo racista y extractivo, el mundo islámico integró a los pueblos locales como ciudadanos y sabios iguales.",
+    "scriptural_response": "Corán 2:256: «No cabe coacción en la religión.» Y Corán 2:190: «Combatid contra quienes os combatan, pero no os excedáis.»",
+    "tags": [
+      "Conquistas islámicas",
+      "Libertad religiosa",
+      "Colonialismo"
+    ],
+    "references": [
+      "Biografía Profética a la luz del Corán y la Sunna - Prof. Abu Shahbah",
+      "El Sello de los Profetas - Sheij Muhammad Abu Zahra",
+      "Fiqh al-Sira - Sheij Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-05",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "El caso de Banu Qurayza: Contexto militar y veredicto de Sa'd ibn Mu'adh acorde con la Torá.",
+    "youth_phrasings": [
+      "¿Por qué ejecutaron a los hombres de Banu Qurayza tras la Batalla del Foso?",
+      "¿No fue una masacre?"
+    ],
+    "tldr_summary": "Banu Qurayza cometió alta traición bélica rompiendo su pacto defensivo durante el asedio vital de Medina; tras rendirse pidieron el arbitraje de su antiguo aliado Sa'd ibn Mu'adh, quien condenó solo a combatientes activos según la ley de traición y el Deuteronomio.",
+    "logical_response": "No hubo persecución religiosa: los judíos fieles a sus tratados en Medina vivieron en paz. Mientras 10.000 invasores sitiaban Medina, Banu Qurayza conspiró para atacar por la espalda a las familias indefensas. Ellos mismos solicitaron a Sa'd como árbitro, quien aplicó únicamente a combatientes adultos el código de su propia Torá (Deuteronomio 20:10–14), salvando a mujeres y niños.",
+    "scriptural_response": "Corán 33:10 describe la angustia mortal del sitio; Bujari y Muslim registran que el fallo afectó estrictamente a combatientes traidores.",
+    "tags": [
+      "Banu Qurayza",
+      "Batalla del Foso",
+      "Derecho bélico"
+    ],
+    "references": [
+      "Biografía Profética a la luz del Corán y la Sunna - Prof. Abu Shahbah",
+      "El Sello de los Profetas - Sheij Muhammad Abu Zahra",
+      "Fiqh al-Sira - Sheij Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-06",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Acciones selectivas de seguridad: Sobre Ka'b ibn al-Ashraf, Asma bint Marwan y Abu Rafi'.",
+    "youth_phrasings": [
+      "¿Mandó el Profeta asesinar poetas solo por criticarlo?",
+      "¿Qué hay de cierto en Ka'b y Asma bint Marwan?"
+    ],
+    "tldr_summary": "La historia de Asma bint Marwan es considerada unánimemente fabricada por críticos del Hadiz; Ka'b y Abu Rafi' no eran simples poetas sino líderes bélicos que financiaban y movilizaban ejércitos para invadir Medina.",
+    "logical_response": "El relato de Asma bint Marwan depende de falsificadores y fue rechazado por Ibn Adi, Ibn al-Jawzi y al-Albani. Ka'b viajó a La Meca tras Badr para instigar y financiar una invasión mientras fomentaba sedición interna, y Abu Rafi' financió a Ghatafan en el Foso. Neutralizar comandantes enemigos evitó batallas mucho más sangrientas.",
+    "scriptural_response": "Corán 9:12 apunta a líderes perjuros que rompen tratados para hacer la guerra, mientras críticos pacíficos vivieron tranquilos en Medina.",
+    "tags": [
+      "Ka'b ibn al-Ashraf",
+      "Crítica de fuentes",
+      "Seguridad estatal"
+    ],
+    "references": [
+      "Biografía Profética a la luz del Corán y la Sunna - Prof. Abu Shahbah",
+      "El Sello de los Profetas - Sheij Muhammad Abu Zahra",
+      "Fiqh al-Sira - Sheij Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-07",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Infalibilidad y correcciones coránicas: ¿Por qué amonestó Dios al Profeta en Abasa, cautivos de Badr y al-Tahrim?",
+    "youth_phrasings": [
+      "Si es infalible, ¿por qué lo corrige el Corán?",
+      "¿Cometen errores los profetas?"
+    ],
+    "tldr_summary": "Las amonestaciones versaron sobre elegir «lo menos óptimo entre dos opciones lícitas» antes de revelarse la norma; que el Profeta ﷺ recitara públicamente versículos que lo corrigen prueba su honestidad absoluta.",
+    "logical_response": "La infalibilidad protege de pecados graves y errores al transmitir la revelación, sin impedir el discernimiento humano previo. Ante el ciego Ibn Umm Maktum, el Profeta ﷺ priorizó persuadir a líderes mequíes para amparar a los débiles. Ningún autor humano habría inmortalizado correcciones sobre sí mismo en su escritura sagrada.",
+    "scriptural_response": "Corán 80:1–2 («Frunció el ceño y se apartó...») junto a Corán 68:4 («Ciertamente eres de un carácter grandioso»).",
+    "tags": [
+      "Infalibilidad",
+      "Corrección divina",
+      "Honestidad"
+    ],
+    "references": [
+      "Biografía Profética a la luz del Corán y la Sunna - Prof. Abu Shahbah",
+      "El Sello de los Profetas - Sheij Muhammad Abu Zahra",
+      "Fiqh al-Sira - Sheij Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "women-01",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Herencia: ¿Cuándo hereda la mujer la mitad que el hombre y cuándo igual o más?",
+    "youth_phrasings": [
+      "¿Por qué reciben las hijas la mitad que los hijos?",
+      "¿Recibe siempre menos la mujer en el Islam?"
+    ],
+    "tldr_summary": "La herencia islámica se basa en el grado de parentesco y carga financiera, no en el sexo; la mujer recibe la mitad solo en 4 casos, pero igual, más o todo en más de 30 escenarios.",
+    "logical_response": "Aislar un versículo ignora el sistema económico integral: el varón está obligado legalmente a pagar dote (mahr), vivienda y manutención total de esposa, hijos y parientes femeninas necesitadas, mientras la mujer conserva el 100 % de su herencia y sueldo sin obligación de gasto doméstico. En más de treinta casos (como padre y madre recibiendo 1/6 cada uno) iguala o supera al varón.",
+    "scriptural_response": "Corán 4:7 garantiza la herencia de ambos sexos y Corán 4:11 asigna exactamente un sexto idéntico a padre y madre cuando hay hijos.",
+    "tags": [
+      "Herencia",
+      "Derechos de la mujer",
+      "Equidad financiera"
+    ],
+    "references": [
+      "El Islam: Credo y Ley - Gran Imán Mahmoud Shaltut",
+      "El Islam, la mujer y la familia - Sheij M. al-Ghazali y Dr. Muhammad Imara",
+      "Organización familiar - Sheij Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-02",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Testimonio femenino: Diferencia entre testimonio, juramento y narración — ¿por qué dos mujeres en contratos financieros?",
+    "youth_phrasings": [
+      "¿Por qué vale la mitad el testimonio de una mujer?",
+      "¿Supone el Islam que olvidan más?"
+    ],
+    "tldr_summary": "Dos testigos mujeres en 2:282 se aplican únicamente a contratos formales de deuda comercial para apoyarse en un ámbito poco habitual; en juramentos conyugales valen igual, en temas femeninos basta una y en Hadiz valen 100 %.",
+    "logical_response": "El Islam jamás dudó de la mente femenina: en la transmisión religiosa (Hadiz), la palabra de una sola mujer como Aisha pesa igual que la del hombre; en el juramento conyugal (li'an) su palabra iguala a la del marido. El versículo 2:282 regula contratos mercantiles a plazo para que dos mujeres se respalden mutuamente ante la presión comercial.",
+    "scriptural_response": "Corán 2:282 («para que si una se equivoca, la otra se lo recuerde»), mientras Corán 24:6–9 equipara los juramentos.",
+    "tags": [
+      "Testimonio",
+      "Derecho",
+      "Contratos comerciales"
+    ],
+    "references": [
+      "El Islam: Credo y Ley - Gran Imán Mahmoud Shaltut",
+      "El Islam, la mujer y la familia - Sheij M. al-Ghazali y Dr. Muhammad Imara",
+      "Organización familiar - Sheij Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-03",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Qiwamah y conflicto conyugal: ¿Qué significa Qiwamah y cómo se interpreta «wa-dribuhunna» (4:34)?",
+    "youth_phrasings": [
+      "¿Permite el Islam golpear a la esposa?",
+      "¿Por qué manda el hombre sobre la mujer?"
+    ],
+    "tldr_summary": "Qiwamah es deber de sustento y protección, no dominio autoritario; ante una crisis grave, el tercer paso de 4:34 fue limitado estrictamente por el Profeta ﷺ y juristas a un gesto simbólico indoloro (como con un siwak), condenando todo maltrato.",
+    "logical_response": "Corán 4:34 vincula la responsabilidad familiar a la manutención económica. Ante crisis severas (nushuz), prescribe desescalar: diálogo sereno, distancia en el lecho y, previo al divorcio, una señal meramente simbólica. Ibn Abbas y los juristas la restringieron a un toque sin dolor ni marca (como un palillo siwak); el Profeta ﷺ jamás golpeó a una mujer.",
+    "scriptural_response": "Corán 4:34 funda la carga en el sustento; el Profeta ﷺ ordenó: «Tratad bien a las mujeres» y censuró duramente la violencia doméstica (Bujari).",
+    "tags": [
+      "Qiwamah",
+      "Ética conyugal",
+      "Protección"
+    ],
+    "references": [
+      "El Islam: Credo y Ley - Gran Imán Mahmoud Shaltut",
+      "El Islam, la mujer y la familia - Sheij M. al-Ghazali y Dr. Muhammad Imara",
+      "Organización familiar - Sheij Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-04",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Hiyab y modestia: ¿Es obligatorio el hiyab y por qué cubrirse la mujer en vez de exigir solo recato visual al hombre?",
+    "youth_phrasings": [
+      "¿Por qué cubrirse la mujer en vez de que el hombre aparte la vista?",
+      "¿Es el hiyab obligatorio o cultural?"
+    ],
+    "tldr_summary": "El hiyab es una obligación escritural para resguardar la dignidad; significativamente, Corán 24:30 ordena primero a los hombres bajar la mirada antes de dirigirse a las mujeres en 24:31: la responsabilidad es mutua.",
+    "logical_response": "La propia secuencia de Sura al-Nur desmiente que solo la mujer cargue el deber: ordena primero a los varones rigor visual y moral. Una ética social realista combina disciplina masculina y vestimenta sobria para que la mujer sea valorada por su intelecto y carácter. Aunque el velo facial (niqab) se debate, el hiyab general goza de consenso clásico.",
+    "scriptural_response": "Corán 24:30–31 manda sucesivamente a hombres y mujeres creyentes bajar la vista, guardar su castidad y cubrir el escote con el velo.",
+    "tags": [
+      "Hiyab",
+      "Bajar la mirada",
+      "Modestia"
+    ],
+    "references": [
+      "El Islam: Credo y Ley - Gran Imán Mahmoud Shaltut",
+      "El Islam, la mujer y la familia - Sheij M. al-Ghazali y Dr. Muhammad Imara",
+      "Organización familiar - Sheij Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-05",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Poliginia: ¿Por qué se permite al hombre limitada poligamia y se prohíbe a la mujer?",
+    "youth_phrasings": [
+      "¿Por qué puede un hombre tener cuatro esposas y la mujer solo un marido?",
+      "¿No es injusto hoy?"
+    ],
+    "tldr_summary": "El Islam limitó la poligamia ilimitada antigua a un máximo de cuatro bajo estricta condición de equidad; la poliandria se prohíbe para asegurar el linaje cierto, y la mujer puede pactar monogamia en su contrato matrimonial.",
+    "logical_response": "El Corán no inventó la poligamia sino que la acotó a cuatro imponiendo monogamia si se teme injusticia. Varios esposos confundirían la paternidad biológica y los derechos sucesorios del menor. Además, la jurisprudencia hanbalí y moderna permite a la novia estipular una cláusula de monogamia vinculante en su contrato.",
+    "scriptural_response": "Corán 4:3: «Pero si teméis no ser justos, entonces una sola.»",
+    "tags": [
+      "Poliginia",
+      "Derecho familiar",
+      "Linaje"
+    ],
+    "references": [
+      "El Islam: Credo y Ley - Gran Imán Mahmoud Shaltut",
+      "El Islam, la mujer y la familia - Sheij M. al-Ghazali y Dr. Muhammad Imara",
+      "Organización familiar - Sheij Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-06",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Divorcio y Khul': ¿Por qué el talâq unilateral corresponde al marido y cómo puede la mujer disolver el matrimonio?",
+    "youth_phrasings": [
+      "¿Por qué el hombre divorcia directo y la mujer acude al juez?",
+      "¿Cómo sale la esposa de un matrimonio injusto?"
+    ],
+    "tldr_summary": "El divorcio unilateral recae en el marido porque asume todos los costos económicos (dote, pensión), frenando impulsos; la esposa dispone de cuatro vías: divorcio delegado en contrato, divorcio judicial por daño, Khul' sin falta probada y anulación.",
+    "logical_response": "Vincular el talâq a quien soporta las cargas económicas evita rupturas impulsivas. Al tiempo, la mujer nunca queda atrapada: mediante Khul' puede separarse devolviendo la dote (como aprobó el Profeta ﷺ a la esposa de Thabit ibn Qays), pedir divorcio judicial por maltrato conservando sus derechos financieros, o pactar facultad de divorcio en el contrato.",
+    "scriptural_response": "Corán 2:229 regula el Khul', aplicado en Sahih al-Bujari con la esposa de Thabit ibn Qays.",
+    "tags": [
+      "Divorcio",
+      "Khul'",
+      "Derechos conyugales"
+    ],
+    "references": [
+      "El Islam: Credo y Ley - Gran Imán Mahmoud Shaltut",
+      "El Islam, la mujer y la familia - Sheij M. al-Ghazali y Dr. Muhammad Imara",
+      "Organización familiar - Sheij Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-07",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Trabajo y liderazgo público: ¿Prohíbe el Islam a la mujer trabajar, dirigir o ser jueza?",
+    "youth_phrasings": [
+      "¿Encierra el Islam a la mujer en casa?",
+      "¿Qué significa «No prosperará un pueblo liderado por una mujer»?"
+    ],
+    "tldr_summary": "El Islam permite plenamente estudiar, emprender, ejercer la medicina y enseñar; el hadiz citado aludió al califato supremo en una crisis persa, mientras grandes juristas autorizan a mujeres en cargos ministeriales y judicatura.",
+    "logical_response": "Jadiya fue destacada comerciante, Umar nombró a al-Shifa inspectora de mercado y sabias enseñaron a grandes imames. El Islam honra la maternidad sin prohibir el empleo. El citado hadiz comentó la crisis dinástica sasánida y la mayoría lo restringe a la jefatura suprema estatal; hanafíes y al-Tabari permiten expresamente juezas en lo civil.",
+    "scriptural_response": "Corán 9:71 afirma la alianza social mutua de creyentes y creyentas, y Corán 4:32 asegura a ambos el fruto de su trabajo.",
+    "tags": [
+      "Trabajo femenino",
+      "Liderazgo",
+      "Judicatura"
+    ],
+    "references": [
+      "El Islam: Credo y Ley - Gran Imán Mahmoud Shaltut",
+      "El Islam, la mujer y la familia - Sheij M. al-Ghazali y Dr. Muhammad Imara",
+      "Organización familiar - Sheij Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "governance-01",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Apostasía y libertad de creencia: Conciliar «No hay coacción en la religión» con el hadiz sobre apostasía.",
+    "youth_phrasings": [
+      "¿Cómo hay libertad religiosa si dejar el Islam conlleva pena de muerte?",
+      "¿No fuerza eso la hipocresía?"
+    ],
+    "tldr_summary": "«No hay coacción en la religión» es un principio coránico absoluto; en la práctica profética la pena capital se aplicaba a «traición armada» ligada a rebelión y deserción al enemigo, no a dudas personales o cambio pacífico.",
+    "logical_response": "Obligar a fingir fe bajo amenaza crea hipocresía, más condenada en el Corán que la incredulidad abierta. El Profeta ﷺ permitió marcharse libremente a un beduino que pidió anular su juramento. Los hadices unen la sanción a «quien se escinde de la comunidad» —alta traición bélica, según al-Nakha'i, al-Thawri y juristas actuales como El-Awa.",
+    "scriptural_response": "Corán 2:256 («No hay coacción en la religión») y Corán 18:29 garantizan libre elección; Bujari y Muslim vinculan la pena a la secesión hostil.",
+    "tags": [
+      "Apostasía",
+      "Libertad de conciencia",
+      "Derecho público"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam - Grandes Sabios de Al-Azhar",
+      "Delito y pena en el derecho islámico - Sheij Muhammad Abu Zahra",
+      "El Islam y los derechos humanos - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-02",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Esclavitud y cautivos: ¿Por qué no abolió el Islam la esclavitud de golpe y cómo secó sus fuentes?",
+    "youth_phrasings": [
+      "¿Por qué no prohibió la esclavitud como el alcohol?",
+      "¿Qué significa «lo que poseen vuestras diestras»?"
+    ],
+    "tldr_summary": "La esclavitud era una estructura económica global; abolirla de la noche a la mañana sin red social habría sumido a millones en miseria. El Islam cerró toda fuente nueva salvo cautivos de guerra recíprocos mientras multiplicaba vías de liberación.",
+    "logical_response": "El Islam prohibió secuestros, servidumbre por deudas y esclavizar libres, reduciéndola al cautiverio bélico recíproco (priorizando rescate o gracia gratuita). Paralelamente convirtió la manumisión en expiación obligatoria de faltas, partida fija de Zakat, contrato exigible de autoliberación (mukatabah) e igualdad en alimento y vestido.",
+    "scriptural_response": "Corán 47:4 prescribe ante cautivos «gracia o rescate», Corán 24:33 ordena el contrato de liberación y el Profeta ﷺ los llamó «vuestros hermanos» (Bujari y Muslim).",
+    "tags": [
+      "Abolición",
+      "Cautivos de guerra",
+      "Reforma social"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam - Grandes Sabios de Al-Azhar",
+      "Delito y pena en el derecho islámico - Sheij Muhammad Abu Zahra",
+      "El Islam y los derechos humanos - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-03",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Penas Hudud: ¿Son crueles la amputación y lapidación o disuasivos excepcionales con requisitos casi imposibles?",
+    "youth_phrasings": [
+      "¿No es bárbaro cortar la mano a un ladrón?",
+      "¿Cómo operan lapidación y azotes en la sharia?"
+    ],
+    "tldr_summary": "Las penas Hudud rigen solo tras garantizar sustento básico, rodeadas de requisitos probatorios casi inalcanzables y la regla «apartad las penas ante la duda»: el robo por necesidad no conlleva amputación y el adulterio exige cuatro testigos oculares directos.",
+    "logical_response": "El califa Umar suspendió la pena del robo en época de hambruna porque primero debe asegurarse la suficiencia económica. Para el robo se exigen decenas de requisitos (valor mínimo, lugar cerrado, ausencia de necesidad). El adulterio requiere cuatro testigos íntegros viendo el acto a la vez —casi imposible fuera de exhibición pública— o los acusadores reciben 80 azotes por calumnia.",
+    "scriptural_response": "El Corán exige cuatro testigos oculares directos (24:4) y castiga la calumnia sin pruebas, mientras Omar suspendió la pena por robo en época de hambruna. En Sahih Muslim, el Profeta ﷺ examinaba los casos buscando toda vía legal de absolución ante la mínima duda.",
+    "tags": [
+      "Hudud",
+      "Justicia penal",
+      "Disuasión"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam - Grandes Sabios de Al-Azhar",
+      "Delito y pena en el derecho islámico - Sheij Muhammad Abu Zahra",
+      "El Islam y los derechos humanos - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-04",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Relación con no musulmanes: «Versículos de la espada», Yizya y lealtad (al-Wala wal-Bara).",
+    "youth_phrasings": [
+      "¿Manda el Corán luchar contra infieles y humillarlos con la Yizya?",
+      "¿Significa al-Wala wal-Bara odiar a los no musulmanes?"
+    ],
+    "tldr_summary": "Los versículos de combate se dirigían a agresores que rompieron tratados; la Yizya era un impuesto moderado de defensa que reemplazaba Zakat y servicio militar; al-Wala wal-Bara exige bondad y justicia hacia vecinos pacíficos.",
+    "logical_response": "Sura 60 traza la regla clara entre pacíficos y beligerantes: la bondad y equidad hacia no musulmanes pacíficos es mandato divino. Los pasajes de Sura 9 respondían a la ruptura del tratado de Hudaybiyyah. Los musulmanes pagaban Zakat y servían en el ejército; los no musulmanes quedaban exentos de ambos pagando Yizya (exentos mujeres, niños, pobres y clero, con reembolso si fallaba la defensa).",
+    "scriptural_response": "Corán 60:8: «Dios no os prohíbe ser bondadosos y equitativos con quienes no os combatieron por la religión ni os expulsaron de vuestros hogares.»",
+    "tags": [
+      "No musulmanes",
+      "Yizya",
+      "Convivencia"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam - Grandes Sabios de Al-Azhar",
+      "Delito y pena en el derecho islámico - Sheij Muhammad Abu Zahra",
+      "El Islam y los derechos humanos - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-05",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Yihad: Diferencia entre yihad defensivo y ofensivo, y condena categórica del terrorismo contra civiles.",
+    "youth_phrasings": [
+      "¿En qué se diferencian Yihad y terrorismo?",
+      "¿Permite el Yihad atacar países pacíficos o civiles?"
+    ],
+    "tldr_summary": "El Islam prohíbe tajantemente matar civiles, mujeres, niños, ancianos o religiosos y destruir infraestructura; el yihad defensivo repele agresiones, mientras el terrorismo viola cada norma de la sharia.",
+    "logical_response": "Siglos antes de los Convenios de Ginebra, el derecho islámico prohibió matar no combatientes, destruir cultivos y saquear. El terrorismo moderno que asesina inocentes sin autoridad legítima es antisharia. Si el yihad defensivo equivale a la legítima defensa universal, las campañas clásicas combatían imperios despóticos que bloqueaban la predicación pacífica —algo innecesario hoy con comunicación abierta.",
+    "scriptural_response": "Corán 5:32 equipara matar a un inocente con matar a toda la humanidad; Bujari y Muslim prohíben expresamente matar mujeres y niños.",
+    "tags": [
+      "Yihad",
+      "Ética bélica",
+      "Antiterrorismo"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam - Grandes Sabios de Al-Azhar",
+      "Delito y pena en el derecho islámico - Sheij Muhammad Abu Zahra",
+      "El Islam y los derechos humanos - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-06",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Arte, música y dibujo: ¿Cuál es la postura auténtica del Islam ante la belleza y la representación?",
+    "youth_phrasings": [
+      "¿Se opone el Islam a la música y al dibujo?",
+      "¿Por qué prohíben algunos hadices las imágenes?"
+    ],
+    "tldr_summary": "La civilización islámica brilló en arquitectura, caligrafía y poesía; las prohibiciones estrictas apuntaban a estatuas idolátricas e indecencia, mientras los eruditos divergen respetuosamente sobre música digna, fotografía y dibujo 2D educativo.",
+    "logical_response": "La belleza impregna la espiritualidad islámica. Los vetos iniciales erradicaron ídolos tridimensionales en una sociedad recién salida del paganismo y el entretenimiento obsceno. Hoy los consejos jurídicos distinguen la fotografía y el dibujo educativo en 2D de ídolos esculpidos, y sabios clásicos y modernos discrepan legítimamente sobre música sana sin inmoralidad.",
+    "scriptural_response": "Sahih Muslim: «Dios es Bello y ama la belleza», y Bujari/Muslim narran cantos alegres permitidos con pandero en bodas y fiestas.",
+    "tags": [
+      "Arte",
+      "Música",
+      "Fotografía y dibujo"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam - Grandes Sabios de Al-Azhar",
+      "Delito y pena en el derecho islámico - Sheij Muhammad Abu Zahra",
+      "El Islam y los derechos humanos - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "contemporary-01",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Homosexualidad e identidad de género: Distinguir inclinación involuntaria de conducta y criticar la ética del «mero consentimiento».",
+    "youth_phrasings": [
+      "Si alguien nace con inclinaciones distintas, ¿qué culpa tiene?",
+      "¿Por qué prohibirlo si ambos adultos consienten?"
+    ],
+    "tldr_summary": "El Islam separa los sentimientos internos no elegidos —sin pecado y meritorios si se sobrellevan con paciencia— de los actos deliberados; la ética familiar se apoya en la complementariedad biológica más allá del mero consentimiento.",
+    "logical_response": "Sentir una inclinación involuntaria no acarrea pecado, y quien se esfuerza con paciencia merece compasión y apoyo profesional. Respecto al «solo consentimiento», ningún sistema jurídico lo acepta como única regla moral (venta de órganos, suicidio asistido o incesto siguen prohibidos). La sharia fundamenta el matrimonio en la complementariedad varón-mujer.",
+    "scriptural_response": "Corán 30:21 presenta a la pareja hombre-mujer como signo de sosiego; Bujari y Muslim absuelven los meros pensamientos internos no ejecutados.",
+    "tags": [
+      "Identidad de género",
+      "Inclinación vs. acto",
+      "Filosofía moral"
+    ],
+    "references": [
+      "Observatorio de Al-Azhar contra el Extremismo y Academia de Investigación Islámica",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "Renovación civilizacional - Dr. Muhammad Imara y Sheij M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-02",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Depresión y salud mental: Rechazar la idea de que toda enfermedad psíquica se deba a poca fe o posesión.",
+    "youth_phrasings": [
+      "¿Por qué dicen al deprimido que solo rece más o está embrujado?",
+      "¿Chocan los antidepresivos con confiar en Dios?"
+    ],
+    "tldr_summary": "Los trastornos mentales suelen deberse a neuroquímica, genética o traumas como una cardiopatía o diabetes; acudir al psiquiatra y medicarse es mandato profético complementario a la oración.",
+    "logical_response": "Culpar de falta de fe a quien sufre depresión inflige daño injusto y retrasa su recuperación. El profeta Jacob lloró hasta perder la vista por la pena, y Compañeros piadosos sufrieron honda tristeza. El cerebro es un órgano físico: psicoterapia, fármacos recetados y serenidad espiritual cooperan juntos.",
+    "scriptural_response": "El Profeta ﷺ exhortó: «Buscad tratamiento médico, siervos de Dios, pues Dios no creó enfermedad sin crear su cura» (Ahmad y Sunan); Corán 12:84 narra el duelo de Jacob.",
+    "tags": [
+      "Salud mental",
+      "Depresión",
+      "Medicina"
+    ],
+    "references": [
+      "Observatorio de Al-Azhar contra el Extremismo y Academia de Investigación Islámica",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "Renovación civilizacional - Dr. Muhammad Imara y Sheij M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-03",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Modernidad y globalización: ¿Es el Islam atemporal o requiere «revisión» para encajar en la época actual?",
+    "youth_phrasings": [
+      "El mundo cambió en 1.400 años: ¿sirve una ley antigua en la era de la IA?",
+      "¿Debemos adaptar normas a estándares modernos?"
+    ],
+    "tldr_summary": "La atemporalidad del Islam nace del equilibrio entre un núcleo breve de valores inmutables y amplia flexibilidad administrativa, científica y civil mediante el ijtihad y el bien común.",
+    "logical_response": "Confundir la sharia con un manual rígido del siglo VII desconoce el fiqh. Las normas fijas protegen vida, razón, dignidad y justicia, dejando tecnología, economía, medicina e IA abiertas al ijtihad y al bienestar público (maslahah). Las crisis ecológicas y de sentido actuales prueban la urgencia de anclas morales estables.",
+    "scriptural_response": "Corán 5:6 («Dios no desea imponeros dificultad») y el dicho profético: «Vosotros conocéis mejor los asuntos de vuestra vida mundana» (Muslim).",
+    "tags": [
+      "Modernidad",
+      "Maqasid",
+      "Ijtihad"
+    ],
+    "references": [
+      "Observatorio de Al-Azhar contra el Extremismo y Academia de Investigación Islámica",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "Renovación civilizacional - Dr. Muhammad Imara y Sheij M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-04",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Sectarismo y escuelas jurídicas: ¿Por qué existen suníes, chiíes y madhhabs, y cuál es el grupo salvado?",
+    "youth_phrasings": [
+      "¿Por qué tantas ramas y escuelas en el Islam?",
+      "¿Quién representa el grupo salvado?"
+    ],
+    "tldr_summary": "Las cuatro escuelas jurídicas son metodologías académicas cooperativas con idéntico credo; las divisiones sectarias surgieron de crisis políticas tempranas, y se salva quien sigue sinceramente el Corán y la Sunna auténtica sin fanatismo.",
+    "logical_response": "Hanafíes, malikíes, shafi'íes y hanbalíes comparten exactamente la misma fe central y rezaban unos detrás de otros. Las fracturas sectarias (suníes/chiíes, jariyíes) surgieron de conflictos políticos tras la Primera Fitna. El criterio permanece claro: fidelidad sincera al Corán, a la Sunna verificada y a la unidad fraterna.",
+    "scriptural_response": "Corán 3:103 insta a aferrarse juntos a la cuerda de Dios y 4:115 advierte contra la división. En Sahih al-Bujari y Sahih Muslim, el Profeta ﷺ aseguró que un grupo permanecerá firme en la verdad del Corán y la Sunna auténtica.",
+    "tags": [
+      "Escuelas jurídicas",
+      "Unidad",
+      "Sectarismo"
+    ],
+    "references": [
+      "Observatorio de Al-Azhar contra el Extremismo y Academia de Investigación Islámica",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "Renovación civilizacional - Dr. Muhammad Imara y Sheij M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-05",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Extremismo y violencia: ¿Por qué citan el Corán los terroristas? ¿Cómo separar el texto del abuso humano?",
+    "youth_phrasings": [
+      "Si el Islam es pacífico, ¿por qué citan versículos los radicales?",
+      "¿Cómo distinguir la interpretación auténtica de la extremista?"
+    ],
+    "tldr_summary": "Los extremistas descontextualizan versículos como un delincuente manipula la ley; la lectura auténtica interpreta cada pasaje a la luz del Corán íntegro, del contexto histórico y del consenso sabio que protege la vida humana.",
+    "logical_response": "El Profeta ﷺ predijo explícitamente fanáticos que recitarían el Corán con fervor «sin que pase de sus gargantas», y los primeros jariyíes aplicaron versículos bélicos contra musulmanes pacíficos. Tres salvaguardas desenmascaran el abuso: lectura integral frente a recortes aislados, contexto guerra/paz y consenso mundial de los eruditos contra el terror.",
+    "scriptural_response": "Corán 3:7 advierte contra quienes buscan discordia siguiendo lo equívoco; Sahih al-Bujari describe explícitamente a dichos fanáticos.",
+    "tags": [
+      "Refutar extremismo",
+      "Hermenéutica",
+      "Jariyíes"
+    ],
+    "references": [
+      "Observatorio de Al-Azhar contra el Extremismo y Academia de Investigación Islámica",
+      "Verdades del Islam frente a las dudas - Prof. Mahmoud Hamdy Zaqzouq",
+      "Renovación civilizacional - Dr. Muhammad Imara y Sheij M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "existential-09",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Nuevo ateísmo y cientificismo: ¿Es real únicamente lo que se mide en un laboratorio?",
+    "youth_phrasings": [
+      "¿Por qué creer en Dios si la ciencia experimental no lo detecta?",
+      "El cientificismo afirma que solo existe la materia física"
+    ],
+    "tldr_summary": "Afirmar que 'solo la ciencia de laboratorio da verdad' se refuta a sí mismo, pues esa frase no se demuestra en un tubo de ensayo. Lógica, matemáticas, ética e historia trascienden la medición física.",
+    "logical_response": "Hay una diferencia esencial entre ciencia empírica y 'cientificismo', la ideología que reduce todo a materia. La propia ciencia descansa sobre axiomas filosóficos no experimentales como la lógica matemática, la memoria y la causalidad. Exigir ver al Creador bajo un microscopio equivale a exigir que el pintor exista físicamente dentro del óleo.",
+    "scriptural_response": "Corán 41:53 declara: 'Les mostraremos Nuestros signos en los horizontes y en sí mismos', y Corán 52:35 interpela a la razón sobre el origen de la creación.",
+    "tags": [
+      "Nuevo ateísmo",
+      "Cientificismo",
+      "Filosofía de la ciencia"
+    ],
+    "references": [
+      "Enciclopedia de ideologías contemporáneas — Ateísmo y materialismo",
+      "Islam y Filosofía - Prof. Mahmoud Hamdy Zaqzouq",
+      "La Gran Noticia - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-10",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y filosóficas",
+    "question_title": "Nihilismo y sentido de la vida: ¿Cómo responde el Islam al vacío existencial?",
+    "youth_phrasings": [
+      "¿Qué sentido tiene la vida si al final todos morimos?",
+      "El nihilismo dice que existir no tiene propósito objetivo"
+    ],
+    "tldr_summary": "El materialismo puro conduce lógicamente al nihilismo porque los átomos ciegos no generan valor. El Islam fundamenta el sentido en la adoración consciente, el cuidado ético de la tierra y la justicia eterna.",
+    "logical_response": "Si vivir fuera un destello accidental entre dos nadas sin Creador, todo sentido se volvería ilusión. El Islam construye un propósito duradero sobre tres pilares: libertad interior respecto a las pasiones, mayordomía constructiva (imarah) mediante el saber y la misericordia, y justicia eterna donde ninguna buena obra se pierde.",
+    "scriptural_response": "Corán 23:115 pregunta: '¿Acaso pensasteis que Os creamos en vano?', y Corán 67:2 afirma que la vida prueba quién obra mejor.",
+    "tags": [
+      "Sentido de la vida",
+      "Nihilismo",
+      "Propósito"
+    ],
+    "references": [
+      "Ihya Ulum al-Din - Imam Abu Hamid al-Ghazali",
+      "Enciclopedia de las Bellezas del Islam",
+      "Al-Tafsir al-Wasit - Gran Imam Prof. Muhammad Sayyid Tantawi"
+    ]
+  },
+  {
+    "id": "science-06",
+    "category_id": "science",
+    "category": "Ciencia moderna y Corán",
+    "question_title": "Ajuste fino cósmico: ¿La hipótesis del multiverso hace innecesario al Creador?",
+    "youth_phrasings": [
+      "Algunos físicos proponen infinitos universos para explicar el nuestro por azar",
+      "¿Cómo responde la teología islámica al multiverso?"
+    ],
+    "tldr_summary": "La precisión extrema de las constantes físicas es un hecho científico observado. Un multiverso inobservable solo desplaza la cuestión: ¿qué calibró las leyes exactas del propio mecanismo generador de universos?",
+    "logical_response": "La astrofísica moderna muestra que mínimas variaciones en la gravedad o fuerzas nucleares impedirían estrellas y vida orgánica. Incluso un hipotético 'generador de multiversos' exigiría leyes matemáticas sumamente precisas para producir siquiera un universo habitable.",
+    "scriptural_response": "Corán 54:49 declara: 'Todo lo hemos creado con exacta medida', y Corán 27:88 exalta la perfección de la obra divina.",
+    "tags": [
+      "Ajuste fino",
+      "Multiverso",
+      "Cosmología"
+    ],
+    "references": [
+      "Bayan al-Islam Vol. 4: Signos científicos y cosmológicos",
+      "El Islam en la era de la ciencia - Prof. Mahmoud Hamdy Zaqzouq",
+      "Estudios sobre la inimitabilidad del Corán - Prof. Mustafa Muslim"
+    ]
+  },
+  {
+    "id": "science-07",
+    "category_id": "science",
+    "category": "Ciencia moderna y Corán",
+    "question_title": "Inteligencia artificial y alma: ¿Desafía la IA el concepto islámico del espíritu y qué ética rige?",
+    "youth_phrasings": [
+      "¿Podría la inteligencia artificial desarrollar algún día alma o conciencia real?",
+      "¿Cuál es la postura de Al-Azhar sobre robótica e IA?"
+    ],
+    "tldr_summary": "La IA es cálculo estadístico avanzado sin conciencia subjetiva, libre albedrío ni alma. El Islam fomenta su uso beneficioso manteniendo toda responsabilidad moral y legal en los humanos.",
+    "logical_response": "La fluidez lingüística automática no equivale a conciencia vivida ni espíritu humano (ruh). Las redes neuronales calculan probabilidades sin sentir dolor ni deber ético. La Academia de Al-Azhar y Dar al-Ifta respaldan la IA en medicina y educación prohibiendo el engaño (deepfakes) y la violación de privacidad.",
+    "scriptural_response": "Corán 45:13 resalta el aprovechamiento de la naturaleza al servicio humano, y Corán 17:85 enseña que la esencia del espíritu pertenece al mandato divino.",
+    "tags": [
+      "Inteligencia artificial",
+      "Conciencia",
+      "Ética tecnológica"
+    ],
+    "references": [
+      "Fatwas de Dar al-Ifta de Egipto sobre tecnología contemporánea",
+      "Declaraciones de Al-Azhar sobre ética en IA",
+      "Enciclopedia de conceptos islámicos generales"
+    ]
+  },
+  {
+    "id": "quran-07",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "La división de la Luna: ¿Ocurrió realmente el milagro y debe dejar una cicatriz geológica hoy?",
+    "youth_phrasings": [
+      "Si la Luna se partió, ¿por qué no lo registró todo el planeta?",
+      "¿Lo demostró la NASA o un milagro no requiere grieta permanente?"
+    ],
+    "tldr_summary": "La partición lunar es un milagro confirmado por el Corán y hadices auténticos en La Meca de noche. Su restauración milagrosa no exige dejar una fisura eterna ni todo el globo tenía noche despejada a la vez.",
+    "logical_response": "Sucedió de noche ante los escépticos mequíes, igual que abrir el mar para Moisés. No todos los continentes tenían noche simultánea ni cielo despejado, y restaurar un astro no obliga a dejar una cicatriz abierta. Los eruditos de Al-Azhar basan los milagros en transmisión auténtica antes que en fotos lunares ambiguas.",
+    "scriptural_response": "Corán 54:1-2 afirma: 'La Hora se ha acercado y la Luna se ha partido', corroborado por varios compañeros en Sahih al-Bujari y Muslim.",
+    "tags": [
+      "División de la Luna",
+      "Milagros",
+      "Sura al-Qamar"
+    ],
+    "references": [
+      "Bayan al-Islam Vol. 1: El Noble Corán",
+      "Al-Tafsir al-Wasit (Sura al-Qamar) - Gran Imam Tantawi",
+      "Al-Intisarat al-Islamiyyah - Imam al-Tufi"
+    ]
+  },
+  {
+    "id": "quran-08",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "El relato apócrifo de los 'Gharaniq' (versos satánicos): ¿Alteró Satanás la recitación profética ﷺ?",
+    "youth_phrasings": [
+      "¿Elogió el Profeta ídolos mequíes culpando luego al demonio?",
+      "¿Por qué algunos libros históricos antiguos mencionan esa historia?"
+    ],
+    "tldr_summary": "La historia de los Gharaniq es falsa en su cadena e incoherente en su texto. Maestros como al-Bayhaqi, Ibn Hajar y al-Qurtubi la rechazaron por contradecir la preservación del Corán y el resto de la Sura.",
+    "logical_response": "Ninguna colección auténtica de hadices recoge tal episodio; todas sus versiones poseen cadenas rotas y débiles. Textualmente es imposible: la Sura an-Najm condena explícitamente esos mismos ídolos pocos versículos después, y Quraysh habría explotado tal retractación en su propaganda—hecho que jamás ocurrió.",
+    "scriptural_response": "Corán 15:9 garantiza la custodia total de la revelación, y los exégetas explican Corán 22:52 como dudas sembradas por Satanás en oyentes hostiles.",
+    "tags": [
+      "Gharaniq",
+      "Preservación del Corán",
+      "Crítica histórica"
+    ],
+    "references": [
+      "Bayan al-Islam Vol. 1 & Vol. 3",
+      "Al-Tafsir al-Wasit (Suras al-Hajj y an-Najm) - Tantawi",
+      "Al-Shifa - Qadi Iyad y refutaciones de Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-09",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "Clasificación del Hadiz: ¿Cómo distinguieron los eruditos los relatos auténticos (Sahih), débiles y fabricados?",
+    "youth_phrasings": [
+      "Si circularon miles de hadices falsos, ¿cómo confiar en alguno?",
+      "¿Por qué aparecen relatos débiles en obras clásicas?"
+    ],
+    "tldr_summary": "El surgimiento de falsificadores impulsó a los sabios musulmanes a crear la ciencia documental más estricta de la historia (crítica de transmisores y texto), aislando toda invención en obras especializadas.",
+    "logical_response": "Los billetes falsos no invalidan la moneda legítima, sino explican los controles estrictos. Los maestros del hadiz exigieron cinco condiciones: cadena ininterrumpida, rectitud moral, memoria precisa, ausencia de contradicción y ausencia de defecto oculto, además del examen textual.",
+    "scriptural_response": "Corán 49:6 ordena verificar toda noticia recibida, y el hadiz mutawatir en Bujari y Muslim advierte severamente contra mentir sobre el Profeta ﷺ.",
+    "tags": [
+      "Crítica del Hadiz",
+      "Isnad",
+      "Autenticidad"
+    ],
+    "references": [
+      "Defensa de la Sunna - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Bayan al-Islam Vol. 2: La Sunna",
+      "Al-Wasit en ciencias del Hadiz - Abu Shahbah"
+    ]
+  },
+  {
+    "id": "sunnah-10",
+    "category_id": "sunnah",
+    "category": "Sunna profética y ciencias del Hadiz",
+    "question_title": "Sunna legislativa frente a asuntos mundanos: ¿Es ley religiosa vinculante cada práctica agrícola o médica?",
+    "youth_phrasings": [
+      "¿Impide la Sunna innovar en medicina y tecnología?",
+      "¿Qué significa 'Vosotros conocéis mejor los asuntos de vuestro mundo'?"
+    ],
+    "tldr_summary": "La teoría jurídica de Al-Azhar distingue con rigor la revelación normativa de las costumbres humanas y opiniones técnicas mundanas, dejando la ciencia y la medicina plenamente abiertas al progreso.",
+    "logical_response": "Usul al-Fiqh diferencia los roles del Profeta ﷺ: mensajero que transmite ley divina frente a persona con opiniones técnicas cotidianas. Al polinizar palmeras en Medina aclaró en Sahih Muslim: 'Cuando os mande algo de vuestra religión, tomadlo; sobre asuntos técnicos mundanos, vosotros sabéis más.'",
+    "scriptural_response": "Sahih Muslim recoge esta máxima histórica, y Corán 29:20 invita a estudiar la creación mediante la observación racional.",
+    "tags": [
+      "Asuntos mundanos",
+      "Usul al-Fiqh",
+      "Progreso científico"
+    ],
+    "references": [
+      "Verdades del Islam - Prof. Mahmoud Hamdy Zaqzouq",
+      "El Islam: Credo y Ley - Gran Imam Mahmoud Shaltut",
+      "Al-Ihkam - Imam al-Qarafi"
+    ]
+  },
+  {
+    "id": "seerah-08",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Al-Isra wal-Mi'raj: ¿Cómo armonizar el Viaje Nocturno corporal con la física moderna y la razón?",
+    "youth_phrasings": [
+      "¿Cómo pudo un cuerpo humano viajar de La Meca a Jerusalén y los cielos en una noche?",
+      "¿Fue este viaje solo espiritual o físico?"
+    ],
+    "tldr_summary": "Al-Isra wal-Mi'raj fue un milagro divino para consolar al Profeta ﷺ tras el Año de la Tristeza. Todo milagro supera las reglas ordinarias de transporte, y la relatividad moderna mostró que el tiempo es flexible.",
+    "logical_response": "Exigir a un milagro reglas de aviación ordinaria ignora su definición como acción del Creador de las leyes físicas. Si hubiera sido un simple sueño, los idólatras de La Meca no habrían protestado. Además, la relatividad de Einstein demostró que el tiempo se dilata según velocidad y gravedad.",
+    "scriptural_response": "Corán 17:1 proclama el viaje nocturno de La Meca a al-Aqsa, y Sahih al-Bujari documenta la descripción precisa de Jerusalén dada por el Profeta ﷺ.",
+    "tags": [
+      "Isra y Miraj",
+      "Relatividad temporal",
+      "Sira"
+    ],
+    "references": [
+      "Bayan al-Islam Vol. 3: Biografía Profética",
+      "Al-Tafsir al-Wasit (Sura al-Isra) - Gran Imam Tantawi",
+      "Fiqh al-Seerah - Sheij M. al-Ghazali y Dr. al-Buti"
+    ]
+  },
+  {
+    "id": "seerah-09",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Tratado de Hudaybiyyah: ¿Por qué aceptó el Profeta ﷺ cláusulas duras y por qué se llamó 'Victoria Clara'?",
+    "youth_phrasings": [
+      "¿Por qué aceptó el Profeta términos aparentemente desventajosos en lugar de combatir?",
+      "¿Cómo podía llamarse victoria aplazar la peregrinación?"
+    ],
+    "tldr_summary": "Hudaybiyyah mostró estadismo profético priorizando la paz y el diálogo libre sobre la vanidad militar. Durante dos años de tregua abrazaron el Islam más personas que en los dieciocho años previos.",
+    "logical_response": "Al elegir la paz, el Profeta ﷺ logró que Quraysh reconociera al Estado de Medina como par soberano y detuvo la guerra. Al hablarse libremente en seguridad, la verdad convenció por sí sola y la comunidad pasó de 1.400 a 10.000 personas en solo dos años.",
+    "scriptural_response": "Corán 48:1 lo denomina 'una victoria evidente', y Sahih al-Bujari recoge el testimonio de los compañeros sobre el enorme avance logrado gracias a la paz.",
+    "tags": [
+      "Hudaybiyyah",
+      "Diplomacia",
+      "Cultura de paz"
+    ],
+    "references": [
+      "El Sello de los Profetas - Imam Muhammad Abu Zahra",
+      "Enciclopedia de las Bellezas del Islam — Paz y tratados",
+      "Sahih al-Bujari — Libro de las Condiciones"
+    ]
+  },
+  {
+    "id": "women-08",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Feminismo y complementariedad: ¿Exige la justicia roles mecánicamente idénticos o equidad complementaria?",
+    "youth_phrasings": [
+      "¿Por qué habla el Islam de roles complementarios en vez de igualdad idéntica?",
+      "El feminismo moderno interpreta cualquier distinción legal como discriminación"
+    ],
+    "tldr_summary": "El Islam establece igualdad absoluta en dignidad humana, intelecto, responsabilidad moral y recompensa espiritual, combinando derechos civiles con equidad familiar complementaria que protege a la madre.",
+    "logical_response": "Obligaciones idénticas no equivalen siempre a justicia: exigir a una madre embarazada o lactante la misma carga financiera que al esposo resultaría injusto. El Islam protege la plena igualdad humana y civil mientras asigna legalmente al esposo la manutención económica del hogar.",
+    "scriptural_response": "Corán 4:1 recuerda la creación común desde una sola alma, Corán 16:97 promete igual vida buena a ambos sexos y el Profeta ﷺ afirmó que las mujeres son hermanas gemelas de los varones.",
+    "tags": [
+      "Feminismo",
+      "Equidad familiar",
+      "Complementariedad"
+    ],
+    "references": [
+      "Solidaridad social en el Islam - Gran Imam Mahmoud Shaltut",
+      "Condición de la mujer - Dr. M. Imara y Observatorio de Al-Azhar",
+      "Enciclopedia de conceptos islámicos generales"
+    ]
+  },
+  {
+    "id": "women-09",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Independencia financiera y dote: ¿Tiene el esposo derecho al salario de su mujer y es el Mahr un precio?",
+    "youth_phrasings": [
+      "¿Puede un marido tomar legalmente el sueldo de su esposa trabajadora?",
+      "¿El mahr compra a la novia o la honra?"
+    ],
+    "tldr_summary": "El Islam otorgó a la mujer plena autonomía financiera hace 1.400 años: su sueldo y bienes le pertenecen exclusivamente, y el Mahr es un regalo nupcial de honor ('nihlah'), jamás un precio.",
+    "logical_response": "Siglos antes de que las leyes occidentales permitieran cuentas independientes a mujeres casadas, el derecho islámico garantizó a la esposa soberanía total sobre sus bienes, contratos y salarios mientras el esposo asume el sustento familiar. El Corán llama al Mahr 'nihlah' — obsequio libre directo para la novia.",
+    "scriptural_response": "Corán 4:4 manda entregar la dote con generosidad, y Corán 4:32 protege las ganancias propias tanto de hombres como de mujeres.",
+    "tags": [
+      "Autonomía financiera",
+      "Mahr",
+      "Derechos de la esposa"
+    ],
+    "references": [
+      "Fatwas de Dar al-Ifta — Derechos financieros de la esposa",
+      "Gran Imam Mahmoud Shaltut — Enseñanzas coránicas",
+      "Fiqh al-Sunnah - Sheij Sayyid Sabiq (Al-Azhar)"
+    ]
+  },
+  {
+    "id": "women-10",
+    "category_id": "women",
+    "category": "Mujer, familia y sociedad",
+    "question_title": "Mujer viajando sola: ¿Por qué mencionaron los hadices un mahram y cómo lo aplica Dar al-Ifta hoy?",
+    "youth_phrasings": [
+      "¿Está prohibido que una mujer vuele sola por estudios o trabajo?",
+      "¿Por qué restringían los textos clásicos los viajes en solitario?"
+    ],
+    "tldr_summary": "La restricción histórica respondía a la inseguridad física en rutas desérticas peligrosas. Basándose en principios malikíes y shafi'íes, Dar al-Ifta permite hoy viajar sola mediante transporte moderno seguro.",
+    "logical_response": "La jurisprudencia de Al-Azhar distingue cultos atemporales de normas protectoras ligadas a la seguridad pública. Antaño cruzar desiertos sola exponía a bandidos. Más aún, el Profeta ﷺ profetizó en Sahih al-Bujari una época segura en la que una mujer viajaría sola de Irak a La Meca sin temor; los aeropuertos seguros cumplen exactamente ese fin.",
+    "scriptural_response": "Sahih al-Bujari registra dicha profecía sobre viajes seguros femeninos, y Corán 22:78 declara que Dios no impone dificultad injusta en la religión.",
+    "tags": [
+      "Viaje femenino",
+      "Maqasid",
+      "Seguridad"
+    ],
+    "references": [
+      "Fatwas de Dar al-Ifta — El viaje femenino en la era moderna",
+      "La Facilidad del Islam - Gran Imam Mahmoud Shaltut",
+      "Enciclopedia de conceptos islámicos generales"
+    ]
+  },
+  {
+    "id": "governance-07",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Ciudadanía igualitaria y no musulmanes: ¿Cómo concibe el Islam la igualdad cívica en el Estado moderno?",
+    "youth_phrasings": [
+      "¿Son los no musulmanes ciudadanos de segunda categoría en el Islam?",
+      "¿Cuál es la postura oficial de Al-Azhar sobre la ciudadanía?"
+    ],
+    "tldr_summary": "La Carta de Medina estableció la ciudadanía contractual igualitaria ('mismos derechos y deberes'), y la Declaración de Al-Azhar sobre Ciudadanía reafirma plena igualdad constitucional para todos.",
+    "logical_response": "No deben confundirse estructuras fiscales imperiales antiguas con el pacto cívico originario islámico. La Constitución de Medina declaró a musulmanes y no musulmanes pacíficos una sola comunidad cívica con defensa compartida y libertad religiosa. El histórico Documento de Al-Azhar rechaza el término discriminatorio de 'minoría'.",
+    "scriptural_response": "Corán 60:8 ordena justicia y bondad hacia los conciudadanos pacíficos, y el Profeta ﷺ advirtió contra cualquier injusticia hacia un ciudadano amparado por pacto (Abu Dawud).",
+    "tags": [
+      "Ciudadanía",
+      "Carta de Medina",
+      "Derechos humanos"
+    ],
+    "references": [
+      "Documento de Al-Azhar sobre Libertades y Ciudadanía",
+      "Enciclopedia de conceptos islámicos generales",
+      "Islam, minorías y derechos humanos - Dr. M. Imara"
+    ]
+  },
+  {
+    "id": "governance-08",
+    "category_id": "governance",
+    "category": "Libertades, penas y gobernanza",
+    "question_title": "Ecología y clima: ¿Aborda el Islam la contaminación, la crisis climática y el bienestar animal?",
+    "youth_phrasings": [
+      "¿Se ocupan los textos islámicos del medio ambiente y del clima?",
+      "¿Tiene permiso el ser humano para explotar la naturaleza sin límite?"
+    ],
+    "tldr_summary": "El Islam nombra a la humanidad administradora responsable ('jalifa') de la tierra—prohibiendo derrochar agua, contaminar y maltratar animales, mientras plantar árboles cuenta como caridad continua.",
+    "logical_response": "Las crisis ecológicas brotan de tratar la naturaleza como mercancía inerte. En el Islam toda la creación guarda un equilibrio sagrado que está prohibido corromper. El derecho islámico clásico creó reservas naturales (hima), prohibió contaminar aguas y prohibió malgastar agua incluso junto a un río caudaloso.",
+    "scriptural_response": "Corán 7:56 ordena no corromper la tierra tras su reforma, y Bujari y Muslim recogen que plantar un árbol del que coma un ave o humano vale como caridad permanente.",
+    "tags": [
+      "Ética ambiental",
+      "Ecología",
+      "Bienestar animal"
+    ],
+    "references": [
+      "Enciclopedia de conceptos islámicos generales — Medio Ambiente",
+      "Enciclopedia de las Bellezas del Islam — Bondad hacia la creación",
+      "Declaraciones de Al-Azhar sobre clima y sostenibilidad"
+    ]
+  },
+  {
+    "id": "contemporary-06",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Redes sociales y caos de fatwas: ¿Cómo afrontar videos virales que siembran dudas rápidas?",
+    "youth_phrasings": [
+      "Clips de 30 segundos en redes provocan graves dudas en instantes",
+      "¿Cómo distinguir dictámenes fiables entre miles de cuentas aleatorias?"
+    ],
+    "tldr_summary": "Los videos virales buscan impacto emocional, nunca rigor académico. La lucidez digital exige verificar las fuentes primarias, leer el contexto y acudir a instituciones reconocidas.",
+    "logical_response": "Los algoritmos premian la polémica comprimiendo temas históricos complejos en treinta segundos. La disciplina coránica protege con cuatro hábitos: comprobar citas en obras originales, leer el contexto entero, consultar instituciones sólidas como Al-Azhar y Dar al-Ifta, y cultivar una formación equilibrada.",
+    "scriptural_response": "Corán 16:43 instruye: 'Preguntad a la gente de conocimiento si no sabéis', y Corán 4:83 previene contra difundir rumores sin verificación competente.",
+    "tags": [
+      "Redes sociales",
+      "Alfabetización digital",
+      "Ética de la fatwa"
+    ],
+    "references": [
+      "Publicaciones digitales del Observatorio de Al-Azhar",
+      "Criterios de Dar al-Ifta para consultas en línea",
+      "Bayan al-Islam — Introducción metodológica"
+    ]
+  },
+  {
+    "id": "existential-11",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Deísmo: Si ya creo en un Creador, ¿por qué necesito religiones y profetas?",
+    "youth_phrasings": [
+      "Deísmo: Si ya creo en un Creador, ¿por qué necesito religiones y profetas?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Creer en un Creador sabio implica que no dejaría a la humanidad sin guía sobre su propósito, moral objetiva y eternidad.",
+    "logical_response": "La razón intuye un Creador, pero solo la revelación aclara el más allá y la justicia universal.",
+    "scriptural_response": "Corán 23:115 y 6:91 confirman el sentido de la creación y la profecía.",
+    "tags": [
+      "Deism",
+      "Revelation",
+      "Purpose"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-12",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Agnosticismo: ¿Castiga Dios a quien busca sinceramente aunque aún dude?",
+    "youth_phrasings": [
+      "Agnosticismo: ¿Castiga Dios a quien busca sinceramente aunque aún dude?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Dios jamás castiga la búsqueda sincera antes de que la verdad sea clara; la culpa recae solo en el rechazo arrogante.",
+    "logical_response": "Al-Azhar distingue con claridad entre duda honesta y terquedad.",
+    "scriptural_response": "Corán 17:15, 2:286 y 29:69 aseguran justicia y guía.",
+    "tags": [
+      "Agnosticism",
+      "Sincere Doubt",
+      "Divine Justice"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-13",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Origen psicológico: ¿Fue inventada la religión por miedo a la muerte?",
+    "youth_phrasings": [
+      "Origen psicológico: ¿Fue inventada la religión por miedo a la muerte?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Una necesidad humana no refuta su objeto: el hambre indica comida real, y la búsqueda de sentido apunta a Dios.",
+    "logical_response": "La religión impone deberes estrictos incluso a los poderosos.",
+    "scriptural_response": "Corán 30:30 y 41:53 señalan la disposición innata (fitrah) hacia el Creador.",
+    "tags": [
+      "Origin of Religion",
+      "Fitrah",
+      "Atheism Critique"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-14",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Paradoja de omnipotencia: ¿Puede Dios crear una piedra tan pesada que no pueda levantar?",
+    "youth_phrasings": [
+      "Paradoja de omnipotencia: ¿Puede Dios crear una piedra tan pesada que no pueda levantar?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "La omnipotencia abarca todo lo lógicamente posible, no contradicciones sin sentido como un círculo cuadrado.",
+    "logical_response": "Una roca superior a un poder infinito es un juego verbal contradictorio.",
+    "scriptural_response": "Corán 42:11 y 2:20 afirman la perfección absoluta de Dios.",
+    "tags": [
+      "Omnipotence Paradox",
+      "Logic",
+      "Theology"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-15",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Moral sin religión: ¿Se puede ser buena persona sin creer en Dios?",
+    "youth_phrasings": [
+      "Moral sin religión: ¿Se puede ser buena persona sin creer en Dios?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Los no creyentes hacen el bien gracias a la conciencia innata, pero el materialismo puro no puede fundamentar un deber moral objetivo.",
+    "logical_response": "Sin Dios, los valores se vuelven convenciones relativas.",
+    "scriptural_response": "Corán 91:7-8 y el hadiz sobre el noble carácter destacan la conciencia.",
+    "tags": [
+      "Moral Argument",
+      "Ethics",
+      "Fitrah"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-16",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Dios de los huecos: ¿Volverá la ciencia obsoleta la idea de Dios?",
+    "youth_phrasings": [
+      "Dios de los huecos: ¿Volverá la ciencia obsoleta la idea de Dios?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "La fe se basa en el orden cósmico, no en lagunas de ignorancia; entender las leyes apunta al Legislador.",
+    "logical_response": "Descifrar el código de un programa nunca niega al programador.",
+    "scriptural_response": "Corán 3:190 y 27:88 invitan a contemplar la precisión del universo.",
+    "tags": [
+      "God of the Gaps",
+      "Philosophy of Science",
+      "Cosmic Order"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-17",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Profecía y revelación: ¿Por qué enviados humanos y cómo distinguir la revelación de la imaginación?",
+    "youth_phrasings": [
+      "Profecía y revelación: ¿Por qué enviados humanos y cómo distinguir la revelación de la imaginación?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "La humanidad necesita modelos vivos; la coherencia coránica de 23 años por alguien iletrado excluye la autoilusión.",
+    "logical_response": "Incluso registra suaves correcciones dirigidas al propio Profeta ﷺ.",
+    "scriptural_response": "Corán 6:9 y 29:48 explican la sabiduría de los mensajeros humanos.",
+    "tags": [
+      "Prophethood",
+      "Revelation",
+      "Quran Authenticity"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-18",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Resurrección corporal: ¿Cómo reviven los cuerpos deshechos y por qué hay goces concretos en el Paraíso?",
+    "youth_phrasings": [
+      "Resurrección corporal: ¿Cómo reviven los cuerpos deshechos y por qué hay goces concretos en el Paraíso?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Quien creó la vida de materia inerte puede recomponerla fácilmente; el premio honra cuerpo y alma juntos.",
+    "logical_response": "Reconstruir es más concebible que originar de la nada.",
+    "scriptural_response": "Corán 36:79-81 demuestra la facilidad de la resurrección.",
+    "tags": [
+      "Resurrection",
+      "Hereafter",
+      "Justice"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-19",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Creación de Satanás: ¿Por qué Dios dejó a Iblis tentar a la humanidad?",
+    "youth_phrasings": [
+      "Creación de Satanás: ¿Por qué Dios dejó a Iblis tentar a la humanidad?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Iblis cayó por soberbia elegida libremente; su plazo prueba la fidelidad humana sin forzar a nadie.",
+    "logical_response": "En el Juicio, Satanás admite que solo invitó y nunca obligó.",
+    "scriptural_response": "Corán 15:42 y 14:22 confirman la libertad y responsabilidad humana.",
+    "tags": [
+      "Satan",
+      "Moral Trial",
+      "Free Will"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-20",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Científicos occidentales: ¿Por qué muchos grandes científicos actuales no son creyentes?",
+    "youth_phrasings": [
+      "Científicos occidentales: ¿Por qué muchos grandes científicos actuales no son creyentes?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "La brillantez en física no implica haber estudiado teología; la verdad se mide por argumentos, no mayorías.",
+    "logical_response": "Pioneros como Newton, Maxwell o Planck creyeron en un Creador.",
+    "scriptural_response": "Corán 12:103 y 35:28 recuerdan que la mayoría no define la verdad.",
+    "tags": [
+      "Scientists",
+      "Authority Fallacy",
+      "Evidence"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-01",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Sequedad en la oración: Rezo sin sentir emoción profunda, ¿soy hipócrita?",
+    "youth_phrasings": [
+      "Sequedad en la oración: Rezo sin sentir emoción profunda, ¿soy hipócrita?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Las fluctuaciones emocionales son humanas; entristecerse por falta de concentración muestra fe sincera.",
+    "logical_response": "El Profeta ﷺ tranquilizó a Handhala cuando su fervor bajaba en casa.",
+    "scriptural_response": "Corán 57:16 y Sahih Muslim brindan consuelo al corazón.",
+    "tags": [
+      "Iman Slump",
+      "Khushu",
+      "Youth Faith"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-02",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Súplicas sin respuesta: ¿Por qué mi dua tarda mientras otros prosperan sin rezar?",
+    "youth_phrasings": [
+      "Súplicas sin respuesta: ¿Por qué mi dua tarda mientras otros prosperan sin rezar?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Ninguna súplica sincera se pierde: se concede, evita un mal oculto o se guarda como premio eterno.",
+    "logical_response": "La riqueza mundana es prueba para todos, no señal de favor divino.",
+    "scriptural_response": "Corán 2:186, 2:216 y el hadiz sobre las tres respuestas.",
+    "tags": [
+      "Answered Dua",
+      "Worldly Prosperity",
+      "Trust in Allah"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-03",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Pensamientos intrusivos (Waswas): ¿Peco si llegan dudas blasfemas contra mi voluntad?",
+    "youth_phrasings": [
+      "Pensamientos intrusivos (Waswas): ¿Peco si llegan dudas blasfemas contra mi voluntad?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Ningún pecado recae sobre pensamientos involuntarios que detestas; rechazarlos fue llamado «fe clara».",
+    "logical_response": "Ignora el waswas con calma y busca ayuda médica si es obsesivo.",
+    "scriptural_response": "Corán 2:286 y Sahih Muslim tranquilizan plenamente la conciencia.",
+    "tags": [
+      "Waswas",
+      "Intrusive Thoughts",
+      "OCD & Faith"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-04",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Sentido de los ritos: ¿No basta un buen corazón sin cinco oraciones diarias?",
+    "youth_phrasings": [
+      "Sentido de los ritos: ¿No basta un buen corazón sin cinco oraciones diarias?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Un corazón sincero obedece a su Creador; la disciplina diaria protege la fe frente al ajetreo.",
+    "logical_response": "Sin práctica constante, las buenas intenciones se diluyen.",
+    "scriptural_response": "Corán 29:45 y 2:183 muestran cómo la oración y el ayuno fortalecen la ética.",
+    "tags": [
+      "Prayer",
+      "Rituals",
+      "Spiritual Discipline"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-05",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Recaídas repetidas: Me arrepiento y caigo de nuevo, ¿Dios aún me perdona?",
+    "youth_phrasings": [
+      "Recaídas repetidas: Me arrepiento y caigo de nuevo, ¿Dios aún me perdona?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Dios nunca se cansa de perdonar mientras regreses sinceramente; desesperar es la verdadera trampa.",
+    "logical_response": "Acompaña el arrepentimiento con cambios concretos de entorno y límites digitales.",
+    "scriptural_response": "Corán 39:53 y el hadiz qudsi mantienen siempre abierta la misericordia.",
+    "tags": [
+      "Repentance",
+      "Relapse",
+      "Hope in Mercy"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-06",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Hipocresía de algunos creyentes: ¿Por qué algunas personas religiosas actúan con dureza?",
+    "youth_phrasings": [
+      "Hipocresía de algunos creyentes: ¿Por qué algunas personas religiosas actúan con dureza?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "El Islam se juzga por sus principios y la misericordia del Profeta ﷺ, no por fallos humanos.",
+    "logical_response": "Un mal médico no invalida la medicina; cada cual responde por sus actos.",
+    "scriptural_response": "Corán 6:164, 61:2 y hadices sobre el buen carácter rechazan la dureza.",
+    "tags": [
+      "Religious Hypocrisy",
+      "Youth Trauma",
+      "Character"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-07",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Libertad y preceptos: ¿Limitan las normas religiosas la libertad juvenil?",
+    "youth_phrasings": [
+      "Libertad y preceptos: ¿Limitan las normas religiosas la libertad juvenil?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Todo es lícito por defecto salvo pocos daños reales; los límites protegen la libertad frente a adicciones.",
+    "logical_response": "El desenfreno suele generar nuevas dependencias y vacío.",
+    "scriptural_response": "Corán 7:32 y 2:185 destacan la facilidad y lo bueno permitido.",
+    "tags": [
+      "Personal Freedom",
+      "Shariah Objectives",
+      "Permissibility"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-08",
+    "category_id": "youth_faith",
+    "category": "Crisis de fe y dudas juveniles",
+    "question_title": "Videos breves de duda: ¿Cómo afrontar clips virales de 30 segundos contra la fe?",
+    "youth_phrasings": [
+      "Videos breves de duda: ¿Cómo afrontar clips virales de 30 segundos contra la fe?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Descontextualizar toma segundos; explicar historia y lengua requiere estudio. Consulta a especialistas.",
+    "logical_response": "No entregues convicciones firmes por clips anónimos sin verificar.",
+    "scriptural_response": "Corán 49:6 y 16:43 mandan verificar y preguntar a quienes saben.",
+    "tags": [
+      "Digital Doubts",
+      "Media Literacy",
+      "Youth Guidance"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-08",
+    "category_id": "science",
+    "category": "Ciencia moderna, futuro y Corán",
+    "question_title": "Vacío cuántico: ¿Pudo surgir el universo de la nada cuántica sin Creador?",
+    "youth_phrasings": [
+      "Vacío cuántico: ¿Pudo surgir el universo de la nada cuántica sin Creador?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Un vacío cuántico físico no es nada absoluta: ya contiene campos de energía y leyes matemáticas.",
+    "logical_response": "De la nada absoluta nada surge; las leyes mismas exigen un Autor.",
+    "scriptural_response": "Corán 52:35 y 2:117 invitan a reflexionar sobre el origen primero.",
+    "tags": [
+      "Quantum Physics",
+      "Causality",
+      "Creation"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-09",
+    "category_id": "science",
+    "category": "Ciencia moderna, futuro y Corán",
+    "question_title": "Genética y clonación: ¿Es lícita la edición genética terapéutica?",
+    "youth_phrasings": [
+      "Genética y clonación: ¿Es lícita la edición genética terapéutica?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Al-Azhar permite terapia génica segura para curar enfermedades graves, pero prohíbe la clonación reproductiva humana.",
+    "logical_response": "Sanar protege la vida; clonar vulnera la dignidad y filiación.",
+    "scriptural_response": "Corán 17:70 y el mandato de buscar cura sustentan esta ética.",
+    "tags": [
+      "Genetics",
+      "Bioethics",
+      "Cloning"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-10",
+    "category_id": "science",
+    "category": "Ciencia moderna, futuro y Corán",
+    "question_title": "Transhumanismo: ¿Vencerán los chips cerebrales o la carga mental a la muerte?",
+    "youth_phrasings": [
+      "Transhumanismo: ¿Vencerán los chips cerebrales o la carga mental a la muerte?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Copiar datos neuronales crea una simulación, nunca transfiere el alma ni vence la muerte.",
+    "logical_response": "Los implantes médicos terapéuticos son bienvenidos, pero la conciencia supera algoritmos.",
+    "scriptural_response": "Corán 17:85 y 3:185 recuerdan el misterio del alma y la mortalidad.",
+    "tags": [
+      "Transhumanism",
+      "Soul",
+      "Future Ethics"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-11",
+    "category_id": "science",
+    "category": "Ciencia moderna, futuro y Corán",
+    "question_title": "Hipótesis de simulación: ¿Podríamos vivir en una simulación informática?",
+    "youth_phrasings": [
+      "Hipótesis de simulación: ¿Podríamos vivir en una simulación informática?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Es empíricamente indemostrable, genera una regresión infinita y no explica la conciencia moral.",
+    "logical_response": "La creación real manifiesta verdad, propósito y justicia.",
+    "scriptural_response": "Corán 38:27 y 29:44 afirman que el universo fue creado con verdad.",
+    "tags": [
+      "Simulation Theory",
+      "Philosophy",
+      "Creation"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-12",
+    "category_id": "science",
+    "category": "Ciencia moderna, futuro y Corán",
+    "question_title": "Vida extraterrestre: ¿Contradeciría al Corán hallar vida en otros planetas?",
+    "youth_phrasings": [
+      "Vida extraterrestre: ¿Contradeciría al Corán hallar vida en otros planetas?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "En absoluto: el Corán llama a Dios «Señor de los Mundos» y menciona criaturas vivas en cielos y tierra.",
+    "logical_response": "Cada hallazgo cósmico engrandece la admiración hacia el Creador.",
+    "scriptural_response": "Corán 42:29 y 16:8 abarcan mundos más allá de lo conocido.",
+    "tags": [
+      "Exoplanets",
+      "Cosmic Scale",
+      "Quran & Science"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-13",
+    "category_id": "science",
+    "category": "Ciencia moderna, futuro y Corán",
+    "question_title": "Destino y medicina: ¿Contradice ir al médico o psiquiatra la confianza en Dios?",
+    "youth_phrasings": [
+      "Destino y medicina: ¿Contradice ir al médico o psiquiatra la confianza en Dios?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Buscar tratamiento físico o psicológico forma parte esencial del Tawakkul verdadero.",
+    "logical_response": "Quien creó la enfermedad también creó la cura y ordenó emplearla.",
+    "scriptural_response": "Corán 26:80 y el mandato profético de tratarse respaldan esto.",
+    "tags": [
+      "Tawakkul",
+      "Medicine",
+      "Mental Care"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "contemporary-07",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Lo oculto vs. superstición: ¿Cómo creer en ángeles y genios rechazando la brujería fraudulenta?",
+    "youth_phrasings": [
+      "Lo oculto vs. superstición: ¿Cómo creer en ángeles y genios rechazando la brujería fraudulenta?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Afirmamos lo revelado mientras combatimos adivinos, estafas mágicas y excusas supersticiosas.",
+    "logical_response": "Nada daña sin permiso divino; medicina y súplica van unidas.",
+    "scriptural_response": "Corán 2:102, 34:14 y Sahih Muslim prohíben acudir a adivinos.",
+    "tags": [
+      "The Unseen",
+      "Anti-Superstition",
+      "Al-Azhar Balance"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "contemporary-08",
+    "category_id": "contemporary",
+    "category": "Temas contemporáneos y psicología",
+    "question_title": "Progreso científico: ¿Por qué avanzan hoy técnicamente países no musulmanes?",
+    "youth_phrasings": [
+      "Progreso científico: ¿Por qué avanzan hoy técnicamente países no musulmanes?",
+      "Duda habitual entre los jóvenes sobre este tema."
+    ],
+    "tldr_summary": "Las leyes universales premian estudio, trabajo y justicia donde se apliquen; los musulmanes lideraron la ciencia cuando las siguieron.",
+    "logical_response": "El retraso surge del descuido humano, no del Islam.",
+    "scriptural_response": "Corán 13:11, 9:105 y el hadiz sobre la excelencia laboral.",
+    "tags": [
+      "Civilization",
+      "Science Ethics",
+      "Social Laws"
+    ],
+    "references": [
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Hechos del Islam – Prof. Zaqzouq",
+      "Revelación y Humanidad – Prof. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "quran-09",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Preservación del Corán frente a la historia textual de las Escrituras anteriores",
+    "youth_phrasings": [
+      "¿Cómo sabemos que el Corán se conservó intacto mientras textos previos sufrieron alteraciones?",
+      "¿Es la Biblia actual idéntica palabra por palabra a lo revelado a Moisés y Jesús?"
+    ],
+    "tldr_summary": "El Corán se transmitió mediante memorización masiva ininterrumpida (tawatur) y registro escrito en su lengua original, mientras que los libros anteriores perdieron sus autógrafos y acumularon miles de variantes manuscritas y cánones divergentes.",
+    "logical_response": "La crítica textual evalúa idioma original, cadena continua, manuscritos tempranos y estabilidad canónica. El Corán fue memorizado por miles y copiado bajo supervisión profética desde el inicio (como prueban los folios de Birmingham y Saná). En cambio, los Evangelios se redactaron décadas después en griego y no en arameo, sin originales conservados, con miles de variantes textuales reconocidas y desacuerdo canónico entre tradiciones cristianas —documentado por Sheij Rahmatullah al-Hindi, Sheij Ahmed Deedat y Dr. al-Saqqar.",
+    "scriptural_response": "Corán 15:9: «Nosotros hemos hecho descender el Recuerdo y Nosotros somos sus guardianes.» Y Corán 5:48 establece el Corán como criterio (muhaymin) sobre los escritos previos.",
+    "tags": [
+      "Religiones comparadas",
+      "Preservación del Corán",
+      "Crítica textual",
+      "Ahmed Deedat"
+    ],
+    "references": [
+      "Izhar al-Haqq – Sheij Rahmatullah al-Hindi",
+      "¿Es la Biblia la palabra de Dios? – Sheij Ahmed Deedat",
+      "¿Es el Nuevo Testamento palabra de Dios? – Dr. Munqidh al-Saqqar"
+    ]
+  },
+  {
+    "id": "quran-10",
+    "category_id": "quran",
+    "category": "El Noble Corán",
+    "question_title": "Jesús (Isa) y María en el Corán frente a los dogmas conciliares posteriores",
+    "youth_phrasings": [
+      "¿Qué creen realmente los musulmanes sobre Jesús y la Virgen María?",
+      "¿Cómo honra el Corán a Jesús como Mesías rechazando su deificación?"
+    ],
+    "tldr_summary": "El Corán exonera a María de toda calumnia, afirma el nacimiento virginal y los milagros de Jesús por permiso de Dios, pero mantiene el monoteísmo puro reconociéndolo como siervo y profeta.",
+    "logical_response": "Una sura completa lleva el nombre de María en señal de honor. Sin embargo, venerar a un profeta no implica divinizarlo: los propios Evangelios muestran a Jesús orando a Dios, llamándose «Hijo del hombre» e ignorando la Hora final. Sheij Ahmed Deedat demostró en «Cristo en el Islam» cómo la deificación tomó forma en concilios posteriores.",
+    "scriptural_response": "Corán 5:75: «El Mesías, hijo de María, no es sino un mensajero; antes de él pasaron otros mensajeros, y su madre era sumamente veraz.»",
+    "tags": [
+      "Cristo en el Islam",
+      "María",
+      "Religiones comparadas",
+      "Monoteísmo"
+    ],
+    "references": [
+      "Cristo en el Islam – Sheij Ahmed Deedat",
+      "La Elección: Islam y Cristianismo – Sheij Ahmed Deedat",
+      "Al-Ilam – Imam al-Qurtubi"
+    ]
+  },
+  {
+    "id": "seerah-10",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Profecías bíblicas sobre el Profeta Muhammad ﷺ (Deut. 18:18, Isaías 42 y el Paráclito)",
+    "youth_phrasings": [
+      "¿Está realmente anunciado el Profeta Muhammad en la Biblia?",
+      "¿A qué se refería Ahmed Deedat con Deuteronomio 18:18 y el Paráclito?"
+    ],
+    "tldr_summary": "Aunque la prueba del Islam descansa ante todo en el Corán, las Escrituras anteriores conservan indicios notables de un profeta de los descendientes de Ismael en Arabia —semejante a Moisés como legislador— que convergen en Muhammad ﷺ.",
+    "logical_response": "Deuteronomio 18:18 promete un profeta de entre los «hermanos» de Israel (hijos de Ismael) «como Moisés» —con padre y madre naturales, matrimonio y ley integral—. Isaías 42 menciona a Cedar y Sela en Arabia, Habacuc 3 al monte Parán y Juan 14–16 anuncia otro Paráclito que permanece para siempre y no habla por cuenta propia, como analizan Dr. Sami Amiri y Sheij Ahmed Deedat.",
+    "scriptural_response": "Corán 7:157: «Quienes siguen al Mensajero, el Profeta iletrado a quien encuentran mencionado en la Torá y el Evangelio...» y Corán 61:6.",
+    "tags": [
+      "Profecías bíblicas",
+      "Profecía",
+      "Paráclito",
+      "Religiones comparadas"
+    ],
+    "references": [
+      "Muhammad ﷺ en las Escrituras Sagradas – Dr. Sami Amiri",
+      "Lo que la Biblia dice sobre Muhammad ﷺ – Sheij Ahmed Deedat",
+      "¿Anunció la Biblia a Muhammad ﷺ? – Dr. Munqidh al-Saqqar"
+    ]
+  },
+  {
+    "id": "seerah-11",
+    "category_id": "seerah",
+    "category": "Biografía profética (Sira)",
+    "question_title": "Crucifixión, expiación y pecado original: Justicia divina frente a castigo vicario",
+    "youth_phrasings": [
+      "¿Por qué el Islam rechaza el pecado original y la expiación en la cruz?",
+      "¿Necesitaba Dios la muerte de un inocente para perdonar a la humanidad?"
+    ],
+    "tldr_summary": "El Islam rechaza la culpa heredada y el castigo de un inocente: cada alma responde por sus propios actos, el arrepentimiento sincero abre el perdón directo y Dios salvó a Jesús elevándolo hacia Sí.",
+    "logical_response": "Castigar a un inocente por culpas ajenas contradice la justicia moral, mientras que perdonar libremente al arrepentido exalta la misericordia divina. Incluso pasajes como Hebreos 5:7 (su súplica para ser librado de la muerte fue escuchada) y la señal de Jonás vivo en el pez apuntan a su salvación, como explican Sheij Ahmed Deedat, Dr. al-Saqqar e Imam Ibn al-Qayyim.",
+    "scriptural_response": "Corán 6:164: «Ningún alma cargará con la culpa de otra», Corán 2:37 (perdón directo a Adán) y Corán 4:157–158.",
+    "tags": [
+      "Crucifixión",
+      "Expiación",
+      "Pecado original",
+      "Justicia divina"
+    ],
+    "references": [
+      "¿Crucifixión o cruci-ficción? – Sheij Ahmed Deedat",
+      "¿Nos redimió Cristo en la cruz? – Dr. Munqidh al-Saqqar",
+      "Hidayat al-Hayara – Imam Ibn al-Qayyim"
+    ]
+  },
+  {
+    "id": "existential-21",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Monoteísmo puro (Tawhid) frente a la Trinidad: Coherencia racional de la Unicidad divina",
+    "youth_phrasings": [
+      "¿Por qué insiste el Islam tan firmemente en el Tawhid frente a la Trinidad?",
+      "¿Cuál es la objeción lógica a que tres personas distintas sean un solo Dios?"
+    ],
+    "tldr_summary": "La razón sana exige que el Ser Necesario sea único e indivisible; distinguir tres personas con distinto conocimiento, oración o mortalidad introduce una contradicción lógica interna.",
+    "logical_response": "En el Tawhid, Dios es Uno en esencia, atributos y adoración. Si una persona divina ora a otra, desconoce la Hora final o muere, surge dependencia y limitación incompatibles con la divinidad absoluta. Marcos 12:29 y Juan 17:3 proclaman ellos mismos al único Dios verdadero.",
+    "scriptural_response": "Corán 112:1–4: «Di: Él es Allah, Uno. Allah, el Eterno Refugio. No ha engendrado ni ha sido engendrado, y nadie es equivalente a Él.»",
+    "tags": [
+      "Tawhid",
+      "Trinidad",
+      "Teología comparada",
+      "Prueba racional"
+    ],
+    "references": [
+      "¿Es Dios Uno o Tres? – Dr. Munqidh al-Saqqar",
+      "Allah en el judaísmo, cristianismo e islam – Sheij Ahmed Deedat",
+      "El Gran Debate de Agra – Sheij Rahmatullah al-Hindi"
+    ]
+  },
+  {
+    "id": "existential-22",
+    "category_id": "existential",
+    "category": "Cuestiones existenciales y ateísmo",
+    "question_title": "Comparación de las Escrituras a la luz de la ciencia moderna y la historia",
+    "youth_phrasings": [
+      "¿Por qué Maurice Bucaille y Ahmed Deedat compararon las escrituras con la ciencia?",
+      "¿En qué se distingue el Corán de las cronologías cósmicas antiguas?"
+    ],
+    "tldr_summary": "La revelación auténtica del Creador nunca choca con hechos empíricos comprobados; el Corán está libre de mitos científicos del siglo VII e incluso distingue con exactitud los títulos de «Rey» en tiempos de José y «Faraón» en tiempos de Moisés.",
+    "logical_response": "Siguiendo el análisis de Dr. Maurice Bucaille y Sheij Ahmed Deedat, el Corán carece de errores astronómicos o geológicos de su época y describe en cambio la expansión cósmica, el origen acuático de la vida, la embriología y títulos históricos precisos del Egipto antiguo.",
+    "scriptural_response": "Corán 4:82: «¿Acaso no meditan en el Corán? Si proviniera de otro distinto de Allah habrían hallado en él muchas contradicciones.» Y Corán 41:53.",
+    "tags": [
+      "Milagros científicos",
+      "Religiones comparadas",
+      "Revelación",
+      "Ahmed Deedat"
+    ],
+    "references": [
+      "El Corán: el Milagro de los Milagros – Sheij Ahmed Deedat",
+      "Enciclopedia Bayan al-Islam (Al-Azhar)",
+      "Esfuerzos de sabios musulmanes en crítica bíblica – Dr. Ramadan al-Dasuqi"
+    ]
+  }
+]

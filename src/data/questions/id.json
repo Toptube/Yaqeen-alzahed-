@@ -1,0 +1,2308 @@
+[
+  {
+    "id": "existential-01",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Masalah Kejahatan & Penderitaan: Bagaimana Tuhan Maha Pengasih dan Adil di tengah bencana, penyakit, dan perang?",
+    "youth_phrasings": [
+      "Jika Tuhan ada, mengapa anak-anak tak berdosa meninggal?",
+      "Mengapa Tuhan membiarkan kezaliman terjadi?"
+    ],
+    "tldr_summary": "Dunia ini adalah tempat ujian moral, bukan balasan final; penderitaan sementara selaras dengan hikmah ilahi, kehendak bebas manusia, dan keadilan abadi di Akhirat.",
+    "logical_response": "Keberatan itu menganggap tiadanya rasa sakit secara langsung sebagai satu-satunya ukuran kasih sayang. Padahal tanggung jawab moral menuntut kehendak bebas nyata: bila Tuhan memaksa semua orang berbuat baik, kebaikan kehilangan nilai moralnya. Hukum alam menopang kehidupan dan menumbuhkan empati serta ilmu pengetahuan, sedangkan Akhirat membalas setiap kezaliman secara sempurna.",
+    "scriptural_response": "Al-Qur'an 67:2: 'Yang menciptakan mati dan hidup untuk menguji kamu siapa yang lebih baik amalnya.' Nabi ﷺ menegaskan setiap ujian yang disabari menghapus dosa (Bukhari & Muslim).",
+    "tags": [
+      "Ateisme",
+      "Masalah Kejahatan",
+      "Keadilan Ilahi"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-02",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Takdir & Kehendak Bebas: Jika Tuhan sudah mengetahui segalanya, apakah manusia benar-benar bebas?",
+    "youth_phrasings": [
+      "Jika Tuhan sudah tahu apa yang akan kulakukan, apakah aku benar-benar bebas?",
+      "Mengapa aku dihisab atas hal yang sudah tertulis?"
+    ],
+    "tldr_summary": "Ilmu Tuhan yang azali adalah pengetahuan menyeluruh, bukan paksaan; Tuhan mengetahui sebelumnya apa yang akan Anda pilih dengan kehendak bebas Anda sendiri.",
+    "logical_response": "Kekeliruan muncul karena menyamakan 'mengetahui' dengan 'memaksa'. Ilmu Allah melampaui batas waktu sehingga melihat masa lalu, kini, dan mendatang tanpa memaksa pilihan kita—ibarat menonton rekaman atau prediksi akurat tidak memaksa pelakunya. Manusia hanya dihisab dalam ruang pilihan bebasnya.",
+    "scriptural_response": "Al-Qur'an 18:29: 'Barangsiapa menghendaki, hendaklah ia beriman; dan barangsiapa menghendaki, biarlah ia kafir.' QS 81:28–29 menegaskan kehendak nyata manusia di bawah kehendak Allah.",
+    "tags": [
+      "Takdir",
+      "Kehendak Bebas",
+      "Tanggung Jawab"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-03",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Keadilan Ilahi & Nasib Non-Muslim: Bagaimana nasib ilmuwan baik dan mereka yang tak pernah mendengar Islam secara jernih?",
+    "youth_phrasings": [
+      "Apakah dokter baik yang menyelamatkan nyawa masuk neraka hanya karena bukan Muslim?",
+      "Bagaimana dengan orang di lingkungan non-Muslim?"
+    ],
+    "tldr_summary": "Tuhan tidak pernah menyiksa siapa pun tanpa bukti jelas; mereka yang tak terjangkau atau menerima citra menyimpang (Ahlul Fatrah) akan diuji secara adil di Akhirat, sementara keselamatan abadi mensyaratkan pengakuan Sang Pencipta di samping amal baik.",
+    "logical_response": "Keadilan ilahi membedakan balasan duniawi atas jasa kemanusiaan dan keselamatan abadi yang berakar pada hubungan dengan Pencipta. Berbuat baik kepada sesama sambil menolak Pencipta ibarat karyawan baik kepada rekan kerja namun menolak mengakui pemilik perusahaan. Bagi mereka yang tak pernah mendengar Islam secara utuh, akidah Islam menegaskan mereka akan diuji secara adil oleh Allah pada Hari Kiamat.",
+    "scriptural_response": "Al-Qur'an 17:15: 'Kami tidak akan menyiksa sebelum Kami mengutus seorang rasul.' Hadis sahih dalam Musnad Ahmad menegaskan ujian adil di Hari Kebangkitan.",
+    "tags": [
+      "Keadilan Ilahi",
+      "Ahlul Fatrah",
+      "Keselamatan"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-04",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Wujud Tuhan & Asal Semesta: Siapa yang menciptakan Tuhan? Apakah Big Bang meniadakan perlunya Pencipta?",
+    "youth_phrasings": [
+      "Jika segala sesuatu butuh pencipta, siapa yang menciptakan Tuhan?",
+      "Bukankah Big Bang menjelaskan semesta tanpa Tuhan?"
+    ],
+    "tldr_summary": "Pertanyaan 'siapa menciptakan Tuhan' keliru kategori karena hanya makhluk yang bermula yang butuh sebab; Big Bang membuktikan ruang, waktu, dan materi bermula sehingga menunjuk pada Sebab Pertama yang azali.",
+    "logical_response": "Hukum kausalitas menyatakan setiap hal yang bermula (hadits/kontingen) butuh penyebab, bukan 'segala yang ada butuh pencipta'. Rantai pencipta tak berujung mustahil secara logika. Karena ruang, waktu, dan materi bermula ~13,8 miliar tahun lalu pada Big Bang, alam tak mungkin menciptakan dirinya sendiri dari ketiadaan mutlak.",
+    "scriptural_response": "Al-Qur'an 52:35: 'Apakah mereka diciptakan tanpa sesuatu pun ataukah mereka yang menciptakan?' QS 57:3: 'Dialah Yang Awal dan Yang Akhir.'",
+    "tags": [
+      "Wujud Tuhan",
+      "Kausalitas",
+      "Big Bang"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-05",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Hikmah Penciptaan & Ibadah: Mengapa Allah menciptakan kita padahal Dia Maha Kaya tanpa butuh apa pun?",
+    "youth_phrasings": [
+      "Mengapa Tuhan butuh ibadah kita?",
+      "Apa gunanya salat jika Tuhan tidak rugi bila kita tinggalkan?"
+    ],
+    "tldr_summary": "Allah sama sekali tidak membutuhkan ibadah manusia; ibadah disyariatkan semata untuk memuliakan, menyucikan jiwa, dan memberi makna hidup manusia.",
+    "logical_response": "Sebagaimana dokter atau guru membimbing bukan karena kekurangannya sendiri melainkan demi kebaikan murid dan pasiennya, Allah tidak bertambah mulia dengan ketaatan kita. Ibadah memerdekakan manusia dari perbudakan hawa nafsu materi dan menghubungkan hati pada sumber kesempurnaan.",
+    "scriptural_response": "Al-Qur'an 51:56–57: 'Tidak Aku ciptakan jin dan manusia melainkan agar mereka menyembah-Ku. Aku tidak menghendaki rezeki dari mereka.' Hadis Qudsi (Muslim) menegaskan kemahakayaan Allah.",
+    "tags": [
+      "Tujuan Penciptaan",
+      "Ibadah",
+      "Kemahakayaan"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-06",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Keabadian Siksa: Bagaimana dosa terbatas dalam hidup singkat berujung siksa neraka yang kekal?",
+    "youth_phrasings": [
+      "Mengapa hidup 70 tahun berujung siksa selamanya?",
+      "Bukankah hukuman itu tidak sebanding dengan durasi dosa?"
+    ],
+    "tldr_summary": "Keadilan mengukur hukuman dari beratnya kejahatan dan kemuliaan hak yang dilanggar, bukan durasi perbuatan; lagipula kekafiran keras kepala mencerminkan niat penolakan abadi.",
+    "logical_response": "Pengadilan dunia pun tidak menghukum pembunuhan dua detik dengan dua detik penjara, melainkan sesuai beratnya kejahatan. Menolak Sang Pencipta secara sadar setelah kebenaran nyata adalah pengingkaran terhadap sumber segala kebaikan. Ulama juga menjelaskan penolak yang angkuh bertekad terus mengingkari selamanya, sedangkan mukmin pendosa tidak kekal di neraka.",
+    "scriptural_response": "Al-Qur'an 6:28: 'Seandainya mereka dikembalikan ke dunia, niscaya mereka kembali kepada apa yang dilarang.' QS 41:46: 'Tuhanmu sama sekali tidak menzalimi hamba-Nya.'",
+    "tags": [
+      "Akhirat",
+      "Keadilan",
+      "Teologi"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-07",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Keragaman Agama: Mengapa ada ribuan agama, dan bagaimana memastikan Islam yang benar?",
+    "youth_phrasings": [
+      "Semua agama mengklaim benar—mengapa harus Islam?",
+      "Tidakkah banyaknya agama meragukan semuanya?"
+    ],
+    "tldr_summary": "Banyaknya klaim keliru tidak meniadakan satu kebenaran objektif; Islam menonjol lewat tauhid murni, kitab suci yang terjaga kata demi kata, dan bukti rasional-historis.",
+    "logical_response": "Uang palsu justru membuktikan adanya uang asli yang perlu diuji secara objektif. Islam memadukan empat bukti terpadu: tauhid murni tanpa kontradiksi logis; kitab suci yang terpelihara utuh dalam bahasa aslinya secara mutawatir 14 abad; sirah nabi terdokumentasi dengan mukjizat akal utama (Al-Qur'an); dan syariat seimbang.",
+    "scriptural_response": "Al-Qur'an 3:19: 'Sesungguhnya agama di sisi Allah adalah Islam.' QS 4:82 mengajak menguji Al-Qur'an dari kontradiksi.",
+    "tags": [
+      "Pluralisme Agama",
+      "Kebenaran Islam",
+      "Perbandingan Agama"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-08",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Ketiadaan Mukjizat Fisik Masa Kini: Mengapa Tuhan tidak memperlihatkan mukjizat nyata hari ini?",
+    "youth_phrasings": [
+      "Mengapa Tuhan tidak kirim mukjizat yang bisa dilihat langsung sekarang?",
+      "Di mana mukjizat seperti tongkat Musa?"
+    ],
+    "tldr_summary": "Mukjizat fisik yang memaksa pandangan akan menghilangkan ujian iman secara bebas; karena itu risalah penutup memancarkan mukjizat intelektual abadi berupa Al-Qur'an yang dapat diuji tiap generasi.",
+    "logical_response": "Pertunjukan dahsyat di langit akan memaksa manusia beriman seperti melihat matahari siang hari, menghilangkan nilai pilihan moral. Sejarah juga mencatat umat terdahulu kerap mendustakan mukjizat lokal setelah berlalu. Untuk seluruh era hingga kiamat, Allah menetapkan Al-Qur'an sebagai bukti rasional dan linguistik yang hidup.",
+    "scriptural_response": "Al-Qur'an 17:59 menjelaskan penghentian mukjizat fisik karena pendustaan umat terdahulu; QS 29:51 menegaskan cukupnya Kitab yang dibacakan.",
+    "tags": [
+      "Mukjizat",
+      "Iman kepada Gaib",
+      "Al-Qur'an"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Dewan Ulama Senior Al-Azhar)",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Agama (Al-Din) - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "science-01",
+    "category_id": "science",
+    "category": "Sains Modern & Al-Qur'an",
+    "question_title": "Teori Evolusi Darwin: Apakah bertentangan dengan penciptaan Adam dari tanah, dan bagaimana membaca bukti genetik?",
+    "youth_phrasings": [
+      "Genetika menunjukkan kesamaan dengan kera—bukankah itu bertentangan dengan Adam?",
+      "Bagaimana menyikapi evolusi dan Adam?"
+    ],
+    "tldr_summary": "Adaptasi dan variasi dalam spesies (mikroevolusi) selaras dengan Islam, sementara penciptaan khusus Adam adalah kebenaran wahyu; kemiripan DNA mencerminkan Perancang yang sama dan lingkungan biokimia serupa.",
+    "logical_response": "Perlu dibedakan antara variasi adaptif teramati dan materialisme Darwinian yang mengeklaim manusia muncul tanpa tujuan dari kebetulan buta. Kesamaan DNA wajar berasal dari cetak biru biologis bersama di bumi. Terlebih lagi, kesadaran abstrak, bahasa simbolik, dan moralitas manusia merupakan lompatan kualitatif yang gagal dijelaskan seleksi buta.",
+    "scriptural_response": "Al-Qur'an 38:71–72 mengisahkan penciptaan manusia dari tanah liat dan tiupan ruh, serta QS 17:70 memuliakan anak cucu Adam.",
+    "tags": [
+      "Evolusi",
+      "Penciptaan Adam",
+      "Genetika"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Sains & Kosmos) - Ulama Al-Azhar",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Islam dalam Cermin Pemikiran Barat - Prof. Mahmoud Hamdy Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-02",
+    "category_id": "science",
+    "category": "Sains Modern & Al-Qur'an",
+    "question_title": "Astronomi & Kosmologi: Menjawab isu geosentrisme, peredaran matahari, dan 'menahan langit agar tidak jatuh'.",
+    "youth_phrasings": [
+      "Apakah Al-Qur'an menyebut matahari mengelilingi bumi?",
+      "Apa arti 'menahan langit agar tidak jatuh ke bumi'?"
+    ],
+    "tldr_summary": "Al-Qur'an tidak pernah mengajarkan geosentrisme; setiap benda langit beredar di garis edarnya—termasuk matahari mengelilingi pusat galaksi—dan 'menahan langit' menggambarkan keseimbangan gravitasi dan atmosfer.",
+    "logical_response": "Tak ada satu pun ayat menyebut bumi diam sebagai pusat semesta; justru setiap benda langit berenang pada orbitnya. Astrofisika modern membuktikan matahari bergerak ~220 km/detik mengelilingi pusat Bima Sakti. Kata 'sama' mencakup seluruh tatanan ruang angkasa, benda langit, dan atmosfer pelindung bumi.",
+    "scriptural_response": "Al-Qur'an 36:38 (peredaran matahari), QS 51:47 (perluasan langit), dan QS 22:65 (penjagaan keseimbangan langit).",
+    "tags": [
+      "Astronomi",
+      "Kosmologi",
+      "Ekspansi Kosmik"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Sains & Kosmos) - Ulama Al-Azhar",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Islam dalam Cermin Pemikiran Barat - Prof. Mahmoud Hamdy Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-03",
+    "category_id": "science",
+    "category": "Sains Modern & Al-Qur'an",
+    "question_title": "Embriologi & Anatomi: Menanggapi kritik fase embrio dan 'keluar dari antara tulang sulbi dan tulang dada'.",
+    "youth_phrasings": [
+      "Apakah Al-Qur'an meniru Galen soal tulang sebelum daging?",
+      "Bagaimana cairan keluar dari antara tulang sulbi dan dada?"
+    ],
+    "tldr_summary": "Embriologi Al-Qur'an bebas dari kekeliruan Aristoteles dan Galen dengan menyebut gamet bercampur serta pematangan tulang rawan-otot; 'sulbi dan tara'ib' merujuk asal embriologis serta suplai saraf-pembuluh gonad.",
+    "logical_response": "Berbeda dari Aristoteles, Al-Qur'an menyebut 'nutfah amsyaj' (campuran sel benih pria dan wanita). Pola tulang rawan dan pusat osifikasi terbentuk terlebih dahulu sebelum serabut otot lurik aktif membungkusnya. Secara embriologis, testis dan ovarium bermula di dinding perut belakang dekat tulang belakang lumbar dan rusuk bawah, serta tetap terhubung pembuluh dan sarafnya ke wilayah tersebut.",
+    "scriptural_response": "Al-Qur'an 76:2 (setetes mani bercampur), QS 23:14 (tulang dibungkus daging), dan QS 86:7 (antara sulbi dan dada).",
+    "tags": [
+      "Embriologi",
+      "Anatomi",
+      "Sains Al-Qur'an"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Sains & Kosmos) - Ulama Al-Azhar",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Islam dalam Cermin Pemikiran Barat - Prof. Mahmoud Hamdy Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-04",
+    "category_id": "science",
+    "category": "Sains Modern & Al-Qur'an",
+    "question_title": "Banjir Nuh & Ya'juj Ma'juj: Di mana tembok Dzulqarnain di era satelit, dan apakah banjir itu global atau lokal?",
+    "youth_phrasings": [
+      "Satelit sudah memetakan bumi—di mana Ya'juj dan Ma'juj?",
+      "Bagaimana bahtera Nuh memuat semua hewan sedunia?"
+    ],
+    "tldr_summary": "Al-Qur'an tegas menyebut penenggelaman 'kaum Nuh' tanpa mengharuskan seluruh benua; tembok Dzulqarnain adalah benteng celah gunung historis (Kaukasus atau Asia Tengah) yang kelak terbuka sebagai tanda kiamat.",
+    "logical_response": "Gagasan banjir setinggi Everest berasal dari literalisme teks terdahulu, sedangkan Al-Qur'an berfokus pada 'kaum Nuh' dan hewan lokal yang dibutuhkan. Dzulqarnain menutup celah sempit antar dua gunung (sering dikaitkan dengan celah Kaukasus) dari serangan suku perusak; selama ribuan tahun bentang alam berubah atau tertimbun hingga Allah mengizinkan kemunculannya menjelang kiamat.",
+    "scriptural_response": "Al-Qur'an 25:37 menyebut spesifik 'kaum Nuh', sementara QS 18:93–98 mengisahkan pembangunan tembok antar dua gunung.",
+    "tags": [
+      "Banjir Nuh",
+      "Ya'juj Ma'juj",
+      "Dzulqarnain"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Sains & Kosmos) - Ulama Al-Azhar",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Islam dalam Cermin Pemikiran Barat - Prof. Mahmoud Hamdy Zaqzouq"
+    ]
+  },
+  {
+    "id": "science-05",
+    "category_id": "science",
+    "category": "Sains Modern & Al-Qur'an",
+    "question_title": "Usia Bumi & Manusia: Apakah teks agama bertentangan dengan miliaran tahun dalam geologi?",
+    "youth_phrasings": [
+      "Sains menyebut usia bumi 4,5 miliar tahun—apa kata Islam?",
+      "Apakah Islam membatasi usia bumi 6.000 tahun?"
+    ],
+    "tldr_summary": "Baik Al-Qur'an maupun hadis sahih tidak menetapkan angka usia bumi atau manusia; istilah 'hari' (ayyam) merujuk fase kosmik relatif.",
+    "logical_response": "Berbeda dari kronologi literal sebagian kitab yang membatasi ciptaan pada 6.000 tahun, Islam tidak memberi batas angka bagi usia alam semesta atau bumi. Kata Arab 'yaum' berarti tahapan masa—Al-Qur'an sendiri menyatakan satu hari di sisi Allah setara seribu atau lima puluh ribu tahun menurut hitungan manusia.",
+    "scriptural_response": "Al-Qur'an 41:9 menyebut penciptaan bumi dalam dua masa, dan QS 70:4 menyebut satu hari sepanjang lima puluh ribu tahun.",
+    "tags": [
+      "Usia Bumi",
+      "Geologi",
+      "Tahapan Penciptaan"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Sains & Kosmos) - Ulama Al-Azhar",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Islam dalam Cermin Pemikiran Barat - Prof. Mahmoud Hamdy Zaqzouq"
+    ]
+  },
+  {
+    "id": "quran-01",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Kodifikasi Al-Qur'an: Mengapa Utsman membakar mushaf lain dan adakah ayat hilang seperti ayat rajam?",
+    "youth_phrasings": [
+      "Mengapa Khalifah Utsman membakar salinan mushaf lain?",
+      "Benarkah ada ayat Al-Qur'an yang hilang?"
+    ],
+    "tldr_summary": "Utsman menyatukan umat pada mushaf standar hasil konsensus semakan akhir Nabi ﷺ dan menertibkan catatan pribadi yang bercampur tafsir pinggir; riwayat rajam berkaitan dengan penghapusan bacaan (naskh tilawah) saat Nabi ﷺ masih hidup.",
+    "logical_response": "Mushaf pribadi sebagian sahabat mirip buku catatan belajar yang memuat penjelasan di tepi halaman atau bacaan lama yang sudah dihapus saat semakan akhir bersama Jibril. Atas mufakat seluruh sahabat termasuk Ali bin Abi Thalib, Utsman menyebarkan salinan resmi dari naskah Abu Bakar dan memusnahkan draf pribadi demi menjaga keutuhan teks.",
+    "scriptural_response": "Al-Qur'an 15:9: 'Sesungguhnya Kamilah yang menurunkan Al-Qur'an, dan pasti Kami memeliharanya.' Sahih Bukhari merekam kesepakatan penuh para sahabat.",
+    "tags": [
+      "Kodifikasi Al-Qur'an",
+      "Mushaf Utsmani",
+      "Pemeliharaan"
+    ],
+    "references": [
+      "Berita Agung (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan fi Ulum al-Qur’an - Syekh Muhammad al-Zarqani (Al-Azhar)",
+      "Ensiklopedia Bayan al-Islam (Bagian Al-Qur’an) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-02",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Tujuh Ahruf & Sepuluh Qira'at: Mengapa ada ragam bacaan dan apakah itu tanda perubahan teks?",
+    "youth_phrasings": [
+      "Jika Al-Qur'an satu, mengapa ada riwayat Hafs dan Warsy?",
+      "Tidakkah beda bacaan mengubah makna?"
+    ],
+    "tldr_summary": "Sepuluh Qira'at mutawatir bukanlah salah salin, melainkan ragam bacaan wahyu yang diajarkan Nabi ﷺ guna memudahkan dialek Arab serta memperkaya makna hukum dan sastra tanpa kontradiksi.",
+    "logical_response": "Distorsi muncul akibat kekeliruan penyalin yang saling bertentangan; sebaliknya setiap Qira'at sahih bersambung secara mutawatir langsung ke Nabi ﷺ. Perbedaannya mencerminkan fonetik suku Arab atau makna saling melengkapi (seperti 'Malik'—Penguasa—dan 'Malik'—Raja—Hari Pembalasan).",
+    "scriptural_response": "Dalam Sahih Bukhari dan Muslim, Nabi ﷺ membenarkan perbedaan bacaan Umar dan Hisyam: 'Begitulah ia diturunkan; Al-Qur'an diturunkan dalam tujuh huruf.'",
+    "tags": [
+      "Sepuluh Qira'at",
+      "Tujuh Ahruf",
+      "Mutawatir"
+    ],
+    "references": [
+      "Berita Agung (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan fi Ulum al-Qur’an - Syekh Muhammad al-Zarqani (Al-Azhar)",
+      "Ensiklopedia Bayan al-Islam (Bagian Al-Qur’an) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-03",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Nasikh & Mansukh: Mengapa Allah menurunkan hukum lalu menggantinya? Apakah Tuhan berubah pikiran?",
+    "youth_phrasings": [
+      "Mengapa Tuhan Maha Tahu mengubah hukum-Nya?",
+      "Apa maksud nasikh mansukh?"
+    ],
+    "tldr_summary": "Nasikh adalah pendidikan hukum bertahap yang mengganti aturan sementara setelah masanya selesai dengan aturan tetap—ibarat dokter menyesuaikan dosis saat pasien pulih.",
+    "logical_response": "Berubah pikiran karena ketidaktahuan (bada') mustahil bagi Allah. Nasikh ialah kurikulum bertahap yang direncanakan sejak awal: kebiasaan mengakar seperti khamar tidak diubah drastis dalam sehari tanpa pentahapan psikologis. Allah sejak azali mengetahui batas masa berlakunya hukum perintis tersebut.",
+    "scriptural_response": "Al-Qur'an 2:106: 'Ayat mana saja yang Kami nasakh atau Kami jadikan lupa, Kami datangkan yang lebih baik daripadanya atau yang sebanding.'",
+    "tags": [
+      "Nasikh Mansukh",
+      "Pentahapan Hukum",
+      "Ushul Fikih"
+    ],
+    "references": [
+      "Berita Agung (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan fi Ulum al-Qur’an - Syekh Muhammad al-Zarqani (Al-Azhar)",
+      "Ensiklopedia Bayan al-Islam (Bagian Al-Qur’an) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-04",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Tuduhan Kesalahan Tata Bahasa: Menjawab 'Inna hadhani lasahiran' (20:63) dan 'al-Shabi'un' (5:69).",
+    "youth_phrasings": [
+      "Mengapa QS 20:63 berbunyi 'hadhani' bukan 'hadhayni'?",
+      "Adakah kesalahan nahwu dalam Al-Qur'an?"
+    ],
+    "tldr_summary": "Kaidah nahwu disusun berabad-abad kemudian dari Al-Qur'an sendiri; susunan tersebut mengikuti dialek Arab fasih suku besar (seperti Bani al-Harits dan Kinanah) atau gaya balaghah tingkat tinggi.",
+    "logical_response": "Mengukur mahakarya sastra Arab yang membungkam para penyair jahiliah dengan buku kaidah sekolah yang ditulis dua abad sesudahnya keliru secara historis. Ahli bahasa klasik mencatat suku besar mempertahankan alif pada bentuk mutsanna atau memaknai 'in' sebagai partikel penegas ('sungguh benar').",
+    "scriptural_response": "Al-Qur'an 26:195: 'Dengan bahasa Arab yang jelas', termasuk susunan fasih pada 20:63 dan 5:69.",
+    "tags": [
+      "Balaghah",
+      "Nahwu Arab",
+      "Mukjizat Bahasa"
+    ],
+    "references": [
+      "Berita Agung (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan fi Ulum al-Qur’an - Syekh Muhammad al-Zarqani (Al-Azhar)",
+      "Ensiklopedia Bayan al-Islam (Bagian Al-Qur’an) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-05",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Sumber Al-Qur'an: Membantah tuduhan meniru Rahib Bahira, Waraqah bin Naufal, atau mitologi kuno.",
+    "youth_phrasings": [
+      "Apakah Nabi belajar Al-Qur'an dari Waraqah atau Bahira?",
+      "Apakah Al-Qur'an menyalin Alkitab?"
+    ],
+    "tldr_summary": "Pertemuan Bahira hanyalah persinggahan kafilah saat masih anak-anak, dan Waraqah wafat di awal sekali masa wahyu; lagi pula Al-Qur'an mengoreksi kekeliruan sejarah pada kitab terdahulu.",
+    "logical_response": "Pengajaran sistematis mustahil terjadi: Bahira hanya berpapasan dalam kafilah umum saat Muhammad ﷺ berusia 9–12 tahun, sedangkan Waraqah yang tua dan buta wafat sebelum lebih dari 90% Al-Qur'an turun! Kesamaan kisah nabi berasal dari sumber ilahi yang satu, sementara Al-Qur'an akurat membedakan gelar 'Raja' di zaman Yusuf dengan 'Fir'aun' di zaman Musa.",
+    "scriptural_response": "Al-Qur'an 16:103 membantah langsung rumor Quraisy, dan QS 29:48 menegaskan beliau tidak pernah membaca atau menulis kitab sebelumnya.",
+    "tags": [
+      "Sumber Al-Qur'an",
+      "Bahira",
+      "Waraqah"
+    ],
+    "references": [
+      "Berita Agung (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan fi Ulum al-Qur’an - Syekh Muhammad al-Zarqani (Al-Azhar)",
+      "Ensiklopedia Bayan al-Islam (Bagian Al-Qur’an) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "quran-06",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Huruf Muqatta'at & Ayat Mutasyabihat: Apa hikmah huruf misterius di awal surah dan ayat yang samar?",
+    "youth_phrasings": [
+      "Apa arti Alif-Lam-Mim?",
+      "Mengapa ada ayat yang tidak langsung gamblang?"
+    ],
+    "tldr_summary": "Hampir setiap surah yang dibuka huruf terpisah langsung menyinggung kemukjizatan Al-Qur'an: kitab agung ini tersusun dari huruf abjad kalian sendiri; ayat mutasyabihat melatih kerendahan hati akal.",
+    "logical_response": "Dari 29 surah berhuruf muqatta'at, hampir semuanya langsung menegaskan keagungan Al-Qur'an. Pesan retorisnya tegas: wahyu yang tak tertandingi ini tersusun dari huruf yang kalian ucapkan tiap hari—jika buatan manusia, buatlah yang serupa. Ayat muhkamat menjadi pilar utama, sementara mutasyabihat menguji ketulusan pencari kebenaran.",
+    "scriptural_response": "Al-Qur'an 2:1–2 ('Alif, Lam, Mim. Kitab ini tidak ada keraguan padanya') dan QS 3:7 tentang muhkamat dan mutasyabihat.",
+    "tags": [
+      "Muqatta'at",
+      "Muhkam & Mutasyabih",
+      "Tafsir"
+    ],
+    "references": [
+      "Berita Agung (Al-Naba Al-Azim) - Prof. Muhammad Abdullah Draz",
+      "Manahil al-Irfan fi Ulum al-Qur’an - Syekh Muhammad al-Zarqani (Al-Azhar)",
+      "Ensiklopedia Bayan al-Islam (Bagian Al-Qur’an) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-01",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Otoritas Sunnah & Kaum Qur'ani: Mengapa butuh hadis jika Al-Qur'an 'penjelasan atas segala sesuatu'?",
+    "youth_phrasings": [
+      "Mengapa tidak ikut Al-Qur'an saja?",
+      "Bukankah Allah berfirman tiada yang terlewat dalam Kitab?"
+    ],
+    "tldr_summary": "Kelengkapan Al-Qur'an justru mencakup perintah tegas menaati penjelasan praktis Nabi ﷺ; tanpa Sunnah, tidak ada yang tahu jumlah rakaat salat, nisab zakat, maupun tata cara haji.",
+    "logical_response": "'Penjelasan atas segala sesuatu' berarti Al-Qur'an memuat seluruh prinsip induk—termasuk menunjuk Rasulullah ﷺ sebagai penjelas resmi. Menolak Sunnah justru melanggar puluhan ayat Al-Qur'an dan mustahil mempraktikkan salat Zuhur empat rakaat atau rincian ibadah lainnya.",
+    "scriptural_response": "Al-Qur'an 16:44 ('agar engkau menerangkan kepada manusia apa yang diturunkan kepada mereka') dan QS 59:7 ('Apa yang diberikan Rasul kepadamu, terimalah').",
+    "tags": [
+      "Otoritas Sunnah",
+      "Ingkar Sunnah",
+      "Fikih"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-02",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Kodifikasi Hadis 200 Tahun Kemudian: Bagaimana memercayai hadis dalam Bukhari dan Muslim?",
+    "youth_phrasings": [
+      "Bukhari hidup 200 tahun setelah Nabi—apa jaminannya tidak berubah?",
+      "Bukankah hafalan lisan rentan keliru?"
+    ],
+    "tldr_summary": "Penulisan hadis sudah dimulai sejak masa hidup Nabi ﷺ dan para sahabat; Bukhari dan Muslim di abad ke-3 H adalah kritikus ketat yang menyeleksi catatan tertulis dan hafalan lewat ilmu isnad.",
+    "logical_response": "Klaim bahwa hadis murni lisan selama 200 tahun keliru secara sejarah: sahabat seperti Abdullah bin Amr menulis atas izin Nabi ﷺ, diikuti lembaran Hammam bin Munabbih yang masih ada naskahnya serta kodifikasi resmi era Umar bin Abdul Aziz. Bukhari dan Muslim menyaring ribuan naskah tersebut melalui kritik perawi dan sanad yang ketat.",
+    "scriptural_response": "Sahih Bukhari merekam kesaksian Abu Hurairah bahwa Abdullah bin Amr mencatat hadis, serta perintah Nabi ﷺ: 'Tuliskan untuk Abu Syah.'",
+    "tags": [
+      "Kodifikasi Hadis",
+      "Kritik Sanad",
+      "Sahih Bukhari"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-03",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Hadis Lalat: Bagaimana memahami anjuran mencelupkan lalat secara medis dan fikih?",
+    "youth_phrasings": [
+      "Mengapa mencelupkan lalat pembawa penyakit ke minuman?",
+      "Tidakkah ini bertentangan dengan higienitas modern?"
+    ],
+    "tldr_summary": "Mikrobiologi modern membuktikan lalat membawa peptida antimikroba kuat dan bakteriofag di permukaan tubuhnya untuk menetralkan kuman; secara fikih ini panduan praktis saat bahan pangan langka tanpa paksaan bila jijik.",
+    "logical_response": "Riset entomologi dan mikrobiologi (termasuk di Macquarie University) menunjukkan lalat yang hidup di lingkungan kotor memiliki agen antibakteri dan bakteriofag efektif. Secara hukum, ini arahan praktis bagi masyarakat gurun agar tidak membuang air atau susu berharga, tanpa mewajibkan siapa pun meminumnya bila merasa jijik.",
+    "scriptural_response": "Bukhari meriwayatkan dari Abu Hurairah bahwa satu sayap mengandung penyakit dan sayap lainnya mengandung penawar.",
+    "tags": [
+      "Hadis Lalat",
+      "Mikrobiologi",
+      "Kritik Matan"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-04",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Terapi Susu & Urin Unta: Bagaimana memahaminya secara medis dan syariat?",
+    "youth_phrasings": [
+      "Apakah Nabi benar-benar menyuruh minum urin unta?",
+      "Bukankah itu najis dan berbahaya?"
+    ],
+    "tldr_summary": "Itu resep pengobatan khusus yang terbatas waktu dan tempat bagi suku Uraynah yang sakit busung perut di Madinah—bukan syariat ibadah permanen; riset modern juga meneliti senyawa bioaktif unta gurun.",
+    "logical_response": "Ulama seperti al-Qarafi dan Ibn al-Qayyim membedakan syariat umum dari nasihat medis situasional. Rombongan Uraynah sembuh cepat lewat terapi tradisional gurun tersebut. Riset laboratorium masa kini pun meneliti sifat antimikroba dan sitotoksik pada sekresi unta gurun, namun tidak ada kewajiban memakainya saat obat modern tersedia.",
+    "scriptural_response": "Bukhari dan Muslim mencatat kesembuhan rombongan Ukl dan Uraynah setelah menjalani terapi sementara tersebut.",
+    "tags": [
+      "Pengobatan Nabawi",
+      "Konteks Hukum",
+      "Uraynah"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-05",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "'Kurang Akal & Agama' serta 'Perempuan, Anjing, Keledai Memutus Salat': Apa makna sebenarnya?",
+    "youth_phrasings": [
+      "Apakah Islam menilai akal perempuan setengah dan menyamakannya dengan hewan?",
+      "Mengapa riwayat ini ada dalam Sahih Bukhari & Muslim?"
+    ],
+    "tldr_summary": "Ungkapan hari raya itu candaan hangat yang langsung dijelaskan dalam hadis yang sama sebagai aturan saksi utang dagang dan keringanan haid—bukan kecerdasan rendah; 'memutus salat' bermakna mengganggu kekhusyukan, yang diluruskan langsung oleh Aisyah.",
+    "logical_response": "Membaca teks utuh langsung melenyapkan salah paham: Nabi ﷺ memuji kecerdikan kaum ibu meluluhkan lelaki bijak lalu menjelaskan frasa itu sebagai dua ketentuan fikih (saksi transaksi kredit dan gugurnya salat saat haid). Soal hewan, Aisyah dalam Sahih Muslim menentang keras penyamaan perempuan dengan hewan dan menegaskan dirinya biasa berbaring di depan Nabi yang salat.",
+    "scriptural_response": "Sahih Muslim merekam protes Aisyah ('Kalian menyamakan kami dengan keledai dan anjing!'), sementara Bukhari & Muslim memuat penjelasan hukumnya.",
+    "tags": [
+      "Perempuan dalam Hadis",
+      "Konteks Teks",
+      "Analisis Hadis"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-06",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Hadis Sihir terhadap Nabi ﷺ: Apakah mengurangi kemaksuman atau keutuhan wahyu?",
+    "youth_phrasings": [
+      "Jika Nabi terkena sihir, bagaimana kita percaya pada wahyu?",
+      "Bisakah seorang nabi terkena sihir?"
+    ],
+    "tldr_summary": "Gangguan itu hanyalah sakit fisik-psikosomatis ringan selama beberapa hari pada persepsi rumah tangga pribadi, sementara akal, hafalan Al-Qur'an, dan penyampaian wahyu tetap terjaga sepenuhnya.",
+    "logical_response": "Para nabi mengalami sakit manusiawi seperti demam atau luka tanpa mengganggu kerasulan. Kemaksuman ('ismah) menjamin kemurnian penyampaian wahyu. Para ulama menekankan efek sihir Labid hanya menyentuh bayangan urusan privat rumah tangga hingga Allah menyembuhkannya lewat doa.",
+    "scriptural_response": "Al-Qur'an 5:67: 'Allah memelihara engkau dari gangguan manusia.' Bukhari dan Muslim meriwayatkan kesembuhan sempurna setelah beliau berdoa.",
+    "tags": [
+      "Kemaksuman Nabi",
+      "Wahyu",
+      "Kritik Hadis"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-07",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Membunuh Cicak & Anjing Hitam: Apa hikmahnya dan apakah bertentangan dengan kasih sayang pada hewan?",
+    "youth_phrasings": [
+      "Mengapa membunuh cicak berpahala?",
+      "Mengapa ada perintah membunuh anjing hitam?"
+    ],
+    "tldr_summary": "Anjuran membasmi cicak menyasar hama rumah yang mencemari makanan terbuka di rumah kuno; perintah awal pembasmian anjing liar di Madinah saat wabah rabies kemudian dinasakh dan dibatasi khusus pada anjing buas berbahaya.",
+    "logical_response": "Islam mengajarkan kasih sayang hewan—hingga memberi minum anjing haus menjadi sebab ampunan—namun membedakan hewan aman dari pembawa penyakit. Cicak rumah menyebarkan kuman pada wadah makanan terbuka. Demikian pula perintah darurat menghadapi wabah anjing gila di Madinah segera dibatasi fikih hanya bagi anjing galak yang membahayakan.",
+    "scriptural_response": "Sahih Muslim: 'Allah menetapkan ihsan (kebaikan) atas segala sesuatu', di samping kisah pengampunan karena memberi minum anjing (Bukhari & Muslim).",
+    "tags": [
+      "Kasih Sayang Hewan",
+      "Hama",
+      "Nasikh Hadis"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-08",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Keadilan Sahabat & Fitnah Besar: Apakah sahabat maksum, dan bagaimana memahami Perang Jamal dan Shiffin?",
+    "youth_phrasings": [
+      "Bagaimana sahabat jadi teladan jika mereka saling berperang?",
+      "Apakah para sahabat bebas dari dosa?"
+    ],
+    "tldr_summary": "Keadilan sahabat ('adalah) berarti kejujuran dalam meriwayatkan agama, bukan bebas salah secara politik; konflik sipil muncul dari ijtihad tulus pasca terbunuhnya Utsman yang dipicu penyusup ekstremis.",
+    "logical_response": "Hanya nabi yang maksum; sahabat bisa berbeda pendapat dalam politik sambil tetap jujur mutlak dalam menjaga Al-Qur'an dan hadis. Usai pembunuhan Utsman, mereka berselisih soal mengeksekusi pembunuh segera atau menstabilkan negara dulu. Sebelum Perang Jamal keduanya sudah bersepakat damai sebelum penyusup memicu pertempuran malam hari.",
+    "scriptural_response": "Al-Qur'an 49:9 tetap menyebut pihak yang bertikai sebagai 'kaum mukminin' dan memerintahkan islah.",
+    "tags": [
+      "Sahabat Nabi",
+      "Fitnah Pertama",
+      "Sejarah Islam"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Shahbah (Al-Azhar)",
+      "Sunnah Nabawiyah dan Otoritasnya - Prof. Ahmad Umar Hashim",
+      "Ensiklopedia Bayan al-Islam (Bagian Sunnah) - Al-Azhar"
+    ]
+  },
+  {
+    "id": "seerah-01",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Pernikahan dengan Aisyah: Mengapa memaksakan standar usia modern ke abad ke-7 keliru secara historis?",
+    "youth_phrasings": [
+      "Mengapa Nabi menikahi Aisyah pada usia 9 tahun?",
+      "Bukankah itu pernikahan anak menurut norma sekarang?"
+    ],
+    "tldr_summary": "Menerapkan batas usia sekolah abad ke-21 ke abad ke-7 adalah sesat pikir 'presentisme'; Aisyah telah mencapai kedewasaan fisik, sebelumnya sudah bertunangan, dan tak satu pun musuh Nabi saat itu memprotesnya.",
+    "logical_response": "Sejarawan sepakat melarang menilai masa silam dengan undang-undang era industri modern. Di iklim panas masa lampau, pubertas fisik menandai kedewasaan penuh—bahkan Aisyah sebelumnya telah bertunangan dengan Jubayr bin Mut'im. Musuh-musuh terkeras di Mekah dan Madinah mencari setiap celah namun tak pernah mengkritik pernikahan ini karena hal itu lumrah hingga Eropa abad pertengahan.",
+    "scriptural_response": "Al-Qur'an 4:6 mengaitkan kelayakan nikah pada kematangan fisik dan kecakapan nyata (rusyd) di bawah prinsip larangan membahayakan.",
+    "tags": [
+      "Aisyah",
+      "Konteks Sejarah",
+      "Presentisme"
+    ],
+    "references": [
+      "Sirah Nabawiyah dalam Cahaya Al-Qur’an & Sunnah - Prof. Abu Shahbah",
+      "Penutup Para Nabi (Khatam al-Nabiyyin) - Syekh Muhammad Abu Zahra",
+      "Fiqh al-Sirah - Syekh Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-02",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Poligini Nabi ﷺ: Apa hikmah syariat, sosial, dan politik di balik pernikahan beliau melebihi empat istri?",
+    "youth_phrasings": [
+      "Mengapa Nabi menikahi 9-11 istri saat umatnya dibatasi 4?",
+      "Bukankah itu menunjukkan dorongan syahwat?"
+    ],
+    "tldr_summary": "Pria yang menjalani seluruh masa mudanya (25–50 tahun) setia dengan satu janda 15 tahun lebih tua mustahil didorong nafsu ketika setelah usia 53 tahun menikahi mayoritas janda tua untuk melindungi keluarga syuhada dan merajut aliansi suku.",
+    "logical_response": "Jika didorong nafsu, beliau tentu menikahi gadis muda di usia 20-an; nyatanya beliau bermonogami 25 tahun bersama Khadijah. Setelah usia 53 tahun—selain Aisyah—semua istrinya adalah janda atau wanita cerai demi tujuan kemanusiaan dan kenegaraan: mengayomi Saudah dan Ummu Salamah, membebaskan tawanan suku lewat Juwairiyah dan Shafiyyah, serta mewariskan fikih keluarga.",
+    "scriptural_response": "Al-Qur'an 33:32–34 menegaskan misi pendidikan istri-istri Nabi, lalu QS 33:52 melarang beliau menambah istri sesudahnya.",
+    "tags": [
+      "Ummahatul Mukminin",
+      "Pernikahan Nabi",
+      "Sirah"
+    ],
+    "references": [
+      "Sirah Nabawiyah dalam Cahaya Al-Qur’an & Sunnah - Prof. Abu Shahbah",
+      "Penutup Para Nabi (Khatam al-Nabiyyin) - Syekh Muhammad Abu Zahra",
+      "Fiqh al-Sirah - Syekh Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-03",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Kisah Zaid bin Haritsah & Zainab bint Jahsy: Membantah dongeng palsu dan hikmah penghapusan adopsi hukum.",
+    "youth_phrasings": [
+      "Apakah Nabi jatuh cinta pada istri anak angkatnya?",
+      "Apa yang sebenarnya terjadi pada Zaid dan Zainab?"
+    ],
+    "tldr_summary": "Kisah roman rekaan bertentangan dengan fakta: Zainab adalah sepupu Nabi sendiri yang beliau nikahkan langsung dengan Zaid; pernikahan berikutnya merupakan perintah ilahi untuk meruntuhkan tabu adopsi jahiliah.",
+    "logical_response": "Sebagai sepupu yang tumbuh di keluarga beliau, Nabi ﷺ bisa menikahinya sejak awal, bukan membujuknya menikahi Zaid. Ketika rumah tangga mereka goyah, beliau terus menasihati Zaid: 'Pertahankan istrimu.' Yang beliau sembunyikan hanyalah rasa cemas atas gunjingan kaum munafik saat meruntuhkan tabu menyamakan anak angkat dengan anak kandung.",
+    "scriptural_response": "Al-Qur'an 33:37 menjelaskan terang: nasihat beliau pada Zaid dan tujuan syariat agar tiada keberatan menikahi mantan istri anak angkat.",
+    "tags": [
+      "Penghapusan Adopsi",
+      "Zaid dan Zainab",
+      "Sirah"
+    ],
+    "references": [
+      "Sirah Nabawiyah dalam Cahaya Al-Qur’an & Sunnah - Prof. Abu Shahbah",
+      "Penutup Para Nabi (Khatam al-Nabiyyin) - Syekh Muhammad Abu Zahra",
+      "Fiqh al-Sirah - Syekh Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-04",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Ekspedisi & Penyebaran Islam: Apakah Islam disebarkan dengan pedang? Apa bedanya dengan kolonialisme?",
+    "youth_phrasings": [
+      "Bukankah Islam tersebar lewat penaklukan militer?",
+      "Apa beda futuhat Islam dengan kolonialisme Eropa?"
+    ],
+    "tldr_summary": "Futuhat meruntuhkan tirani imperium musuh (Persia, Bizantium) tanpa memaksa pindah agama; lestarinya gereja dan sinagoge di Timur serta Islamisasi damai di Indonesia membantah pemaksaan.",
+    "logical_response": "Pemerintahan Islam memisahkan ekspansi politik dari paksaan iman: minoritas Kristen dan Yahudi hidup bebas berabad-abad dari Mesir hingga Andalusia. Indonesia sebagai negeri Muslim terbesar justru masuk Islam secara damai melalui pedagang. Berbeda dari kolonialisme modern yang rasis dan merampas, negeri Islam mengangkat penduduk lokal menjadi ilmuwan dan warga setara.",
+    "scriptural_response": "Al-Qur'an 2:256: 'Tidak ada paksaan dalam agama.' QS 2:190: 'Perangilah orang yang memerangi kamu, dan jangan melampaui batas.'",
+    "tags": [
+      "Futuhat Islam",
+      "Kebebasan Beragama",
+      "Kolonialisme"
+    ],
+    "references": [
+      "Sirah Nabawiyah dalam Cahaya Al-Qur’an & Sunnah - Prof. Abu Shahbah",
+      "Penutup Para Nabi (Khatam al-Nabiyyin) - Syekh Muhammad Abu Zahra",
+      "Fiqh al-Sirah - Syekh Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-05",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Peristiwa Bani Quraizhah: Apa konteks militernya dan putusan Sa'd bin Mu'adz yang selaras dengan Taurat?",
+    "youth_phrasings": [
+      "Mengapa lelaki Bani Quraizhah dieksekusi usai Perang Khandaq?",
+      "Bukankah itu pembantaian?"
+    ],
+    "tldr_summary": "Bani Quraizhah berkhianat di tengah pengepungan kritis Madinah dengan melanggar pakta pertahanan bersama; usai menyerah mereka memilih sendiri sekutu lamanya Sa'd bin Mu'adz yang menghukum hanya kombatan aktif sesuai hukum pengkhianatan dan kitab Ulangan.",
+    "logical_response": "Ini bukan persekusi agama—kaum Yahudi Madinah yang setia pada perjanjian tetap aman. Saat 10.000 pasukan mengepung Madinah, Bani Quraizhah bersekongkol menyerang keluarga tak bersenjata dari belakang. Mereka sendiri meminta arbitrase Sa'd yang menjatuhkan hukuman pengkhianatan perang sesuai Taurat mereka sendiri (Ulangan 20:10–14) hanya pada kombatan pria dewasa, seraya menyelamatkan wanita dan anak-anak.",
+    "scriptural_response": "Al-Qur'an 33:10 melukiskan gentingnya pengepungan itu; Bukhari dan Muslim meriwayatkan vonis khusus terhadap kombatan pengkhianat.",
+    "tags": [
+      "Bani Quraizhah",
+      "Perang Khandaq",
+      "Hukum Perang"
+    ],
+    "references": [
+      "Sirah Nabawiyah dalam Cahaya Al-Qur’an & Sunnah - Prof. Abu Shahbah",
+      "Penutup Para Nabi (Khatam al-Nabiyyin) - Syekh Muhammad Abu Zahra",
+      "Fiqh al-Sirah - Syekh Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-06",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Tindakan Keamanan Terarah: Menjawab tuduhan kasus Ka'b bin al-Asyraf, Asma bint Marwan, dan Abu Rafi'.",
+    "youth_phrasings": [
+      "Apakah Nabi menyuruh membunuh penyair hanya karena kritik?",
+      "Apa kebenaran kisah Ka'b dan Asma bint Marwan?"
+    ],
+    "tldr_summary": "Kisah Asma bint Marwan disepakati pakar hadis sebagai riwayat palsu; Ka'b dan Abu Rafi' bukan penyair biasa, melainkan komandan perang aktif yang membiayai dan menghasut pasukan musuh menyerang Madinah.",
+    "logical_response": "Kisah Asma bint Marwan bertumpu pada pemalsu hadis dan ditolak Ibn Adi, Ibn al-Jawzi, serta al-Albani. Ka'b bin al-Asyraf pergi ke Mekah pasca Badar membiayai invasi dan mengobarkan kekacauan dalam negeri, sementara Abu Rafi' mendanai pasukan Ghatafan saat Perang Khandaq. Langkah pengamanan terbatas ini mencegah perang besar yang jauh lebih berdarah.",
+    "scriptural_response": "Al-Qur'an 9:12 menyasar pemimpin pengkhianat perjanjian yang mengobarkan perang, sedangkan pengkritik damai di Madinah dibiarkan aman.",
+    "tags": [
+      "Ka'b bin al-Asyraf",
+      "Kritik Riwayat",
+      "Keamanan Negara"
+    ],
+    "references": [
+      "Sirah Nabawiyah dalam Cahaya Al-Qur’an & Sunnah - Prof. Abu Shahbah",
+      "Penutup Para Nabi (Khatam al-Nabiyyin) - Syekh Muhammad Abu Zahra",
+      "Fiqh al-Sirah - Syekh Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "seerah-07",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Kemaksuman Nabi & Teguran Al-Qur'an: Mengapa Allah menegur Nabi dalam QS Abasa, tawanan Badar, dan al-Tahrim?",
+    "youth_phrasings": [
+      "Jika Nabi maksum, mengapa Al-Qur'an menegurnya?",
+      "Apakah para nabi berbuat salah?"
+    ],
+    "tldr_summary": "Teguran Al-Qur'an menyangkut pilihan 'yang kurang utama di antara dua hal mubah' sebelum wahyu turun; kesetiaan Nabi ﷺ membacakan ayat yang menegur dirinya membuktikan kejujuran mutlak beliau.",
+    "logical_response": "Kemaksuman menjaga nabi dari dosa besar dan kesalahan menyampaikan wahyu, tanpa menutup ijtihad manusiawi sebelum wahyu berbicara. Saat Ibn Ummi Maktum datang, Nabi ﷺ berharap merangkul tokoh Quraisy demi melindungi kaum lemah. Tiada penulis manusiawi yang tega mengekalkan koreksi atas dirinya dalam kitab suci.",
+    "scriptural_response": "Al-Qur'an 80:1–2 ('Dia bermuka masam dan berpaling...') bersama kesaksian QS 68:4 ('Sungguh engkau berada di atas budi pekerti yang agung').",
+    "tags": [
+      "Kemaksuman",
+      "Teguran Ilahi",
+      "Kejujuran"
+    ],
+    "references": [
+      "Sirah Nabawiyah dalam Cahaya Al-Qur’an & Sunnah - Prof. Abu Shahbah",
+      "Penutup Para Nabi (Khatam al-Nabiyyin) - Syekh Muhammad Abu Zahra",
+      "Fiqh al-Sirah - Syekh Muhammad al-Ghazali"
+    ]
+  },
+  {
+    "id": "women-01",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Hukum Waris: Kapan perempuan mendapat setengah bagian lelaki, dan kapan sama atau lebih besar?",
+    "youth_phrasings": [
+      "Mengapa anak perempuan dapat setengah bagian anak lelaki?",
+      "Apakah perempuan selalu dapat separuh dalam Islam?"
+    ],
+    "tldr_summary": "Warisan Islam berdasar derajat kekerabatan dan beban nafkah, bukan gender; perempuan menerima separuh hanya di 4 kasus, sementara di lebih dari 30 kasus lain mendapat bagian sama, lebih besar, atau sendirian.",
+    "logical_response": "Memisahkan satu ayat mengabaikan sistem keuangan Islam: saudara lelaki wajib membayar mahar, menyediakan rumah, serta menafkahi istri, anak, dan saudara perempuan yang membutuhkan; sementara perempuan menyimpan 100% harta waris dan gajinya tanpa kewajiban belanja rumah tangga. Di atas 30 kasus (seperti ibu dan ayah masing-masing 1/6), perempuan mendapat bagian sama atau lebih.",
+    "scriptural_response": "Al-Qur'an 4:7 menetapkan hak waris kedua gender, dan QS 4:11 memberi ibu serta ayah bagian seperenam yang persis sama bila ada anak.",
+    "tags": [
+      "Warisan",
+      "Hak Perempuan",
+      "Keadilan Finansial"
+    ],
+    "references": [
+      "Islam: Akidah dan Syariat - Grand Imam Mahmoud Shaltut",
+      "Islam, Perempuan & Keluarga - Syekh M. al-Ghazali & Dr. Muhammad Imara",
+      "Tata Keluarga dan Masyarakat - Syekh Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-02",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Kesaksian Perempuan: Apa beda kesaksian, sumpah, dan riwayat, serta mengapa dua perempuan dalam kontrak utang?",
+    "youth_phrasings": [
+      "Mengapa kesaksian perempuan bernilai setengah?",
+      "Apakah Islam menganggap perempuan lebih pelupa?"
+    ],
+    "tldr_summary": "Dua saksi perempuan di QS 2:282 khusus berlaku pada akad utang dagang agar saling mengingatkan di ruang niaga; dalam sumpah suami-istri kedudukannya setara, urusan kewanitaan cukup satu perempuan, dan dalam periwayatan hadis setara 100%.",
+    "logical_response": "Islam tidak pernah meragukan kecerdasan perempuan: dalam transmisi hadis, riwayat seorang perempuan seperti Aisyah setara penuh dengan lelaki; dalam sumpah li'an bobotnya sama persis. Ayat 2:282 khusus mengatur notarisasi piutang komersial agar dua perempuan saling menguatkan di bawah tekanan sidang.",
+    "scriptural_response": "Al-Qur'an 2:282 ('agar jika seorang lupa maka yang lain mengingatkannya'), sementara QS 24:6–9 menyetarakan sumpah suami-istri.",
+    "tags": [
+      "Kesaksian",
+      "Peradilan",
+      "Kontrak Niaga"
+    ],
+    "references": [
+      "Islam: Akidah dan Syariat - Grand Imam Mahmoud Shaltut",
+      "Islam, Perempuan & Keluarga - Syekh M. al-Ghazali & Dr. Muhammad Imara",
+      "Tata Keluarga dan Masyarakat - Syekh Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-03",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Qiwamah & Konflik Rumah Tangga: Apa arti Qiwamah dan bagaimana tafsir 'wa-dribuhunna' (4:34)?",
+    "youth_phrasings": [
+      "Apakah Islam membolehkan memukul istri?",
+      "Mengapa suami menjadi pemimpin atas istri?"
+    ],
+    "tldr_summary": "Qiwamah adalah tanggung jawab nafkah dan perlindungan, bukan kesewenang-wenangan; dalam krisis berat, langkah ketiga di QS 4:34 dibatasi ketat oleh Nabi ﷺ dan ulama sebatas isyarat simbolis tak menyakitkan (seperti siwak), seraya mengecam kekerasan.",
+    "logical_response": "QS 4:34 mendasarkan tanggung jawab keluarga pada kewajiban nafkah. Menghadapi krisis berat (nusyuz), ayat menempuh deeskalasi bertahap: nasihat lembut, pisah ranjang, lalu peringatan simbolis sebelum perceraian. Ibn Abbas dan fukaha membatasinya pada sentuhan tanpa sakit dan bekas (seperti siwak/saputangan), dan Nabi ﷺ tidak pernah sekali pun memukul perempuan.",
+    "scriptural_response": "Al-Qur'an 4:34 mengaitkan tanggung jawab dengan nafkah; Nabi ﷺ bersabda 'Berbuat baiklah kepada wanita' dan mengecam keras KDRT (Bukhari).",
+    "tags": [
+      "Qiwamah",
+      "Etika Keluarga",
+      "Anti-Kekerasan"
+    ],
+    "references": [
+      "Islam: Akidah dan Syariat - Grand Imam Mahmoud Shaltut",
+      "Islam, Perempuan & Keluarga - Syekh M. al-Ghazali & Dr. Muhammad Imara",
+      "Tata Keluarga dan Masyarakat - Syekh Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-04",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Hijab & Kesopanan: Apakah hijab wajib, dan mengapa perempuan menutup aurat alih-alih hanya menundukkan pandangan pria?",
+    "youth_phrasings": [
+      "Mengapa perempuan harus berhijab padahal pria cukup jaga mata?",
+      "Apakah hijab kewajiban agama atau budaya?"
+    ],
+    "tldr_summary": "Hijab adalah kewajiban syariat untuk menjaga martabat; menariknya QS 24:30 memerintahkan kaum pria terlebih dulu menundukkan pandangan sebelum menyapa kaum perempuan pada ayat 24:31—tanggung jawabnya bersama.",
+    "logical_response": "Tuduhan beban sepihak dibantah langsung oleh urutan Surah al-Nur yang lebih dulu menegur kaum pria untuk menahan pandangan dan kemaluan. Etika sosial menyandingkan disiplin batin pria dengan busana bermartabat agar perempuan dihargai karena akal dan karyanya. Meski cadar (niqab) diperselisihkan ulama, hijab umum berlandaskan konsensus klasik.",
+    "scriptural_response": "Al-Qur'an 24:30–31 memerintahkan mukmin laki-laki lalu perempuan menundukkan pandangan, menjaga kehormatan, dan menutupkan kerudung ke dada.",
+    "tags": [
+      "Hijab",
+      "Menjaga Pandangan",
+      "Kesopanan"
+    ],
+    "references": [
+      "Islam: Akidah dan Syariat - Grand Imam Mahmoud Shaltut",
+      "Islam, Perempuan & Keluarga - Syekh M. al-Ghazali & Dr. Muhammad Imara",
+      "Tata Keluarga dan Masyarakat - Syekh Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-05",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Poligini: Mengapa poligami terbatas boleh bagi pria namun dilarang bagi perempuan?",
+    "youth_phrasings": [
+      "Mengapa pria boleh beristri empat sedangkan wanita hanya bersuami satu?",
+      "Bukankah itu tidak adil bagi wanita modern?"
+    ],
+    "tldr_summary": "Islam membatasi poligami kuno yang tak terbatas menjadi maksimal empat dengan syarat adil ketat; poliandri dilarang demi kejelasan nasab biologis, dan istri boleh mensyaratkan monogami di akad nikah.",
+    "logical_response": "Al-Qur'an tidak menciptakan poligami, melainkan membatasinya menjadi empat serta mewajibkan monogami bila khawatir tak adil. Poliandri mengaburkan garis ayah biologis serta hak psikologis dan waris anak. Lagipula fikih Hanbali dan hukum keluarga modern membolehkan calon istri mencantumkan syarat monogami dalam perjanjian nikah.",
+    "scriptural_response": "Al-Qur'an 4:3: 'Jika kamu takut tidak akan dapat berlaku adil, maka (nikahilah) seorang saja.'",
+    "tags": [
+      "Poligini",
+      "Hukum Keluarga",
+      "Nasab"
+    ],
+    "references": [
+      "Islam: Akidah dan Syariat - Grand Imam Mahmoud Shaltut",
+      "Islam, Perempuan & Keluarga - Syekh M. al-Ghazali & Dr. Muhammad Imara",
+      "Tata Keluarga dan Masyarakat - Syekh Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-06",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Cerai & Khulu': Mengapa talak di tangan suami dan bagaimana istri dapat mengakhiri pernikahan?",
+    "youth_phrasings": [
+      "Mengapa suami bisa langsung mencerai sedangkan istri ke pengadilan?",
+      "Bagaimana istri lepas dari suami zalim?"
+    ],
+    "tldr_summary": "Talak berada di pihak suami karena ia menanggung seluruh biaya perceraian (mahar, mut'ah, nafkah iddah) untuk menahan emosi; sementara istri memiliki empat jalur: talak tafwidh di akad, cerai gugat karena mudarat, khulu' tanpa syarat kesalahan, dan fasakh.",
+    "logical_response": "Beban finansial mengerem suami bertindak gegabah. Di saat sama, Islam tak membiarkan istri terperangkap: lewat khulu' ia bisa berpisah dengan mengembalikan mahar (sebagaimana disetujui Nabi ﷺ untuk istri Tsabit bin Qais), menggugat cerai karena penganiayaan atau penelantaran dengan seluruh hak finansial utuh, atau meminta hak talak dalam akad.",
+    "scriptural_response": "Al-Qur'an 2:229 melegalkan khulu', dicontohkan langsung dalam Sahih Bukhari pada istri Tsabit bin Qais.",
+    "tags": [
+      "Perceraian",
+      "Khulu'",
+      "Hak Pernikahan"
+    ],
+    "references": [
+      "Islam: Akidah dan Syariat - Grand Imam Mahmoud Shaltut",
+      "Islam, Perempuan & Keluarga - Syekh M. al-Ghazali & Dr. Muhammad Imara",
+      "Tata Keluarga dan Masyarakat - Syekh Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "women-07",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Karier & Kepemimpinan Publik: Apakah Islam melarang perempuan bekerja, memimpin, atau menjadi hakim?",
+    "youth_phrasings": [
+      "Apakah Islam mengurung perempuan di rumah?",
+      "Apa maksud hadis 'Tidak akan beruntung kaum yang dipimpin perempuan'?"
+    ],
+    "tldr_summary": "Islam mengizinkan perempuan menuntut ilmu, berbisnis, mengabdi di kedokteran dan pengajaran; hadis tersebut menyikapi krisis takhta Persia terkait jabatan khalifah tertinggi, sementara ulama terkemuka membolehkan hakim perempuan dan pimpinan publik.",
+    "logical_response": "Khadijah adalah saudagar sukses, Umar menunjuk al-Syifa menjadi pengawas pasar (hisbah), dan banyak ulama perempuan mengajar para imam besar. Islam memuliakan peran ibu tanpa melarang bekerja. Hadis mengenai pemimpin itu mengomentari krisis istana Sasania dan dibatasi mayoritas fukaha pada imamah tertinggi; mazhab Hanafi dan al-Thabari membolehkan hakim perempuan.",
+    "scriptural_response": "Al-Qur'an 9:71 menegaskan kemitraan sosial mukminin dan mukminat, dan QS 4:32 menjamin bagian masing-masing dari hasil usahanya.",
+    "tags": [
+      "Karier Perempuan",
+      "Kepemimpinan",
+      "Peradilan"
+    ],
+    "references": [
+      "Islam: Akidah dan Syariat - Grand Imam Mahmoud Shaltut",
+      "Islam, Perempuan & Keluarga - Syekh M. al-Ghazali & Dr. Muhammad Imara",
+      "Tata Keluarga dan Masyarakat - Syekh Muhammad Abu Zahra"
+    ]
+  },
+  {
+    "id": "governance-01",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Murtad & Kebebasan Beragama: Menyelaraskan 'Tidak ada paksaan dalam agama' dengan hadis murtad.",
+    "youth_phrasings": [
+      "Bagaimana ada kebebasan beragama jika keluar Islam dihukum mati?",
+      "Bukankah itu memaksa orang menjadi munafik?"
+    ],
+    "tldr_summary": "'Tidak ada paksaan dalam agama' adalah kaidah mutlak Al-Qur'an; dalam sejarah kenabian, hukuman mati menyasar 'pengkhianatan negara' berupa pembelotan bersenjata ke kubu musuh, bukan keraguan batin atau pindah agama secara damai.",
+    "logical_response": "Memaksa orang berpura-pura beriman di bawah ancaman pedang hanya mencetak munafik yang amat dikecam Al-Qur'an. Nabi ﷺ sendiri membiarkan seorang Badui membatalkan baiatnya dan keluar dari Madinah dengan aman. Hadis terkait menggandengkan keluar agama dengan 'memisahkan diri dari jamaah'—pengkhianatan politik masa perang, sebagaimana ditegaskan al-Nakha'i, al-Tsauri, dan Dr. el-Awa.",
+    "scriptural_response": "Al-Qur'an 2:256 ('Tidak ada paksaan dalam agama') dan QS 18:29 menjaga kebebasan memilih; Bukhari & Muslim mengaitkan sanksi dengan pemberontakan terhadap komunitas.",
+    "tags": [
+      "Kemurtadan",
+      "Kebebasan Nurani",
+      "Hukum Publik"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam - Dewan Ulama Senior Al-Azhar",
+      "Kejahatan dan Hukuman dalam Fikih Islam - Syekh Muhammad Abu Zahra",
+      "Islam dan Hak Asasi Manusia - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-02",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Perbudakan & Tawanan Perang: Mengapa Islam tidak menghapusnya seketika dan bagaimana cara mengeringkannya?",
+    "youth_phrasings": [
+      "Mengapa perbudakan tidak langsung diharamkan seperti khamar?",
+      "Apa arti 'yang dimiliki tangan kananmu'?"
+    ],
+    "tldr_summary": "Perbudakan kala itu menopang ekonomi global; penghapusan mendadak tanpa jaring pengaman akan menelantarkan jutaan jiwa. Islam menutup seluruh sumber baru kecuali tawanan perang resiprokal lalu membuka puluhan pintu pembebasan hingga sistem itu punah.",
+    "logical_response": "Islam melarang penculikan, perbudakan utang, dan memperbudak orang merdeka—hanya menyisakan tawanan perang resiprokal (dengan anjuran tebusan atau pembebasan gratis). Di sisi lain, pembebasan budak dijadikan kafarat berbagai dosa, pos tetap zakat, hak kontrak tebus diri (mukatabah), serta kewajiban memberi makan dan pakaian setara tuannya.",
+    "scriptural_response": "Al-Qur'an 47:4 memerintahkan tawanan 'dibebaskan atau ditebus', QS 24:33 mewajibkan akad mukatabah, dan Nabi ﷺ menyebut mereka 'saudara-saudara kalian' (Bukhari & Muslim).",
+    "tags": [
+      "Penghapusan Perbudakan",
+      "Tawanan Perang",
+      "Reformasi Sosial"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam - Dewan Ulama Senior Al-Azhar",
+      "Kejahatan dan Hukuman dalam Fikih Islam - Syekh Muhammad Abu Zahra",
+      "Islam dan Hak Asasi Manusia - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-03",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Hukum Hudud: Apakah potong tangan dan rajam itu kejam atau efek jera langka dengan syarat sangat berat?",
+    "youth_phrasings": [
+      "Bukankah potong tangan pencuri itu barbar?",
+      "Bagaimana realitas rajam dan cambuk dalam syariat?"
+    ],
+    "tldr_summary": "Hudud baru berlaku setelah masyarakat menjamin kebutuhan pokok ekonomi, dipagari syarat pembuktian nyaris mustahil dan kaidah 'hindarkan hudud bila ada syubhat': pencuri karena lapar tidak dipotong tangannya, dan zina menuntut empat saksi mata langsung.",
+    "logical_response": "Khalifah Umar menangguhkan potong tangan di tahun paceklik karena jaminan sosial wajib didahulukan. Fikih mensyaratkan puluhan syarat (nilai minimal, tempat aman, tiada darurat). Dakwaan zina mensyaratkan empat pria adil melihat langsung perbuatan di saat sama—nyaris mustahil kecuali dilakukan terang-terangan di publik—jika kurang, penuduh dicambuk 80 kali karena fitnah!",
+    "scriptural_response": "Al-Qur’an mensyaratkan empat saksi mata langsung (24:4) dan menghukum penuduh tanpa bukti, sementara Umar menangguhkan hukuman pencurian pada masa paceklik. Dalam Sahih Muslim, Nabi ﷺ berulang kali membuka jalan pembebasan bagi pengakuan, menjadi dasar konsensus fikih menolak had bila ada syubhat.",
+    "tags": [
+      "Hudud",
+      "Hukum Pidana",
+      "Pencegahan"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam - Dewan Ulama Senior Al-Azhar",
+      "Kejahatan dan Hukuman dalam Fikih Islam - Syekh Muhammad Abu Zahra",
+      "Islam dan Hak Asasi Manusia - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-04",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Hubungan dengan Non-Muslim: Penjelasan 'Ayat Pedang', jizyah, dan konsep al-Wala wal-Bara.",
+    "youth_phrasings": [
+      "Apakah Al-Qur'an menyuruh memerangi non-Muslim dan merendahkan lewat jizyah?",
+      "Apakah al-Wala wal-Bara berarti membenci non-Muslim?"
+    ],
+    "tldr_summary": "Ayat perang tertuju pada pihak pengkhianat perjanjian yang menyerang; jizyah adalah pajak perlindungan ringan pengganti zakat dan wajib militer; sedangkan al-Wala wal-Bara tetap memerintahkan berbuat baik dan adil kepada sesama yang damai.",
+    "logical_response": "Surah al-Mumtahanah ayat 8 memisahkan tegas kelompok damai dari agresor bersenjata. Memotong ayat Surah al-Taubah mengabaikan konteks pengkhianatan Perjanjian Hudaibiyah. Muslim membayar zakat dan wajib militer, sementara non-Muslim bebas dari keduanya dengan membayar jizyah (wanita, anak, fakir, dan rohaniwan dibebaskan, serta dikembalikan bila negara gagal melindungi).",
+    "scriptural_response": "Al-Qur'an 60:8: 'Allah tidak melarang kamu berbuat baik dan berlaku adil terhadap orang-orang yang tidak memerangimu dalam agama dan tidak mengusirmu dari kampung halamanmu.'",
+    "tags": [
+      "Non-Muslim",
+      "Jizyah",
+      "Koeksistensi"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam - Dewan Ulama Senior Al-Azhar",
+      "Kejahatan dan Hukuman dalam Fikih Islam - Syekh Muhammad Abu Zahra",
+      "Islam dan Hak Asasi Manusia - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-05",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Jihad: Beda jihad defensif vs ofensif, dan mengapa Islam mengecam keras terorisme terhadap warga sipil.",
+    "youth_phrasings": [
+      "Apa bedanya jihad dan terorisme?",
+      "Apakah jihad membolehkan menyerang negara damai atau warga sipil?"
+    ],
+    "tldr_summary": "Islam mengharamkan keras pembunuhan warga sipil, wanita, anak-anak, lansia, dan rohaniwan serta perusakan fasilitas; jihad defensif membela diri dari agresi, sedangkan terorisme melanggar seluruh prinsip syariat.",
+    "logical_response": "Empat belas abad sebelum Konvensi Jenewa, fikih perang Islam melarang membunuh non-kombatan, merusak tanaman, dan menyiksa tawanan. Terorisme modern yang mengebom warga sipil di pasar dan rumah ibadah adalah kejahatan total melawan syariat. Kampanye klasik diarahkan pada imperium lalim yang menghalangi dakwah damai—kondisi yang kini terbuka lewat komunikasi damai.",
+    "scriptural_response": "Al-Qur'an 5:32 menyamakan pembunuhan satu jiwa tak bersalah dengan membunuh seluruh manusia; Bukhari dan Muslim tegas melarang membunuh wanita dan anak-anak.",
+    "tags": [
+      "Jihad",
+      "Etika Perang",
+      "Anti-Terorisme"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam - Dewan Ulama Senior Al-Azhar",
+      "Kejahatan dan Hukuman dalam Fikih Islam - Syekh Muhammad Abu Zahra",
+      "Islam dan Hak Asasi Manusia - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "governance-06",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Seni, Musik & Lukisan: Bagaimana sikap autentik Islam terhadap keindahan dan penggambaran makhluk hidup?",
+    "youth_phrasings": [
+      "Apakah Islam memusuhi musik dan seni lukis?",
+      "Mengapa sebagian hadis melarang gambar/patung?"
+    ],
+    "tldr_summary": "Peradaban Islam melahirkan puncak arsitektur, kaligrafi, dan puisi dunia; larangan keras awal menyasar patung berhala tiga dimensi dan kemaksiatan, sementara ulama berbeda pandangan secara wajar soal musik bermoral, fotografi, dan gambar 2D edukatif.",
+    "logical_response": "Keindahan menyatu dengan spiritualitas Islam. Larangan awal berfokus membasmi berhala penyembahan di masyarakat yang baru lepas dari paganisme serta hiburan cabul. Kini dewan fikih membedakan fotografi dan ilustrasi 2D edukatif dari patung sesembahan, sementara ulama klasik dan modern memiliki keragaman fatwa soal musik baik yang bebas maksiat.",
+    "scriptural_response": "Sahih Muslim: 'Sesungguhnya Allah Maha Indah dan mencintai keindahan', serta riwayat Bukhari-Muslim tentang nyanyian dan rebana yang dibolehkan pada hari raya dan pernikahan.",
+    "tags": [
+      "Seni",
+      "Musik",
+      "Fotografi & Gambar"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam - Dewan Ulama Senior Al-Azhar",
+      "Kejahatan dan Hukuman dalam Fikih Islam - Syekh Muhammad Abu Zahra",
+      "Islam dan Hak Asasi Manusia - Dr. Muhammad Imara"
+    ]
+  },
+  {
+    "id": "contemporary-01",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Homoseksualitas & Identitas Gender: Membedakan kecenderungan batin dari perilaku dan kritik etika 'suka sama suka'.",
+    "youth_phrasings": [
+      "Jika seseorang terlahir dengan kecenderungan berbeda, apa dosanya?",
+      "Mengapa dilarang jika dua orang dewasa sama-sama setuju?"
+    ],
+    "tldr_summary": "Islam membedakan jelas perasaan batin yang tidak dipilih—tanpa dosa dan justru berpahala bila ditahan dengan sabar—dari perilaku seksual terlarang; etika Islam membangun keluarga di atas fitrah biologis, bukan sekadar konsensus.",
+    "logical_response": "Perasaan yang muncul tanpa kehendak pribadi bukanlah dosa, dan Muslim yang bersabar menjaga diri layak mendapat empati serta pendampingan bijak. Soal prinsip 'suka sama suka', tiada sistem hukum mana pun yang menjadikan persetujuan sebagai satu-satunya tolok ukur moral (jual beli organ, bunuh diri dibantu, dan inses tetap terlarang walau disepakati). Syariat menjaga harmoni pria-wanita demi kelangsungan generasi.",
+    "scriptural_response": "Al-Qur'an 30:21 menyebut pasangan pria-wanita sebagai tanda ketenteraman; Bukhari dan Muslim menegaskan Allah memaafkan bisikan hati selama belum dilakukan atau diucapkan.",
+    "tags": [
+      "Identitas Gender",
+      "Perasaan vs Perilaku",
+      "Filsafat Moral"
+    ],
+    "references": [
+      "Observatorium Al-Azhar Anti-Ekstremisme & Akademi Riset Islam",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Pembaruan Peradaban Islam - Dr. Muhammad Imara & Syekh M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-02",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Depresi & Gangguan Jiwa: Membantah anggapan bahwa sakit mental selalu akibat kurang iman atau gangguan jin.",
+    "youth_phrasings": [
+      "Mengapa penderita depresi sering dibilang kurang salat atau kena sihir?",
+      "Apakah minum obat antidepresan bertentangan dengan tawakal?"
+    ],
+    "tldr_summary": "Gangguan jiwa kerap dipicu ketidakseimbangan kimia otak, genetik, atau trauma seperti penyakit jantung atau diabetes; berkonsultasi ke psikiater dan minum obat merupakan anjuran Nabi ﷺ yang saling melengkapi dengan zikir.",
+    "logical_response": "Menyalahkan kurang iman pada pasien depresi menambah beban rasa bersalah dan menunda kesembuhan. Nabi Ya'qub menangis hingga memutih matanya karena duka mendalam, dan para sahabat pun mengalami kesedihan berat. Otak adalah organ fisik: psikoterapi, obat medis, serta ketenangan doa adalah dua sayap penyembuhan.",
+    "scriptural_response": "Nabi ﷺ bersabda: 'Berobatlah wahai hamba Allah, karena Allah tidak menurunkan penyakit kecuali menurunkan pula obatnya' (Ahmad & Sunan); QS 12:84 merekam duka mendalam Ya'qub.",
+    "tags": [
+      "Kesehatan Mental",
+      "Depresi",
+      "Pengobatan Medis"
+    ],
+    "references": [
+      "Observatorium Al-Azhar Anti-Ekstremisme & Akademi Riset Islam",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Pembaruan Peradaban Islam - Dr. Muhammad Imara & Syekh M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-03",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Modernitas & Globalisasi: Benarkah Islam relevan sepanjang zaman tanpa perlu 'direvisi'?",
+    "youth_phrasings": [
+      "Dunia berubah dalam 1.400 tahun—bagaimana hukum lama cocok di era AI?",
+      "Perlukah hukum agama direvisi demi standar modern?"
+    ],
+    "tldr_summary": "Relevansi abadi Islam bertumpu pada keseimbangan antara inti nilai moral yang tetap dan keluwesan luas dalam tata kelola, sains, dan kemaslahatan umum melalui ijtihad.",
+    "logical_response": "Menganggap syariat sebagai manual teknis abad ke-7 adalah salah kaprah. Hukum tetap hanya mengawal nilai inti—melindungi nyawa, akal, martabat, keluarga, dan keadilan—sedangkan teknologi, ekonomi, dan AI terbuka luas bagi kreativitas ijtihad dan maslahah mursalah. Krisis mental dan ekologi modern justru membuktikan perlunya kompas nilai yang kokoh.",
+    "scriptural_response": "Al-Qur'an 5:6 ('Allah tidak hendak menyulitkan kamu') serta sabda Nabi ﷺ: 'Kalian lebih mengetahui urusan dunia kalian' (Muslim).",
+    "tags": [
+      "Modernitas",
+      "Maqashid Syariah",
+      "Ijtihad"
+    ],
+    "references": [
+      "Observatorium Al-Azhar Anti-Ekstremisme & Akademi Riset Islam",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Pembaruan Peradaban Islam - Dr. Muhammad Imara & Syekh M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-04",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Sektarianisme & Mazhab: Mengapa umat Islam terbagi menjadi Sunni, Syiah, dan mazhab fikih? Siapa golongan selamat?",
+    "youth_phrasings": [
+      "Mengapa banyak aliran dan mazhab dalam Islam?",
+      "Siapa golongan yang selamat itu?"
+    ],
+    "tldr_summary": "Empat mazhab fikih adalah metode ilmiah yang saling bekerja sama dengan akidah sama; perpecahan sekte berakar dari krisis politik masa awal, dan golongan selamat ialah siapa pun yang tulus mengikuti Al-Qur'an dan Sunnah sahih tanpa ekstremisme.",
+    "logical_response": "Mazhab Hanafi, Maliki, Syafi'i, dan Hanbali bukanlah agama berbeda melainkan metodologi ijtihad yang saling menghormati dan salat di belakang satu sama lain. Perpecahan sektarian (Sunni/Syiah, Khawarij) muncul pasca Fitnah Pertama dari konflik politik yang mengeras. Tolok ukur tetap jelas: berpegang teguh pada Al-Qur'an, Sunnah sahih, dan persaudaraan umat.",
+    "scriptural_response": "Al-Qur’an 3:103 menyerukan berpegang teguh pada tali Allah dan 4:115 melarang menyimpang dari jalan kaum mukminin. Dalam Sahih Bukhari dan Muslim, Nabi ﷺ menegaskan akan selalu ada golongan yang teguh di atas kebenaran Al-Qur’an dan Sunnah sahih.",
+    "tags": [
+      "Mazhab Fikih",
+      "Persatuan Umat",
+      "Sektarianisme"
+    ],
+    "references": [
+      "Observatorium Al-Azhar Anti-Ekstremisme & Akademi Riset Islam",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Pembaruan Peradaban Islam - Dr. Muhammad Imara & Syekh M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "contemporary-05",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Ekstremisme & Terorisme: Mengapa teroris mengutip Al-Qur'an? Bagaimana membedakan teks dari penyimpangan?",
+    "youth_phrasings": [
+      "Jika Islam damai, mengapa kaum radikal mengutip ayat Al-Qur'an?",
+      "Bagaimana membedakan tafsir asli dari ideologi teroris?"
+    ],
+    "tldr_summary": "Ekstremis memelintir ayat lepas konteks seperti pelaku kejahatan menyalahgunakan pasal hukum; pembacaan sahih memahami ayat dalam keseluruhan Al-Qur'an, konteks sejarah (perang vs damai), dan konsensus ulama penjaga nyawa manusia.",
+    "logical_response": "Nabi ﷺ sendiri telah menubuatkan munculnya kaum fanatik yang rajin membaca Al-Qur'an 'namun tidak melampaui kerongkongan mereka', dan Khawarij awal menimpakan ayat tentang kaum musyrik kepada sesama Muslim. Tiga tolok ukur langsung membongkar penyimpangan: membaca utuh bukan sepotong-sepotong, menghormati konteks perang vs damai, serta konsensus ulama dunia melawan teror.",
+    "scriptural_response": "Al-Qur'an 3:7 memperingatkan orang berhati menyimpang yang mengejar ayat samar demi fitnah; Sahih Bukhari merekam peringatan Nabi ﷺ soal kelompok ekstrem tersebut.",
+    "tags": [
+      "Anti-Ekstremisme",
+      "Hermeneutika",
+      "Khawarij"
+    ],
+    "references": [
+      "Observatorium Al-Azhar Anti-Ekstremisme & Akademi Riset Islam",
+      "Fakta Islam Menghadapi Keraguan - Prof. Mahmoud Hamdy Zaqzouq",
+      "Pembaruan Peradaban Islam - Dr. Muhammad Imara & Syekh M. al-Ghazali"
+    ]
+  },
+  {
+    "id": "existential-09",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Ateisme Baru & Saintisme: Benarkah hanya hal yang teruji di laboratorium yang nyata?",
+    "youth_phrasings": [
+      "Mengapa percaya Tuhan jika sains laboratorium tidak mendeteksi-Nya?",
+      "Saintisme mengklaim hanya materi fisik yang benar-benar ada"
+    ],
+    "tldr_summary": "Klaim bahwa 'hanya sains laboratorium yang mengungkap kebenaran' membantah dirinya sendiri karena pernyataan itu tak dapat dibuktikan di tabung reaksi. Logika, matematika, moralitas, dan sejarah melampaui pengukuran fisik.",
+    "logical_response": "Ada perbedaan mendasar antara sains empiris dan ideologi 'saintisme' yang membatasi realitas hanya pada materi. Sains sendiri bertumpu pada aksioma filosofis seperti logika matematika, keandalan ingatan, dan keteraturan sebab-akibat. Menuntut Sang Pencipta di bawah mikroskop sama kelirunya dengan mencari wujud fisik pelukis di dalam cat lukisan.",
+    "scriptural_response": "Al-Qur'an 41:53 menyatakan: 'Kami akan memperlihatkan tanda-tanda Kami di segenap penjuru dan pada diri mereka sendiri', dan 52:35 mengajak akal memikirkan asal penciptaan.",
+    "tags": [
+      "Ateisme Baru",
+      "Saintisme",
+      "Filsafat Sains"
+    ],
+    "references": [
+      "Ensiklopedia Aliran Pemikiran Kontemporer — Ateisme & Materialisme",
+      "Islam dan Filsafat - Prof. Mahmoud Hamdy Zaqzouq",
+      "An-Naba' al-'Azhim - Prof. Muhammad Abdullah Draz"
+    ]
+  },
+  {
+    "id": "existential-10",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Filsafat",
+    "question_title": "Nihilisme & Makna Hidup: Bagaimana Islam menjawab krisis kehampaan makna?",
+    "youth_phrasings": [
+      "Apa arti hidup jika pada akhirnya semua mati?",
+      "Nihilisme mengatakan keberadaan tidak punya tujuan objektif"
+    ],
+    "tldr_summary": "Materialisme murni bermuara pada nihilisme karena atom buta tak melahirkan nilai. Islam mendirikan makna hidup atas ibadah yang membebaskan, pengelolaan bumi secara adil, dan keadilan abadi di akhirat.",
+    "logical_response": "Jika hidup sekadar percikan acak di antara dua ketiadaan tanpa Pencipta, segala nilai runtuh menjadi ilusi. Islam membangun makna kokoh lewat tiga pilar: kebebasan spiritual dari perbudakan hawa nafsu, amanah memakmurkan bumi (imarah) dengan ilmu dan kasih sayang, serta keadilan abadi.",
+    "scriptural_response": "Al-Qur'an 23:115 bertanya: 'Apakah kalian mengira Kami menciptakan kalian secara sia-sia?', dan 67:2 menegaskan ujian amal terbaik.",
+    "tags": [
+      "Makna Hidup",
+      "Nihilisme",
+      "Tujuan Penciptaan"
+    ],
+    "references": [
+      "Ihya Ulumuddin - Imam Abu Hamid al-Ghazali",
+      "Ensiklopedia Keindahan Islam",
+      "At-Tafsir al-Wasith - Syekh Al-Azhar Prof. Muhammad Sayyid Thanthawi"
+    ]
+  },
+  {
+    "id": "science-06",
+    "category_id": "science",
+    "category": "Sains Modern & Al-Qur'an",
+    "question_title": "Penalaan Halus Kosmik (Fine-Tuning): Apakah hipotesis multisemesta meniadakan Sang Pencipta?",
+    "youth_phrasings": [
+      "Sebagian fisikawan menyebut tak terhingga semesta agar alam kita tampak kebetulan",
+      "Bagaimana teologi Islam menanggapi teori multisemesta?"
+    ],
+    "tldr_summary": "Ketepatan ekstrem konstanta fisika merupakan fakta ilmiah teramati. Multisemesta yang tak teramati hanya memundurkan pertanyaan: siapa yang menyetel hukum presisi mekanisme penghasil semesta itu sendiri?",
+    "logical_response": "Astrofisika modern membuktikan penyimpangan sangat kecil pada gravitasi atau gaya nuklir akan menggagalkan pembentukan bintang dan kimia kehidupan. Bahkan sebuah 'pabrik multisemesta' tetap memerlukan hukum matematika yang tertata amat akurat untuk melahirkan satu saja semesta yang layak huni.",
+    "scriptural_response": "Al-Qur'an 54:49 menyatakan: 'Sesungguhnya Kami menciptakan segala sesuatu menurut ukuran', dan 27:88 memuji kesempurnaan ciptaan Allah.",
+    "tags": [
+      "Fine Tuning",
+      "Multisemesta",
+      "Kosmologi"
+    ],
+    "references": [
+      "Bayan al-Islam Jilid 4: Isyarat Ilmiah & Kosmos",
+      "Islam di Era Sains - Prof. Mahmoud Hamdy Zaqzouq",
+      "Kajian Kemukjizatan Al-Qur'an - Prof. Musthafa Muslim"
+    ]
+  },
+  {
+    "id": "science-07",
+    "category_id": "science",
+    "category": "Sains Modern & Al-Qur'an",
+    "question_title": "Kecerdasan Buatan (AI) & Ruh: Apakah AI menggugat konsep ruh, dan bagaimana etikanya dalam Islam?",
+    "youth_phrasings": [
+      "Mungkinkah AI suatu hari memiliki ruh atau kesadaran sejati seperti manusia?",
+      "Bagaimana sikap Al-Azhar mengenai etika robotika dan AI?"
+    ],
+    "tldr_summary": "AI adalah komputasi pola statistik canggih tanpa kesadaran subjektif, kehendak bebas, maupun ruh. Islam menyambut teknologi bermanfaat sambil menetapkan tanggung jawab moral sepenuhnya pada manusia.",
+    "logical_response": "Kefasihan berbahasa mesin tidak boleh disamakan dengan kesadaran batin dan ruh manusia. Jaringan saraf tiruan mengolah probabilitas matematis tanpa rasa sakit, niat, atau beban moral. Akademi Riset Islam Al-Azhar dan Dar al-Ifta mendukung AI bagi kedokteran dan pendidikan sembari melarang penipuan deepfake dan pelanggaran privasi.",
+    "scriptural_response": "Al-Qur'an 45:13 menegaskan penundukan alam demi kemaslahatan manusia, dan 17:85 mengingatkan bahwa hakikat ruh termasuk urusan Allah.",
+    "tags": [
+      "Kecerdasan Buatan",
+      "Kesadaran",
+      "Etika Teknologi"
+    ],
+    "references": [
+      "Fatwa Dar al-Ifta Mesir tentang Teknologi Kontemporer",
+      "Pernyataan Akademi Riset Islam Al-Azhar soal Etika AI",
+      "Ensiklopedia Konsep Umum Islam"
+    ]
+  },
+  {
+    "id": "quran-07",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Terbelahnya Bulan: Benarkah mukjizat itu terjadi, dan haruskah menyisakan bekas retakan hari ini?",
+    "youth_phrasings": [
+      "Jika bulan terbelah, mengapa tidak dicatat di seluruh dunia?",
+      "Apakah NASA membuktikannya atau mukjizat tidak perlu bekas permanen?"
+    ],
+    "tldr_summary": "Terbelahnya bulan adalah mukjizat nyata yang ditetapkan Al-Qur'an dan hadis sahih pada malam hari di Makkah. Pemulihannya tidak menuntut retakan permanen, dan belahan bumi lain tidak berada pada malam cerah bersamaan.",
+    "logical_response": "Mukjizat ini terjadi malam hari bagi kaum musyrik Makkah, serupa terbelahnya laut bagi Nabi Musa. Dunia tidak mengalami malam cerah secara serentak tanpa awan, dan kembalinya bulan ke bentuk semula tidak wajib meninggalkan luka geologis. Ulama Al-Azhar mendasarkan mukjizat pada wahyu sahih, bukan foto bulan yang spekulatif.",
+    "scriptural_response": "Al-Qur'an 54:1-2 mencatat: 'Telah dekat datangnya saat itu dan telah terbelah bulan', diperkuat kesaksian para sahabat dalam Sahih Bukhari dan Muslim.",
+    "tags": [
+      "Terbelahnya Bulan",
+      "Mukjizat",
+      "Surah al-Qamar"
+    ],
+    "references": [
+      "Bayan al-Islam Jilid 1: Al-Qur'an Al-Karim",
+      "At-Tafsir al-Wasith (Surah al-Qamar) - Thanthawi",
+      "Al-Intisharat al-Islamiyyah - Imam ath-Thufi"
+    ]
+  },
+  {
+    "id": "quran-08",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Kisah Palsu 'Gharaniq' (Ayat Setan): Benarkah setan menyusupkan pujian berhala ke bacaan Nabi ﷺ?",
+    "youth_phrasings": [
+      "Benarkah Nabi pernah memuji berhala Quraisy lalu menyalahkan setan?",
+      "Mengapa sebagian buku sejarah kuno memuat kisah Gharaniq?"
+    ],
+    "tldr_summary": "Kisah Gharaniq palsu secara sanad dan mustahil secara isi. Pakar hadis seperti al-Baihaqi, Ibn Hajar, dan al-Qurthubi menolaknya karena bertentangan dengan penjagaan wahyu dan ayat Surah an-Najm sendiri.",
+    "logical_response": "Tidak ada kitab hadis sahih yang meriwayatkannya; seluruh jalurnya terputus dan lemah. Secara teks pun mustahil karena beberapa ayat setelahnya Surah an-Najm justru mengecam keras berhala tersebut, dan musuh Quraisy pasti menjadikannya propaganda abadi bila penarikan ucapan itu pernah terjadi.",
+    "scriptural_response": "Al-Qur'an 15:9 menjamin penjagaan wahyu sepenuhnya, sedangkan para mufasir menafsirkan 22:52 sebagai bisikan keraguan setan ke hati pendengar yang ingkar.",
+    "tags": [
+      "Gharaniq",
+      "Penjagaan Wahyu",
+      "Kritik Riwayat"
+    ],
+    "references": [
+      "Bayan al-Islam Jilid 1 & 3",
+      "At-Tafsir al-Wasith (Surah al-Hajj & an-Najm) - Thanthawi",
+      "Asy-Syifa - Qadhi Iyadh & Pembelaan Ulama Al-Azhar"
+    ]
+  },
+  {
+    "id": "sunnah-09",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Klasifikasi Hadis: Bagaimana ulama membedakan hadis sahih, daif (lemah), dan palsu (maudhu')?",
+    "youth_phrasings": [
+      "Jika ribuan hadis palsu pernah beredar, bagaimana kita memercayai hadis?",
+      "Mengapa riwayat lemah masih tercatat dalam kitab klasik?"
+    ],
+    "tldr_summary": "Munculnya pemalsu justru mendorong ulama hadis membangun ilmu verifikasi terketat dalam sejarah (kritik perawi & matan), lalu mengisolasi hadis palsu ke kitab khusus agar umat waspada.",
+    "logical_response": "Uang palsu tidak membatalkan uang asli—justru menjelaskan perlunya alat uji ketat. Ahli hadis menetapkan lima syarat mutlak kesahihan: sanad bersambung, integritas moral perawi, akurasi hafalan, bebas kejanggalan (syadz), dan bebas cacat tersembunyi, disertai uji kandungan matan.",
+    "scriptural_response": "Al-Qur'an 49:6 mewajibkan verifikasi kabar, dan hadis mutawatir dalam Bukhari dan Muslim mengancam keras siapa saja yang berdusta atas nama Nabi ﷺ.",
+    "tags": [
+      "Ilmu Hadis",
+      "Kritik Sanad",
+      "Otentisitas"
+    ],
+    "references": [
+      "Pembelaan terhadap Sunnah - Prof. Muhammad Abu Syahbah (Al-Azhar)",
+      "Bayan al-Islam Jilid 2: Sunnah Nabi",
+      "Al-Wasith dalam Ilmu Hadis - Abu Syahbah"
+    ]
+  },
+  {
+    "id": "sunnah-10",
+    "category_id": "sunnah",
+    "category": "Sunnah Nabi & Ilmu Hadis",
+    "question_title": "Sunnah Tasyri'iyah vs Urusan Duniawi: Apakah setiap praktik pertanian atau medis menjadi hukum agama mengikat?",
+    "youth_phrasings": [
+      "Apakah mengikuti Sunnah membatasi inovasi kedokteran dan sains modern?",
+      "Apa maksud hadis 'Kalian lebih mengetahui urusan dunia kalian'?"
+    ],
+    "tldr_summary": "Ahli ushul fikih Al-Azhar membedakan tegas antara wahyu syariat yang mengikat dengan kebiasaan manusiawi serta keahlian teknis duniawi—membuka lebar ruang inovasi sains dan kedokteran.",
+    "logical_response": "Ilmu Ushul Fikih memisahkan kapasitas Nabi ﷺ sebagai penyampai syariat dengan pendapat teknis lokal. Saat peristiwa penyerbukan kurma di Madinah, beliau menegaskan dalam Sahih Muslim: 'Jika aku memerintahkan urusan agama kalian maka ambillah; adapun urusan teknis dunia, kalian lebih mengetahuinya.'",
+    "scriptural_response": "Sahih Muslim merekam prinsip tersebut dalam kisah kurma, dan Al-Qur'an 29:20 mendorong pengamatan ilmiah terhadap alam semesta.",
+    "tags": [
+      "Urusan Duniawi",
+      "Ushul Fikih",
+      "Kemajuan Sains"
+    ],
+    "references": [
+      "Fakta Islam Menghadapi Keraguan - Prof. Zaqzouq",
+      "Islam: Akidah & Syariah - Syekh Al-Azhar Mahmud Syaltut",
+      "Al-Ihkam - Imam al-Qarafi"
+    ]
+  },
+  {
+    "id": "seerah-08",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Isra dan Mi'raj: Bagaimana akal ilmiah modern memahami perjalanan malam fisik ini?",
+    "youth_phrasings": [
+      "Bagaimana tubuh manusia menempuh Makkah ke Yerusalem hingga langit dalam semalam?",
+      "Apakah Isra Mi'raj hanya ruhani atau jasmani sekaligus?"
+    ],
+    "tldr_summary": "Isra Mi'raj adalah mukjizat agung untuk meneguhkan Nabi ﷺ pasca Tahun Kesedihan. Mukjizat melampaui perjalanan biasa, dan fisika relativitas modern membuktikan waktu pun bersifat relatif.",
+    "logical_response": "Menuntut mukjizat tunduk pada fisika penerbangan biasa melupakan hakikat mukjizat sebagai tindakan Sang Pencipta hukum alam itu sendiri. Seandainya sekadar mimpi, kaum Quraisy tidak akan menentangnya. Teori relativitas modern bahkan membuktikan waktu bisa memuai dan menyusut bergantung kecepatan serta gravitasi.",
+    "scriptural_response": "Al-Qur'an 17:1 mengabadikan perjalanan malam dari Masjidil Haram ke Masjidil Aqsha, dan Sahih Bukhari merekam ketepatan deskripsi Nabi ﷺ tentang Yerusalem.",
+    "tags": [
+      "Isra Mi'raj",
+      "Relativitas Waktu",
+      "Sirah"
+    ],
+    "references": [
+      "Bayan al-Islam Jilid 3: Sirah Nabi",
+      "At-Tafsir al-Wasith (Surah al-Isra) - Thanthawi",
+      "Fiqh as-Sirah - Syekh M. al-Ghazali & Dr. al-Buthi"
+    ]
+  },
+  {
+    "id": "seerah-09",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Perjanjian Hudaibiyah: Mengapa Nabi ﷺ menerima syarat berat dan mengapa Al-Qur'an menyebutnya 'Kemenangan Nyata'?",
+    "youth_phrasings": [
+      "Mengapa Nabi menerima perjanjian yang tampak merugikan ketimbang berperang?",
+      "Bagaimana penundaan umrah bisa disebut kemenangan gemilang?"
+    ],
+    "tldr_summary": "Hudaibiyah mencerminkan kenegarawanan profetik yang mengutamakan damai dan dialog terbuka. Selama dua tahun gencatan senjata, jauh lebih banyak orang memeluk Islam secara sukarela dibanding delapan belas tahun sebelumnya.",
+    "logical_response": "Nabi ﷺ menempatkan perdamaian di atas ego militer. Perjanjian itu memaksa Quraisy mengakui negara Madinah sebagai mitra setara dan menghentikan pertumpahan darah. Dalam suasana damai, dialog berkembang bebas hingga umat Islam melonjak dari 1.400 menjadi 10.000 jiwa dalam dua tahun.",
+    "scriptural_response": "Al-Qur'an 48:1 menamai perjanjian ini 'kemenangan yang nyata', dan Sahih Bukhari mencatat kesaksian para sahabat atas besarnya berkah damai tersebut.",
+    "tags": [
+      "Hudaibiyah",
+      "Diplomasi",
+      "Perdamaian"
+    ],
+    "references": [
+      "Khatam an-Nabiyyin - Imam Muhammad Abu Zahrah",
+      "Ensiklopedia Keindahan Islam — Damai & Perjanjian",
+      "Sahih Bukhari — Kitab Syarat & Peperangan"
+    ]
+  },
+  {
+    "id": "women-08",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Feminisme & Komplementaritas: Apakah keadilan gender menuntut peran identik atau keadilan saling melengkapi?",
+    "youth_phrasings": [
+      "Mengapa Islam berbicara tentang peran saling melengkapi alih-alih kesamaan mekanis?",
+      "Feminisme modern memandang setiap perbedaan hukum sebagai diskriminasi"
+    ],
+    "tldr_summary": "Islam menetapkan kesetaraan mutlak dalam martabat kemanusiaan, akal, tanggung jawab moral, dan pahala akhirat, sambil mengatur peran keluarga dengan keadilan komplementer agar ibu tidak terbebani ganda.",
+    "logical_response": "Kewajiban identik tidak selalu berarti adil; mewajibkan ibu hamil atau menyusui menanggung beban nafkah yang sama justru memberatkannya. Islam menjamin kesetaraan sipil dan spiritual penuh sementara suami berkewajiban hukum memberi nafkah dan perlindungan.",
+    "scriptural_response": "Al-Qur'an 4:1 menegaskan asal penciptaan dari satu jiwa, 16:97 menjanjikan kehidupan baik setara bagi pria dan wanita beriman, dan Nabi ﷺ bersabda bahwa wanita adalah saudara kandung sejajar kaum pria.",
+    "tags": [
+      "Feminisme",
+      "Keadilan Keluarga",
+      "Komplementaritas"
+    ],
+    "references": [
+      "Solidaritas Sosial dalam Islam - Syekh Al-Azhar Mahmud Syaltut",
+      "Kedudukan Perempuan - Dr. M. Imarah & Observatorium Al-Azhar",
+      "Ensiklopedia Konsep Umum Islam"
+    ]
+  },
+  {
+    "id": "women-09",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Kemandirian Finansial & Mahar: Berhakkah suami mengambil gaji istri, dan apakah mahar itu harga beli?",
+    "youth_phrasings": [
+      "Bolehkah suami menurut Islam mengambil gaji istrinya yang bekerja?",
+      "Apakah mahar itu membeli mempelai wanita atau memuliakannya?"
+    ],
+    "tldr_summary": "Islam memberi perempuan kemandirian finansial penuh sejak 1.400 tahun lalu: gaji, warisan, dan hartanya adalah milik eksklusif dirinya. Mahar adalah pemberian hormat ('nihlah'), sama sekali bukan harga pembelian.",
+    "logical_response": "Berabad-abad sebelum hukum modern Barat memberi perempuan menikah hak rekening terpisah, fikih Islam telah menjamin otonomi penuh istri atas kontrak dan penghasilannya, meski suami tetap wajib menafkahi rumah tangga. Al-Qur'an menyebut mahar sebagai 'nihlah'—pemberian sukarela yang tulus bagi sang istri.",
+    "scriptural_response": "Al-Qur'an 4:4 memerintahkan pemberian mahar dengan penuh kerelaan, dan 4:32 menjaga hak kepemilikan hasil usaha pria dan wanita masing-masing.",
+    "tags": [
+      "Otonomi Finansial",
+      "Mahar",
+      "Hak Istri"
+    ],
+    "references": [
+      "Fatwa Dar al-Ifta — Hak Finansial Istri",
+      "Syekh Al-Azhar Mahmud Syaltut — Hukum Al-Qur'an",
+      "Fiqh as-Sunnah - Syekh Sayyid Sabiq (Al-Azhar)"
+    ]
+  },
+  {
+    "id": "women-10",
+    "category_id": "women",
+    "category": "Perempuan, Keluarga & Sosial",
+    "question_title": "Safar Perempuan Sendirian: Mengapa hadis menyebut mahram dan bagaimana penerapan Dar al-Ifta masa kini?",
+    "youth_phrasings": [
+      "Haramkah perempuan terbang sendirian untuk kuliah atau bekerja?",
+      "Mengapa teks klasik membatasi perjalanan jauh tanpa mahram?"
+    ],
+    "tldr_summary": "Larangan dahulu bertumpu pada alasan keamanan fisik di rute padang pasir yang rawan. Merujuk kaidah mazhab Maliki dan Syafi'i, Dar al-Ifta Mesir membolehkan wanita bepergian sendiri kini selama transportasi aman.",
+    "logical_response": "Fikih Al-Azhar membedakan ibadah mahdhah yang tetap dengan aturan keamanan publik ('illat al-aman). Dahulu jalur gurun rawan perampokan. Nabi ﷺ sendiri menubuatkan dalam Sahih Bukhari masa aman saat wanita bepergian sendirian dari Irak ke Makkah tanpa rasa takut selain kepada Allah—kondisi yang terpenuhi oleh bandara modern yang aman.",
+    "scriptural_response": "Sahih Bukhari merekam nubuat Nabi ﷺ tentang perjalanan aman wanita ke Baitullah, dan Al-Qur'an 22:78 menegaskan agama tidak menjadikan kesempitan.",
+    "tags": [
+      "Safar Perempuan",
+      "Maqashid Syariah",
+      "Keamanan"
+    ],
+    "references": [
+      "Fatwa Dar al-Ifta — Perjalanan Perempuan di Era Modern",
+      "Kemudahan Islam - Syekh Al-Azhar Mahmud Syaltut",
+      "Ensiklopedia Konsep Umum Islam"
+    ]
+  },
+  {
+    "id": "governance-07",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Kewarganegaraan Setara & Non-Muslim: Bagaimana Islam memandang kesetaraan sipil dalam negara modern?",
+    "youth_phrasings": [
+      "Apakah non-Muslim menjadi warga kelas dua dalam Islam?",
+      "Bagaimana sikap resmi Al-Azhar mengenai kewarganegaraan konstitusional?"
+    ],
+    "tldr_summary": "Piagam Madinah merintis kewarganegaraan kontraktual yang setara ('hak dan kewajiban bersama'), dan Deklarasi Al-Azhar tentang Kewarganegaraan menegaskan kesetaraan konstitusional penuh bagi seluruh warga.",
+    "logical_response": "Struktur pajak kekaisaran masa lampau tidak boleh dicampuradukkan dengan kontrak sipil dasar Islam. Piagam Madinah menyatakan kaum Muslim dan non-Muslim damai sebagai satu komunitas kewarganegaraan dengan jaminan kebebasan beragama dan perlindungan harta. Dokumen bersejarah Al-Azhar menolak label 'minoritas' yang merendahkan.",
+    "scriptural_response": "Al-Qur'an 60:8 memerintahkan berbuat baik dan adil kepada sesama warga damai, dan Nabi ﷺ memperingatkan keras terhadap kezaliman pada warga perjanjian (Abu Dawud).",
+    "tags": [
+      "Kewarganegaraan",
+      "Piagam Madinah",
+      "Hak Warga"
+    ],
+    "references": [
+      "Dokumen Al-Azhar tentang Kebebasan & Kewarganegaraan",
+      "Ensiklopedia Konsep Umum Islam",
+      "Islam, Minoritas & Hak Asasi - Dr. M. Imarah"
+    ]
+  },
+  {
+    "id": "governance-08",
+    "category_id": "governance",
+    "category": "Kebebasan, Hukum & Tata Negara",
+    "question_title": "Ekologi & Iklim: Apakah Islam membahas polusi, tanggung jawab iklim, dan kesejahteraan satwa?",
+    "youth_phrasings": [
+      "Apakah ajaran Islam peduli pada lingkungan hidup dan krisis iklim?",
+      "Bolehkah manusia mengeksploitasi alam tanpa batas?"
+    ],
+    "tldr_summary": "Islam mengangkat manusia sebagai pemegang amanah ('khalifah') yang dilarang merusak—mengharamkan pemborosan air, polusi, serta penyiksaan hewan, sekaligus menilai penanaman pohon sebagai sedekah jariyah.",
+    "logical_response": "Krisis ekologi lahir dari cara pandang materialistis yang memperlakukan alam sebagai barang tak bernilai. Dalam Islam seluruh alam bertasbih dalam keseimbangan suci. Hukum Islam klasik mendirikan kawasan lindung alam (hima), melarang pencemaran air, dan melarang pemborosan meski di tepi sungai mengalir.",
+    "scriptural_response": "Al-Qur'an 7:56 melarang perusakan di bumi setelah diperbaiki, sementara Bukhari dan Muslim meriwayatkan bahwa menanam pohon yang memberi manfaat bagi burung atau manusia bernilai sedekah terus-menerus.",
+    "tags": [
+      "Etika Lingkungan",
+      "Ekologi",
+      "Kesejahteraan Hewan"
+    ],
+    "references": [
+      "Ensiklopedia Konsep Umum Islam — Bab Lingkungan",
+      "Ensiklopedia Keindahan Islam — Kasih Sayang pada Makhluk",
+      "Pernyataan Akademi Riset Islam Al-Azhar tentang Iklim"
+    ]
+  },
+  {
+    "id": "contemporary-06",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Media Sosial & Kekacauan Fatwa: Bagaimana generasi muda menghadapi klip viral yang menebar keraguan?",
+    "youth_phrasings": [
+      "Video 30 detik di media sosial memicu keraguan berat dalam sekejap",
+      "Bagaimana menyaring rujukan sahih di tengah ribuan akun daring?"
+    ],
+    "tldr_summary": "Klip viral dirancang memicu kejutan emosi, bukan verifikasi ilmiah. Ketahanan digital menuntut pemeriksaan kitab rujukan asli, pembacaan konteks utuh, dan konsultasi dengan lembaga keilmuan tepercaya.",
+    "logical_response": "Algoritme media sosial memberi insentif pada sensasi dengan memeras isu sejarah atau filsafat mendalam ke dalam tiga puluh detik. Disiplin Qur'ani melindungi pencari kebenaran lewat empat kebiasaan: mengecek kutipan di sumber primer, membaca konteks penuh, merujuk lembaga kredibel seperti Al-Azhar dan Dar al-Ifta, serta membangun fondasi ilmu yang seimbang.",
+    "scriptural_response": "Al-Qur'an 16:43 berpesan: 'Bertanyalah kepada ahli ilmu jika kamu tidak mengetahui', dan 4:83 mengingatkan agar tidak menyebarkan kabar mentah tanpa verifikasi ahli.",
+    "tags": [
+      "Media Sosial",
+      "Literasi Digital",
+      "Etika Fatwa"
+    ],
+    "references": [
+      "Publikasi Kesadaran Digital Observatorium Al-Azhar",
+      "Standar Verifikasi Fatwa Daring Dar al-Ifta",
+      "Bayan al-Islam — Pengantar Metodologis"
+    ]
+  },
+  {
+    "id": "existential-11",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Deisme: Jika sudah percaya Pencipta, mengapa butuh agama dan para nabi?",
+    "youth_phrasings": [
+      "Deisme: Jika sudah percaya Pencipta, mengapa butuh agama dan para nabi?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Meyakini Pencipta Yang Mahabijaksana berarti meyakini Dia tidak membiarkan manusia bingung tanpa petunjuk tujuan hidup dan keadilan.",
+    "logical_response": "Akal mengakui wujud Tuhan, tetapi hanya wahyu yang menjelaskan akhirat serta hukum keadilan universal.",
+    "scriptural_response": "QS 23:115 dan 6:91 menegaskan tujuan penciptaan dan rahmat risalah.",
+    "tags": [
+      "Deism",
+      "Revelation",
+      "Purpose"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-12",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Agnostisisme: Apakah Tuhan menghukum pencari kebenaran yang masih ragu?",
+    "youth_phrasings": [
+      "Agnostisisme: Apakah Tuhan menghukum pencari kebenaran yang masih ragu?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Allah tidak pernah menghukum kebingungan tulus sebelum bukti jelas; pertanggungjawaban hanya atas kesombongan menolak kebenaran.",
+    "logical_response": "Al-Azhar membedakan pencarian tulus dari keengganan berpikir.",
+    "scriptural_response": "QS 17:15, 2:286, dan 29:69 menjamin keadilan dan hidayah.",
+    "tags": [
+      "Agnosticism",
+      "Sincere Doubt",
+      "Divine Justice"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-13",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Asal Psikologis Agama: Apakah agama hanya ciptaan manusia karena takut mati?",
+    "youth_phrasings": [
+      "Asal Psikologis Agama: Apakah agama hanya ciptaan manusia karena takut mati?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Menjelaskan kebutuhan psikologis tidak menyangkal objeknya: rasa lapar menandakan makanan nyata, dan fitrah mencari Tuhan membuktikan wujud-Nya.",
+    "logical_response": "Agama juga mewajibkan disiplin moral berat bahkan bagi penguasa.",
+    "scriptural_response": "QS 30:30 dan 41:53 menegaskan fitrah manusia menuju Pencipta.",
+    "tags": [
+      "Origin of Religion",
+      "Fitrah",
+      "Atheism Critique"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-14",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Paradoks Kemahakuasaan: Bisakah Tuhan membuat batu yang tak sanggup Dia angkat sendiri?",
+    "youth_phrasings": [
+      "Paradoks Kemahakuasaan: Bisakah Tuhan membuat batu yang tak sanggup Dia angkat sendiri?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Kemahakuasaan mencakup segala hal yang mungkin secara logika, bukan kontradiksi absurd seperti lingkaran persegi.",
+    "logical_response": "Batu yang melampaui kuasa tak terbatas adalah kalimat kontradiktif tanpa makna nyata.",
+    "scriptural_response": "QS 42:11 dan 2:20 menegaskan kesempurnaan dan kuasa Allah.",
+    "tags": [
+      "Omnipotence Paradox",
+      "Logic",
+      "Theology"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-15",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Moral Tanpa Agama: Bukankah manusia bisa tetap baik tanpa mempercayai Tuhan?",
+    "youth_phrasings": [
+      "Moral Tanpa Agama: Bukankah manusia bisa tetap baik tanpa mempercayai Tuhan?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Non-religius dapat berbuat baik berkat nurani bawaan, namun materialisme murni tak mampu mendasari kewajiban moral objektif.",
+    "logical_response": "Tanpa dasar transenden, etika mudah berubah mengikuti kepentingan.",
+    "scriptural_response": "QS 91:7-8 dan hadis penyempurnaan akhlak menegaskan nurani.",
+    "tags": [
+      "Moral Argument",
+      "Ethics",
+      "Fitrah"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-16",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Tuhan Pengisi Celah: Apakah sains kelak menggantikan peran Tuhan?",
+    "youth_phrasings": [
+      "Tuhan Pengisi Celah: Apakah sains kelak menggantikan peran Tuhan?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Iman Islam berdiri di atas keteraturan alam semesta, bukan ketidaktahuan; memahami cara kerja hukum alam justru mengarah kepada Pembuat Hukum.",
+    "logical_response": "Memahami kode program tidak meniadakan sang pemrogram.",
+    "scriptural_response": "QS 3:190 dan 27:88 mengajak merenungi kesempurnaan ciptaan.",
+    "tags": [
+      "God of the Gaps",
+      "Philosophy of Science",
+      "Cosmic Order"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-17",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Kenabian & Wahyu: Mengapa mengutus manusia, dan bagaimana membedakan wahyu dari ilham batin?",
+    "youth_phrasings": [
+      "Kenabian & Wahyu: Mengapa mengutus manusia, dan bagaimana membedakan wahyu dari ilham batin?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Manusia membutuhkan teladan nyata; konsistensi Al-Qur’an selama 23 tahun dari nabi ummi mustahil berasal dari khayalan.",
+    "logical_response": "Teguran lembut kepada Nabi ﷺ di dalam Al-Qur’an turut membuktikan keasliannya.",
+    "scriptural_response": "QS 6:9 dan 29:48 menjelaskan hikmah pengutusan rasul manusia.",
+    "tags": [
+      "Prophethood",
+      "Revelation",
+      "Quran Authenticity"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-18",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Kebangkitan Jasad: Bagaimana jasad hancur dihidupkan lagi, dan mengapa Surga berisi nikmat fisik?",
+    "youth_phrasings": [
+      "Kebangkitan Jasad: Bagaimana jasad hancur dihidupkan lagi, dan mengapa Surga berisi nikmat fisik?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Yang menciptakan kehidupan dari materi mati jauh lebih mudah menyusunnya kembali; manusia terdiri dari jasad dan ruh sehingga balasan mencakup keduanya.",
+    "logical_response": "Menghidupkan ulang lebih mudah dipahami daripada penciptaan pertama.",
+    "scriptural_response": "QS 36:79-81 menjawab keraguan terhadap kebangkitan.",
+    "tags": [
+      "Resurrection",
+      "Hereafter",
+      "Justice"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-19",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Penciptaan Iblis: Mengapa Allah membiarkan setan menggoda manusia?",
+    "youth_phrasings": [
+      "Penciptaan Iblis: Mengapa Allah membiarkan setan menggoda manusia?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Iblis jatuh karena kesombongannya sendiri; penangguhannya menguji ketulusan iman tanpa memaksa siapa pun.",
+    "logical_response": "Di Hari Kiamat setan mengaku hanya membisikkan ajakan, tanpa kuasa memaksa.",
+    "scriptural_response": "QS 15:42 dan 14:22 menegaskan kebebasan memilih dan perlindungan mukmin.",
+    "tags": [
+      "Satan",
+      "Moral Trial",
+      "Free Will"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "existential-20",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Ilmuwan Barat: Mengapa banyak ilmuwan besar modern tidak memeluk Islam?",
+    "youth_phrasings": [
+      "Ilmuwan Barat: Mengapa banyak ilmuwan besar modern tidak memeluk Islam?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Keahlian dalam fisika atau biologi tidak berarti mereka mendalami teologi Islam; kebenaran diukur dari argumen bukan jumlah.",
+    "logical_response": "Banyak perintis sains seperti Newton dan Planck beriman kepada Pencipta.",
+    "scriptural_response": "QS 12:103 dan 35:28 menegaskan mayoritas bukan tolok ukur kebenaran.",
+    "tags": [
+      "Scientists",
+      "Authority Fallacy",
+      "Evidence"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-01",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Futur dalam Ibadah: Saya shalat tetapi hati terasa hambar, apakah saya munafik?",
+    "youth_phrasings": [
+      "Futur dalam Ibadah: Saya shalat tetapi hati terasa hambar, apakah saya munafik?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Naik-turunnya emosi sangat manusiawi; sedih karena kurang khusyuk justru bukti iman hidup, bukan kemunafikan.",
+    "logical_response": "Nabi ﷺ menenangkan Hanzhalah ketika kekhusyukannya berubah di rumah: ada waktunya masing-masing.",
+    "scriptural_response": "QS 57:16 dan hadis Sahih Muslim memberi ketenangan hati.",
+    "tags": [
+      "Iman Slump",
+      "Khushu",
+      "Youth Faith"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-02",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Doa Belum Terkabul: Mengapa doa terasa lama dijawab sementara orang lalai hidup nyaman?",
+    "youth_phrasings": [
+      "Doa Belum Terkabul: Mengapa doa terasa lama dijawab sementara orang lalai hidup nyaman?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Tidak ada doa tulus yang sia-sia: dikabulkan langsung, menangkal bahaya tersembunyi, atau disimpan untuk akhirat.",
+    "logical_response": "Harta dunia dibagikan sebagai ujian, bukan ukuran kasih sayang Tuhan.",
+    "scriptural_response": "QS 2:186, 2:216, dan hadis tiga bentuk jawaban doa.",
+    "tags": [
+      "Answered Dua",
+      "Worldly Prosperity",
+      "Trust in Allah"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-03",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Waswas Akidah: Pikiran buruk tentang Tuhan muncul tanpa sengaja—apakah saya berdosa?",
+    "youth_phrasings": [
+      "Waswas Akidah: Pikiran buruk tentang Tuhan muncul tanpa sengaja—apakah saya berdosa?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Pikiran memaksa yang Anda benci sama sekali tidak berdosa; penolakan itu disebut Nabi ﷺ sebagai \"iman yang jernih\".",
+    "logical_response": "Abaikan bisikan waswas dan konsultasi medis bila bersifat obsesif.",
+    "scriptural_response": "QS 2:286 dan Sahih Muslim menenangkan hati sepenuhnya.",
+    "tags": [
+      "Waswas",
+      "Intrusive Thoughts",
+      "OCD & Faith"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-04",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Hikmah Ibadah Ritual: Bukankah hati baik sudah cukup tanpa shalat lima waktu?",
+    "youth_phrasings": [
+      "Hikmah Ibadah Ritual: Bukankah hati baik sudah cukup tanpa shalat lima waktu?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Hati yang bersih taat kepada Penciptanya; ritual harian menjaga iman dari kesibukan dunia.",
+    "logical_response": "Tanpa latihan rutin, niat baik mudah pudar.",
+    "scriptural_response": "QS 29:45 dan 2:183 menjelaskan fungsi pembinaan akhlak dalam ibadah.",
+    "tags": [
+      "Prayer",
+      "Rituals",
+      "Spiritual Discipline"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-05",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Jatuh ke Dosa Berulang: Saya bertaubat lalu mengulangi dosa—masihkah Allah mengampuni?",
+    "youth_phrasings": [
+      "Jatuh ke Dosa Berulang: Saya bertaubat lalu mengulangi dosa—masihkah Allah mengampuni?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Allah tak pernah lelah mengampuni selama hamba tulus kembali; putus asa jauh lebih berbahaya daripada dosa.",
+    "logical_response": "Padukan taubat dan shalat dengan perbaikan lingkungan serta batas digital.",
+    "scriptural_response": "QS 39:53 dan hadis qudsi membuka pintu harapan seluas-luasnya.",
+    "tags": [
+      "Repentance",
+      "Relapse",
+      "Hope in Mercy"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-06",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Kontradiksi Sebagian Umat: Mengapa ada orang tampak religius tetapi berperilaku kasar?",
+    "youth_phrasings": [
+      "Kontradiksi Sebagian Umat: Mengapa ada orang tampak religius tetapi berperilaku kasar?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Agama dinilai dari ajarannya dan kasih sayang Nabi ﷺ, bukan kesalahan pengikutnya.",
+    "logical_response": "Setiap orang hanya memikul amalnya sendiri.",
+    "scriptural_response": "QS 6:164, 61:2, dan hadis akhlak mulia menolak sikap munafik.",
+    "tags": [
+      "Religious Hypocrisy",
+      "Youth Trauma",
+      "Character"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-07",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Kebebasan Pribadi: Mengapa aturan halal-haram terasa membatasi kebebasan anak muda?",
+    "youth_phrasings": [
+      "Kebebasan Pribadi: Mengapa aturan halal-haram terasa membatasi kebebasan anak muda?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Hukum asal segala hal adalah mubah kecuali sedikit larangan demi melindungi kebebasan sejati dari kecanduan.",
+    "logical_response": "Kebebasan tanpa batas sering berujung pada perbudakan hawa nafsu.",
+    "scriptural_response": "QS 7:32 dan 2:185 menegaskan kemudahan syariat.",
+    "tags": [
+      "Personal Freedom",
+      "Shariah Objectives",
+      "Permissibility"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "youth-08",
+    "category_id": "youth_faith",
+    "category": "Krisis Iman & Pertanyaan Pemuda",
+    "question_title": "Klip Singkat Pembuat Ragu: Bagaimana menyikapi video 30 detik yang mengguncang iman?",
+    "youth_phrasings": [
+      "Klip Singkat Pembuat Ragu: Bagaimana menyikapi video 30 detik yang mengguncang iman?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Memotong teks di luar konteks butuh detik, sedangkan penjelasan ilmiah perlu ketelitian. Rujuk ulama tepercaya.",
+    "logical_response": "Jangan korbankan keyakinan kokoh demi klip anonim.",
+    "scriptural_response": "QS 49:6 dan 16:43 memerintahkan verifikasi dan bertanya kepada ahli.",
+    "tags": [
+      "Digital Doubts",
+      "Media Literacy",
+      "Youth Guidance"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-08",
+    "category_id": "science",
+    "category": "Sains Modern, Masa Depan & Al-Qur’an",
+    "question_title": "Vakum Kuantum: Bisakah semesta muncul dari kehampaan kuantum tanpa Pencipta?",
+    "youth_phrasings": [
+      "Vakum Kuantum: Bisakah semesta muncul dari kehampaan kuantum tanpa Pencipta?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Vakum kuantum fisika bukan ketiadaan mutlak, melainkan ruang penuh medan energi dan hukum matematika.",
+    "logical_response": "Ketiadaan mutlak tak melahirkan apa pun; hukum kuantum sendiri menuntut Pencipta.",
+    "scriptural_response": "QS 52:35 dan 2:117 menuntun akal mencari Sebab Pertama.",
+    "tags": [
+      "Quantum Physics",
+      "Causality",
+      "Creation"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-09",
+    "category_id": "science",
+    "category": "Sains Modern, Masa Depan & Al-Qur’an",
+    "question_title": "Rekayasa Genetika & Kloning: Apakah pengeditan gen untuk pengobatan diperbolehkan?",
+    "youth_phrasings": [
+      "Rekayasa Genetika & Kloning: Apakah pengeditan gen untuk pengobatan diperbolehkan?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Al-Azhar membolehkan terapi gen aman untuk menyembuhkan penyakit berat, namun melarang kloning reproduktif manusia.",
+    "logical_response": "Pengobatan menjaga nyawa; kloning mengaburkan nasab dan martabat manusia.",
+    "scriptural_response": "QS 17:70 dan perintah berobat menjadi landasan fatwa.",
+    "tags": [
+      "Genetics",
+      "Bioethics",
+      "Cloning"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-10",
+    "category_id": "science",
+    "category": "Sains Modern, Masa Depan & Al-Qur’an",
+    "question_title": "Transhumanisme: Bisakah unggah memori otak ke komputer menaklukkan kematian?",
+    "youth_phrasings": [
+      "Transhumanisme: Bisakah unggah memori otak ke komputer menaklukkan kematian?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Menyalin data saraf hanya menghasilkan simulasi digital, bukan memindahkan ruh atau menghindari maut.",
+    "logical_response": "Implan medis penyembuh dibolehkan, tetapi kesadaran manusia melampaui algoritma.",
+    "scriptural_response": "QS 17:85 dan 3:185 menegaskan rahasia ruh serta kepastian ajal.",
+    "tags": [
+      "Transhumanism",
+      "Soul",
+      "Future Ethics"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-11",
+    "category_id": "science",
+    "category": "Sains Modern, Masa Depan & Al-Qur’an",
+    "question_title": "Hipotesis Simulasi: Mungkinkah kita hidup di dalam simulasi komputer?",
+    "youth_phrasings": [
+      "Hipotesis Simulasi: Mungkinkah kita hidup di dalam simulasi komputer?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Hipotesis ini tak dapat diuji ilmiah, memicu regresi tak berujung soal siapa pencipta simulasi pertama, dan gagal menjelaskan kesadaran moral.",
+    "logical_response": "Semesta ini ciptaan nyata berlandaskan kebenaran dan keadilan.",
+    "scriptural_response": "QS 38:27 dan 29:44 menyatakan langit dan bumi diciptakan dengan haq.",
+    "tags": [
+      "Simulation Theory",
+      "Philosophy",
+      "Creation"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-12",
+    "category_id": "science",
+    "category": "Sains Modern, Masa Depan & Al-Qur’an",
+    "question_title": "Kehidupan Luar Angkasa: Apakah penemuan makhluk luar angkasa bertentangan dengan Al-Qur’an?",
+    "youth_phrasings": [
+      "Kehidupan Luar Angkasa: Apakah penemuan makhluk luar angkasa bertentangan dengan Al-Qur’an?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Sama sekali tidak; Al-Qur’an menyebut Allah \"Tuhan semesta alam\" dan mengisyaratkan makhluk hidup di langit serta bumi.",
+    "logical_response": "Temuan antariksa justru menambah kekaguman terhadap keagungan Sang Pencipta.",
+    "scriptural_response": "QS 42:29 dan 16:8 membuka wawasan kosmis Islam.",
+    "tags": [
+      "Exoplanets",
+      "Cosmic Scale",
+      "Quran & Science"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "science-13",
+    "category_id": "science",
+    "category": "Sains Modern, Masa Depan & Al-Qur’an",
+    "question_title": "Takdir & Pengobatan: Apakah berobat ke dokter atau psikiater mengurangi tawakal?",
+    "youth_phrasings": [
+      "Takdir & Pengobatan: Apakah berobat ke dokter atau psikiater mengurangi tawakal?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Berikhtiar medis dan psikologis justru bagian inti dari tawakal yang benar.",
+    "logical_response": "Pencipta penyakit pula yang menciptakan obat dan memerintahkan berobat.",
+    "scriptural_response": "QS 26:80 dan perintah Nabi ﷺ untuk berobat menjadi dasar kuat.",
+    "tags": [
+      "Tawakkul",
+      "Medicine",
+      "Mental Care"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "contemporary-07",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Hal Gaib vs. Takhayul: Bagaimana beriman kepada malaikat dan jin sembari menolak dukun?",
+    "youth_phrasings": [
+      "Hal Gaib vs. Takhayul: Bagaimana beriman kepada malaikat dan jin sembari menolak dukun?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Muslim meyakini berita wahyu yang sahih, namun tegas menolak perdukunan, penipuan sihir, dan takhayul.",
+    "logical_response": "Tak ada yang memudaratkan tanpa izin Allah; doa dan pengobatan ilmiah berjalan beriringan.",
+    "scriptural_response": "QS 2:102, 34:14, dan Sahih Muslim melarang keras mendatangi peramal.",
+    "tags": [
+      "The Unseen",
+      "Anti-Superstition",
+      "Al-Azhar Balance"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "contemporary-08",
+    "category_id": "contemporary",
+    "category": "Isu Kontemporer & Psikologi",
+    "question_title": "Kemajuan Peradaban: Mengapa banyak negara non-muslim lebih maju secara teknologi saat ini?",
+    "youth_phrasings": [
+      "Kemajuan Peradaban: Mengapa banyak negara non-muslim lebih maju secara teknologi saat ini?",
+      "Pertanyaan pemuda yang sering muncul terkait tema ini."
+    ],
+    "tldr_summary": "Hukum alam kesuksesan memberi hasil kepada siapa pun yang giat belajar, bekerja, dan adil; umat Islam pernah memimpin sains saat mengamalkan etos itu.",
+    "logical_response": "Ketertinggalan terjadi karena kelalaian manusia, bukan ajaran Islam.",
+    "scriptural_response": "QS 13:11, 9:105, dan hadis profesionalitas (itqan) menegaskan hal tersebut.",
+    "tags": [
+      "Civilization",
+      "Science Ethics",
+      "Social Laws"
+    ],
+    "references": [
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Fakta Islam – Prof. M. H. Zaqzouq",
+      "Wahyu & Kemanusiaan – Prof. M. al-Jilaynad"
+    ]
+  },
+  {
+    "id": "quran-09",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Keaslian Teks Al-Qur'an Dibanding Sejarah Teks Kitab-Kitab Sebelumnya",
+    "youth_phrasings": [
+      "Apa bukti bahwa Al-Qur'an terjaga sementara kitab terdahulu mengalami perubahan teks?",
+      "Apakah Alkitab saat ini sama persis kata per kata dengan wahyu kepada Musa dan Isa?"
+    ],
+    "tldr_summary": "Al-Qur'an diriwayatkan secara mutawatir melalui hafalan massal dan tulisan langsung dalam bahasa aslinya, sedangkan kitab terdahulu kehilangan naskah asli serta mengalami ribuan variasi manuskrip dan perbedaan kanon.",
+    "logical_response": "Kritik teks menguji bahasa asli, sanad bersambung, kesesuaian manuskrip dini, dan kestabilan kanon. Al-Qur'an dihafal ribuan sahabat dan ditulis sejak masa Nabi ﷺ (dikonfirmasi manuskrip Birmingham dan Sana'a). Sebaliknya, Injil Perjanjian Baru ditulis puluhan tahun setelah Nabi Isa dalam bahasa Yunani bukan Aram, naskah asli hilang, terdapat ribuan varian teks serta perbedaan jumlah kitab kanonik antar gereja—dikaji tuntas oleh Syaikh Rahmatullah al-Hindi, Syaikh Ahmed Deedat, dan Dr. Munqidh al-Saqqar.",
+    "scriptural_response": "QS Al-Hijr: 9: ‘Sesungguhnya Kamilah yang menurunkan Al-Qur'an, dan pasti Kami (pula) yang memeliharanya.’ Serta QS Al-Ma'idah: 48 dan Al-Baqarah: 79.",
+    "tags": [
+      "Perbandingan Agama",
+      "Kemurnian Al-Qur'an",
+      "Kritik Teks",
+      "Ahmed Deedat"
+    ],
+    "references": [
+      "Izhar al-Haqq – Syaikh Rahmatullah al-Hindi",
+      "Apakah Alkitab Firman Tuhan? – Syaikh Ahmed Deedat",
+      "Apakah Perjanjian Baru Firman Tuhan? – Dr. Munqidh al-Saqqar"
+    ]
+  },
+  {
+    "id": "quran-10",
+    "category_id": "quran",
+    "category": "Al-Qur'an Al-Karim",
+    "question_title": "Kedudukan Nabi Isa (Yesus) dan Maryam dalam Al-Qur'an vs. Dogma Ketuhanan",
+    "youth_phrasings": [
+      "Bagaimana keyakinan Islam terhadap Nabi Isa dan Siti Maryam?",
+      "Bagaimana Al-Qur'an memuliakan Al-Masih sekaligus menolak penuhanannya?"
+    ],
+    "tldr_summary": "Al-Qur'an membebaskan Maryam dari segala fitnah, mengakui kelahiran ajaib dan mukjizat Nabi Isa atas izin Allah, namun menjaga tauhid murni bahwa beliau adalah hamba dan rasul Allah.",
+    "logical_response": "Islam berdiri di tengah secara adil: satu surah penuh bernama Maryam yang membela kesuciannya serta memuliakan Al-Masih. Namun menghormati nabi tidak berarti menuhankannya; Injil sendiri mencatat Nabi Isa berdoa kepada Tuhan, menyebut dirinya ‘Anak Manusia’, dan tidak mengetahui hari kiamat. Syaikh Ahmed Deedat menjelaskan dalam ‘Christ in Islam’ bahwa doktrin penuhanannya berkembang lewat konsili berabad kemudian.",
+    "scriptural_response": "QS Al-Ma'idah: 75: ‘Al-Masih putra Maryam hanyalah seorang rasul. Sebelumnya pun sudah berlalu beberapa rasul. Dan ibunya seorang yang berpegang teguh pada kebenaran.’",
+    "tags": [
+      "Isa dalam Islam",
+      "Maryam",
+      "Perbandingan Agama",
+      "Tauhid"
+    ],
+    "references": [
+      "Christ in Islam – Syaikh Ahmed Deedat",
+      "The Choice: Islam & Christianity – Syaikh Ahmed Deedat",
+      "Al-I'lam – Imam al-Qurtubi"
+    ]
+  },
+  {
+    "id": "seerah-10",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Nubuat Nabi Muhammad ﷺ dalam Taurat & Injil (Ulangan 18:18, Yesaya 42 & Parakletos)",
+    "youth_phrasings": [
+      "Apakah Nabi Muhammad benar-benar dinubuatkan dalam Alkitab?",
+      "Apa maksud Ulangan 18:18 dan Parakletos yang dibahas Ahmed Deedat?"
+    ],
+    "tldr_summary": "Bukti Islam bertumpu terutama pada Al-Qur'an, namun kitab terdahulu menyimpan isyarat kuat tentang nabi dari keturunan Ismail (‘saudara’ Israel) di tanah Arab yang menyerupai Musa membawa syariat.",
+    "logical_response": "Ulangan 18:18 menjanjikan nabi dari kalangan ‘saudara’ Bani Israil (keturunan Ismail) ‘seperti Musa’—memiliki orang tua alami, menikah, membawa syariat dan pemerintahan—yang tepat merujuk kepada Muhammad ﷺ. Yesaya 42 menyebut kaum Kedar dan penduduk Sela di Arabia, Habakuk 3 menunjuk gunung Paran, dan Yohanes 14–16 menjanjikan Parakletos setelah kepergian Isa yang akan tinggal selamanya, sebagaimana dikupas Dr. Sami Amiri dan Syaikh Ahmed Deedat.",
+    "scriptural_response": "QS Al-A'raf: 157: ‘...Nabi yang ummi yang (namanya) mereka dapati tertulis di dalam Taurat dan Injil yang ada pada mereka...’ serta QS Ash-Shaff: 6.",
+    "tags": [
+      "Nubuat Alkitab",
+      "Kenabian",
+      "Parakletos",
+      "Perbandingan Agama"
+    ],
+    "references": [
+      "Muhammad ﷺ dalam Kitab Suci – Dr. Sami Amiri",
+      "Apa Kata Alkitab tentang Muhammad ﷺ – Syaikh Ahmed Deedat",
+      "Apakah Alkitab Menubuatkan Muhammad ﷺ? – Dr. Munqidh al-Saqqar"
+    ]
+  },
+  {
+    "id": "seerah-11",
+    "category_id": "seerah",
+    "category": "Sirah Nabawiyah",
+    "question_title": "Penyaliban, Penebusan & Dosa Warisan: Keadilan Ilahi vs. Hukuman Pengganti",
+    "youth_phrasings": [
+      "Mengapa Islam menolak doktrin dosa warisan dan penebusan di kayu salib?",
+      "Apakah Tuhan perlu kematian orang tak bersalah untuk mengampuni manusia?"
+    ],
+    "tldr_summary": "Islam menolak dosa turunan dan penghukuman orang suci demi dosa orang lain karena bertentangan dengan keadilan; taubat tulus membuka ampunan Allah langsung, dan Allah menyelamatkan Nabi Isa dengan mengangkatnya.",
+    "logical_response": "Menghukum pihak tak bersalah demi menebus pelaku dosa bertentangan dengan keadilan moral, sementara mengampuni hamba yang bertaubat secara langsung menunjukkan rahmat dan kekuasaan mutlak. Bahkan catatan Ibrani 5:7 menyebut doa Isa agar selamat dari maut didengarkan Allah, selain tamsil tanda Nabi Yunus yang tetap hidup, sebagaimana dikaji Syaikh Ahmed Deedat, Dr. al-Saqqar, dan Imam Ibnul Qayyim.",
+    "scriptural_response": "QS Al-An'am: 164: ‘Seseorang tidak akan memikul beban dosa orang lain’, QS Al-Baqarah: 37 tentang diterimanya taubat Adam, serta QS An-Nisa: 157–158.",
+    "tags": [
+      "Penyaliban",
+      "Penebusan",
+      "Dosa Warisan",
+      "Keadilan Ilahi"
+    ],
+    "references": [
+      "Crucifixion or Cruci-fiction? – Syaikh Ahmed Deedat",
+      "Apakah Kristus Menebus Kita di Salib? – Dr. Munqidh al-Saqqar",
+      "Hidayat al-Hayara – Imam Ibnul Qayyim"
+    ]
+  },
+  {
+    "id": "existential-21",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Tauhid Murni vs. Trinitas: Konsistensi Logis Keesaan Tuhan",
+    "youth_phrasings": [
+      "Mengapa Islam sangat tegas mempertahankan Tauhid terhadap doktrin Trinitas?",
+      "Apa kontradiksi logis menyebut tiga pribadi sebagai satu Tuhan?"
+    ],
+    "tldr_summary": "Akal sehat menuntut Wujud Pencipta bersifat Esa dan mutlak tak terbagi; membagi ketuhanan menjadi pribadi berbeda yang saling berdoa, terbatas ilmunya, atau mati memunculkan kontradiksi internal.",
+    "logical_response": "Tauhid menegaskan Tuhan Esa dalam zat, sifat, dan ibadah. Jika satu pribadi ilahi berdoa kepada yang lain, tidak mengetahui waktu Kiamat, atau bergantung pada kehendak lain, maka terdapat ketergantungan yang mustahil bagi Tuhan yang Mahasempurna. Markus 12:29 dan Yohanes 17:3 sendiri menegaskan keesaan Tuhan yang sejati.",
+    "scriptural_response": "QS Al-Ikhlas: 1–4: ‘Katakanlah (Muhammad), Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Dia tidak beranak dan tidak pula diperanakkan, dan tidak ada sesuatu yang setara dengan Dia.’",
+    "tags": [
+      "Tauhid",
+      "Trinitas",
+      "Filsafat Agama",
+      "Dalil Akal"
+    ],
+    "references": [
+      "Apakah Tuhan Satu atau Tiga? – Dr. Munqidh al-Saqqar",
+      "Allah dalam Yahudi, Kristen & Islam – Syaikh Ahmed Deedat",
+      "Debat Akbar Agra – Syaikh Rahmatullah al-Hindi"
+    ]
+  },
+  {
+    "id": "existential-22",
+    "category_id": "existential",
+    "category": "Pertanyaan Eksistensial & Ateisme",
+    "question_title": "Perbandingan Kitab Suci dalam Sorotan Sains Modern & Sejarah",
+    "youth_phrasings": [
+      "Mengapa Dr. Maurice Bucaille dan Ahmed Deedat menguji kitab suci dengan sains modern?",
+      "Apa beda pernyataan kosmologi Al-Qur'an dengan kronologi kuno?"
+    ],
+    "tldr_summary": "Wahyu sejati dari Pencipta alam tidak pernah bertentangan dengan fakta ilmiah mapan; Al-Qur'an bebas dari mitos sains abad ke-7 dan membedakan gelar sejarah Mesir secara tepat antara ‘Raja’ dan ‘Fir'aun’.",
+    "logical_response": "Mengikuti kajian Dr. Maurice Bucaille dan Syaikh Ahmed Deedat, Al-Qur'an bebas dari kekeliruan astronomi atau geologi kuno, malah mengisyaratkan ekspansi semesta, asal kehidupan dari air, fase embriologi, hingga pembedaan akurat antara gelar ‘Malik’ (Raja) pada era Yusuf dan ‘Fir'aun’ pada era Musa.",
+    "scriptural_response": "QS An-Nisa: 82: ‘Maka tidakkah mereka menghayati Al-Qur'an? Sekiranya bukan dari sisi Allah, tentulah mereka menemukan banyak pertentangan di dalamnya.’ Dan QS Fushshilat: 53.",
+    "tags": [
+      "Mukjizat Ilmiah",
+      "Perbandingan Agama",
+      "Wahyu",
+      "Ahmed Deedat"
+    ],
+    "references": [
+      "Al-Qur'an: Miracle of Miracles – Syaikh Ahmed Deedat",
+      "Ensiklopedia Bayan al-Islam (Al-Azhar)",
+      "Upaya Ulama Islam dalam Kritik Alkitab – Dr. Ramadan al-Dasuqi"
+    ]
+  }
+]
